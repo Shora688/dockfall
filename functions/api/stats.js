@@ -17,7 +17,7 @@ const ENTETES = {
   "cache-control": "no-store",
 };
 const repondre = (corps, statut = 200) => new Response(JSON.stringify(corps), { status: statut, headers: ENTETES });
-const CAUSES = ["echeances", "taxes", "equipage", "retraite", "vente", "abandon", "autre"];
+const CAUSES = ["echeances", "taxes", "equipage", "retraite", "vente", "abandon", "duel", "autre"];
 const MAX_PAR_MOIS = 5000;
 
 const entier = (v, min, max) => Math.min(Math.max(Math.floor(Number(v) || 0), min), max);

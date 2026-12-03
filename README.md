@@ -11,6 +11,7 @@ You take over the Relay, a refueling station lost in the asteroid belt, and the 
 - **Build and upgrade** docks, workshop, oxygen recycler, quarters, market, security, reactor. Modules affect their neighbours.
 - **Lead a crew** of four species, each with a job, a personality and a rarity.
 - **Take the hits**: fires, pirate boardings, inspections, epidemics, solar storms.
+- **Duel with friends**: one on one, no server needed, dirty tricks allowed.
 - **Every run is different**: 3 sectors, 3 starting stations, conditions, challenges, a daily concession and a mystery to uncover.
 
 Free • Windows 10/11 • English and French • automatic updates
