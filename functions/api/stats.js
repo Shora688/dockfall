@@ -23,7 +23,7 @@ const MAX_PAR_MOIS = 5000;
 const entier = (v, min, max) => Math.min(Math.max(Math.floor(Number(v) || 0), min), max);
 const mot = (v, longueur = 20) => String(v || "").replace(/[^a-z0-9_.\-]/gi, "").slice(0, longueur);
 
-export async function onRequest({ request: req, env }) {
+async function traiter({ request: req, env }) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: ENTETES });
   const store = magasin(env, "statistiques");
 
@@ -102,4 +102,12 @@ export async function onRequest({ request: req, env }) {
     }
   }
   return repondre({ ok: true });
+}
+
+export async function onRequest(contexte) {
+  try {
+    return await traiter(contexte);
+  } catch (e) {
+    return new Response(JSON.stringify({ erreur: String((e && e.stack) || e).slice(0, 600) }), { status: 500, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*" } });
+  }
 }

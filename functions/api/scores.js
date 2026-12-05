@@ -43,7 +43,7 @@ function classement(parties, id) {
   return corps;
 }
 
-export async function onRequest({ request: req, env }) {
+async function traiter({ request: req, env }) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: ENTETES });
   const store = magasin(env, "classement");
   const parties = (await store.get(CLE, { type: "json" })) || {};
@@ -116,4 +116,12 @@ export async function onRequest({ request: req, env }) {
     corps.quotidien = { rang: cj.joueur ? cj.joueur.rang : 0, total: cj.total };
   }
   return repondre(corps);
+}
+
+export async function onRequest(contexte) {
+  try {
+    return await traiter(contexte);
+  } catch (e) {
+    return new Response(JSON.stringify({ erreur: String((e && e.stack) || e).slice(0, 600) }), { status: 500, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*" } });
+  }
 }

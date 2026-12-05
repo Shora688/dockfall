@@ -14,7 +14,7 @@ const ENTETES = {
 const repondre = (corps, statut = 200) => new Response(JSON.stringify(corps), { status: statut, headers: ENTETES });
 const mot = (v, longueur = 20) => String(v || "").replace(/[^a-z0-9_.\-]/gi, "").slice(0, longueur);
 
-export async function onRequest({ request: req, env }) {
+async function traiter({ request: req, env }) {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: ENTETES });
   if (req.method !== "POST") return repondre({ erreur: "Méthode non prise en charge." }, 405);
   let d;
@@ -34,4 +34,12 @@ export async function onRequest({ request: req, env }) {
   const store = magasin(env, "avis");
   await store.setJSON(avis.date + "-" + Math.random().toString(36).slice(2, 8), avis);
   return repondre({ ok: true });
+}
+
+export async function onRequest(contexte) {
+  try {
+    return await traiter(contexte);
+  } catch (e) {
+    return new Response(JSON.stringify({ erreur: String((e && e.stack) || e).slice(0, 600) }), { status: 500, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*" } });
+  }
 }

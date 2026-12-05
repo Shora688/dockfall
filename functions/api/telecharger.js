@@ -9,7 +9,7 @@ import { magasin, sha256 } from "../../cf/magasin.js";
 const FICHIER = "https://raw.githubusercontent.com/Shora688/dockfall/main/telechargement/Dockfall-windows.zip";
 const ENTETES = { "access-control-allow-origin": "*", "cache-control": "no-store" };
 
-export async function onRequest({ request: req, env }) {
+async function traiter({ request: req, env }) {
   const params = new URL(req.url).searchParams;
   if (req.method === "HEAD") {
     const r = await fetch(FICHIER, { method: "HEAD" });
@@ -31,4 +31,12 @@ export async function onRequest({ request: req, env }) {
     await store.setJSON("compte", compte);
   } catch {}
   return new Response(null, { status: 302, headers: { ...ENTETES, location: FICHIER } });
+}
+
+export async function onRequest(contexte) {
+  try {
+    return await traiter(contexte);
+  } catch (e) {
+    return new Response(JSON.stringify({ erreur: String((e && e.stack) || e).slice(0, 600) }), { status: 500, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*" } });
+  }
 }
