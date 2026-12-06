@@ -31,7 +31,7 @@
 <meta name="twitter:title" content="Dockfall • Free roguelite space station management game (Windows)">
 <meta name="twitter:description" content="Dockfall is a free pixel-art roguelite management game for Windows: run a refueling space station deep in debt, refuel and repair ships, hire your crew, fight off pirates and buy the station. World leaderboard, wiki, in English and French.">
 <meta name="twitter:image" content="https://dockfall.pages.dev/images/en/station.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/en/","description":"Dockfall is a free pixel-art roguelite management game for Windows: run a refueling space station deep in debt, refuel and repair ships, hire your crew, fight off pirates and buy the station. World leaderboard, wiki, in English and French.","image":"https://dockfall.pages.dev/images/en/station.png","screenshot":["https://dockfall.pages.dev/images/station.png","https://dockfall.pages.dev/images/incendie.png","https://dockfall.pages.dev/images/abordage.png","https://dockfall.pages.dev/images/voisinage.png"],"genre":["Management","Simulation","Roguelite","Strategy"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":"SinglePlayer","inLanguage":["fr","en"],"softwareVersion":"0.32","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/en/#telecharger"},"publisher":{"@type":"Organization","name":"Dockfall","url":"https://dockfall.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/en/","description":"Dockfall is a free pixel-art roguelite management game for Windows: run a refueling space station deep in debt, refuel and repair ships, hire your crew, fight off pirates and buy the station. World leaderboard, wiki, in English and French.","image":"https://dockfall.pages.dev/images/en/station.png","screenshot":["https://dockfall.pages.dev/images/en/station.png","https://dockfall.pages.dev/images/en/incendie.png","https://dockfall.pages.dev/images/en/abordage.png","https://dockfall.pages.dev/images/en/construire.png","https://dockfall.pages.dev/images/en/ameliorations.png","https://dockfall.pages.dev/images/en/multijoueur.png"],"genre":["Management","Simulation","Roguelite","Strategy"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":4},"inLanguage":["fr","en"],"softwareVersion":"0.32","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/en/#telecharger"},"publisher":{"@type":"Organization","name":"Dockfall","url":"https://dockfall.pages.dev/"}}</script>
 <link rel="icon" href="../images/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -174,13 +174,52 @@ dialog img { display: block; width: 100%; height: auto; }
 dialog form { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 14px; }
 dialog p { font: 14px/1.4 var(--f-mono); color: var(--quiet); }
 
-/* --- nouveautés ------------------------------------------------------------- */
-.journal { display: flex; flex-direction: column; gap: 40px; max-width: 760px; }
-.version { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 24px; }
-.version .num { font: 34px/1 var(--f-pixel); color: var(--ink); }
+/* --- accueil refondu ------------------------------------------------------------- */
+.une2 { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; align-items: center; padding-top: 8px; }
+.une2 .pile { gap: 20px; }
+.une2 .accroche { font-size: 19px; color: var(--text); max-width: 46ch; }
+.ecran { position: relative; border: 1px solid var(--line-2); background: #000; box-shadow: 0 0 0 6px var(--panel), 0 24px 60px rgba(0,0,0,.6); }
+.ecran img { display: block; width: 100%; height: auto; }
+.badge { display: inline-flex; align-items: center; gap: 10px; width: fit-content; padding: 6px 12px; border: 1px solid var(--cyan); background: var(--cyan-deep); color: var(--ink); text-decoration: none; font: 20px/1 var(--f-pixel); }
+.badge b { font-weight: 400; color: var(--cyan); }
+.badge:hover { background: #1a4d49; color: var(--ink); }
+.chiffres { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 56px; }
+.chiffres div { background: var(--panel); padding: 16px 14px; text-align: center; }
+.chiffres b { display: block; font: 44px/1 var(--f-pixel); color: var(--gold); font-weight: 400; }
+.chiffres span { display: block; font: 12.5px/1.3 var(--f-mono); color: var(--quiet); margin-top: 6px; text-transform: uppercase; letter-spacing: 0.08em; }
+.atouts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.atout2 { background: var(--panel); border: 1px solid var(--line); display: flex; flex-direction: column; }
+.atout2 img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
+.atout2 div { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 8px; }
+.atout2 h3 { font-size: 30px; }
+.atout2 p { font-size: 15px; }
+.derniere { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 28px; align-items: start; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--gold); padding: 22px 24px; }
+.derniere .num { font: 52px/0.9 var(--f-pixel); color: var(--gold); }
+.derniere h3 { font-size: 30px; }
+.derniere ul { margin: 8px 0 12px; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
+
+/* --- journal des versions ------------------------------------------------------------- */
+.journal { display: flex; flex-direction: column; gap: 16px; max-width: 860px; }
+.version { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 24px; background: var(--panel); border: 1px solid var(--line); padding: 20px 22px; }
+.version.recente { border-color: var(--gold); }
+.version .num { font: 40px/1 var(--f-pixel); color: var(--ink); white-space: nowrap; }
+.version.recente .num { color: var(--gold); }
 .version .date { font: 12.5px/1.4 var(--f-mono); color: var(--quiet); margin-top: 6px; }
+.version .etiquette { display: inline-block; margin-top: 8px; font: 500 11px/1 var(--f-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--bg); background: var(--gold); padding: 4px 6px; }
+.version h3 { font-size: 28px; margin-bottom: 10px; }
 .version ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 8px; }
 .version li b { color: var(--ink); font-weight: 600; }
+.filtres { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+.filtres button { font: 20px/1 var(--f-pixel); padding: 6px 12px; background: var(--panel); color: var(--quiet); border: 1px solid var(--line-2); cursor: pointer; }
+.filtres button[aria-pressed="true"] { color: var(--cyan); border-color: var(--cyan); background: var(--cyan-deep); }
+@media (max-width: 860px) {
+  .une2, .derniere { grid-template-columns: minmax(0, 1fr); }
+  .chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chiffres div:last-child { grid-column: 1 / -1; }
+  .atouts { grid-template-columns: minmax(0, 1fr); }
+  .version { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+@media (min-width: 861px) and (max-width: 1060px) { .atouts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font: 13px/1.6 var(--f-mono); color: var(--dim); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
@@ -192,7 +231,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .sommaire a { border-left: 0; border: 1px solid var(--line); }
   .sommaire a[aria-current="true"] { border-color: var(--cyan); }
   .trois, .galerie, .grille-2 { grid-template-columns: minmax(0, 1fr); }
-  .version { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   nav.onglets { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .station .balise { animation: none; } }
@@ -219,54 +257,72 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <main>
 <!-- ============================== HOME ============================== -->
 <section class="vue wrap" id="vue-accueil" data-vue="accueil">
-  <div class="une">
+  <div class="une2">
     <div class="pile">
-      <p class="surtitre">Free game • space station management • roguelite • pixel art • Windows</p>
+      <a class="badge" href="#nouveautes"><b>Version 0.32</b> • see what's new ›</a>
       <h1>A station.<br>A debt.<br>A record to beat.</h1>
-      <p class="accroche">You take over the Relay, a refueling station lost in the belt, and the debt that comes with it. Refuel ships, repair their hulls, keep your crew alive and pay the Company. Buy the station after six deadlines, then carry on as owner: the goal is the highest score.</p>
+      <p class="accroche">You take over the Relay, a refueling station lost in the belt, and the debt that comes with it. Refuel ships, repair their hulls, keep your crew alive and pay the Company. Buy the station after six deadlines, then carry on as owner: the goal is the highest score. Alone, or against your friends.</p>
       <p class="echeance" aria-label="Example deadline"><b>DEADLINE</b> <span>1/6 • 2,000 ¢ • <span id="compte">7.0</span> cycles</span></p>
       <div class="rangee">
-        <a class="bouton principal" href="#telecharger">Download for Windows</a>
+        <a class="bouton principal" href="#telecharger">Download for free</a>
         <a class="bouton" href="#wiki">Read the wiki</a>
       </div>
+      <p class="surtitre">Free • Windows • English and French • single player and multiplayer</p>
     </div>
-    <div class="station">
-      <img class="pixel" src="../images/station_art.png" alt="The Relay in cross-section: three floors of modules, the elevator in the middle and a freighter docked on the right." width="690" height="350">
-      <span class="balise" aria-hidden="true"></span>
-    </div>
+    <figure class="ecran">
+      <img src="../images/en/station.png" alt="A run in progress: the station in cross-section over five floors, a freighter docked, the holographic sign on the roof." width="1440" height="810" fetchpriority="high">
+    </figure>
+  </div>
+
+  <div class="chiffres" aria-label="Dockfall in numbers">
+    <div><b>38</b><span>modules to build</span></div>
+    <div><b>3</b><span>upgrade levels</span></div>
+    <div><b>4</b><span>crew species</span></div>
+    <div><b>28</b><span>achievements to find</span></div>
+    <div><b>1-4</b><span>players</span></div>
   </div>
 
   <div class="bande">
-    <figure>
-      <img class="capture" src="../images/en/station.png" alt="A run in progress: the station in cross-section, a ship leaving after paying, the resource bar at the top." loading="lazy" width="1440" height="810">
-      <figcaption>A miner leaves and pays 535 ¢; the recycler has just been upgraded to level 2.</figcaption>
-    </figure>
+    <div class="pile"><p class="surtitre">Latest update</p></div>
+    <div class="derniere" id="derniere"></div>
   </div>
 
   <div class="bande">
     <h2>What you do at the Relay</h2>
-    <div class="trois">
-      <div class="atout">
+    <div class="atouts">
+      <article class="atout2"><img src="../images/en/tarifs.png" alt="The Prices panel: price of each service, fuel and parts purchases." loading="lazy" width="1440" height="810"><div>
         <h3>Sell at the right price</h3>
-        <p>Every ship pays for docking, fuel, repairs, trade and care at the price you set, down to the credit. Too expensive and it heads to Vega, the counter across the way. Too cheap and you work for nothing.</p>
-      </div>
-      <div class="atout">
-        <h3>Build and upgrade</h3>
-        <p>Docks, workshop, oxygen recycler, quarters, market, security post, reactor… Grow the station floor by floor and upgrade each module up to level 3. Keep an eye on energy: during a shortage, modules shut down.</p>
-      </div>
-      <div class="atout">
+        <p>Docking, fuel, repairs, trade, care: you set every price down to the credit. Too expensive and the captain heads to Vega, the counter across the way. Buy fuel and parts in bulk to pay less, at the right time: prices change every cycle.</p></div></article>
+      <article class="atout2"><img src="../images/en/construire.png" alt="The build menu by category, with a module's sheet." loading="lazy" width="1440" height="810"><div>
+        <h3>Build the station</h3>
+        <p>38 modules in nine categories, from the tiny locker to the fusion reactor, by way of the casino and the hydroponic greenhouse. Put docks at the ends of the floors, the sign on the roof, and pick good neighbors: a workshop next to a dock repairs faster.</p></div></article>
+      <article class="atout2"><img src="../images/en/ameliorations.png" alt="Modules upgraded to levels 2 and 3: trims, golden corners, equipment." loading="lazy" width="1440" height="810"><div>
+        <h3>Upgrade, and see it</h3>
+        <p>Every module goes up to level 3, and it shows: fans, lamps, cameras, gantry crane, golden corners. Major projects show up on the station too: dish, shield, shipyard.</p></div></article>
+      <article class="atout2"><img src="../images/en/personnel.png" alt="The Staff panel: posts, the crew and an employee's sheet." loading="lazy" width="1440" height="810"><div>
         <h3>Run a crew</h3>
-        <p>Humans, Velkans, Ossarites, Thuuls: each has a job, a personality and a rarity, from common to legendary. They get tired, lose morale, and sometimes get poached by Vega.</p>
-      </div>
-      <div class="atout">
+        <p>Humans, Velkans, Ossarites, Thuuls: each has a job, a personality and a rarity, from common to legendary. They get tired, make friends, earn nicknames and sometimes get poached by Vega.</p></div></article>
+      <article class="atout2"><img src="../images/en/abordage.png" alt="Pirates on board: the crew fights in the corridors." loading="lazy" width="1440" height="810"><div>
         <h3>Take the hits</h3>
-        <p>A fire spreads through the workshop, three pirates come aboard, an inspector searches your holds. You send the crew, sound the alert, negotiate. And between two crises, Vasko Hale drops by to ask how your till is doing.</p>
-      </div>
+        <p>A fire spreads through the workshop, pirates come aboard, an inspector searches your holds. You send the crew, sound the alert, negotiate. And between two crises, Vasko Hale drops by to ask how your till is doing.</p></div></article>
+      <article class="atout2"><img src="../images/en/multijoueur.png" alt="The multiplayer lobby: mode, sector, threat and game length." loading="lazy" width="1440" height="810"><div>
+        <h3>Play with friends</h3>
+        <p>Up to 4 players with no server, each with their own station: duel, free-for-all or 2 vs 2. Quick 12-minute game, long 24-minute game, or endless. Contracts to win and dirty tricks allowed: pirates, sabotage, rumours…</p></div></article>
     </div>
   </div>
 
   <div class="bande">
     <blockquote class="citation">“Every station falls eventually. Yours can choose when.”<cite>Vasko Hale • the Company</cite></blockquote>
+  </div>
+
+  <div class="bande">
+    <h2>No two runs alike</h2>
+    <div class="trois">
+      <div class="atout"><h3>Three sectors, three stations</h3><p>The Tarn Belt, the Nox Fringes and their smugglers, the Pell Ring and its luxury liners. Start from the Relay, the Wreck or the Outpost, with a random perk and drawback.</p></div>
+      <div class="atout"><h3>Progress that sticks</h3><p>Your score turns into licences, spent in the Shop between runs: new sectors, stations, modules, personalities and perks. Five Threat levels, challenges, and 28 achievements, many of them secret.</p></div>
+      <div class="atout"><h3>The world leaderboard</h3><p>Pick a nickname and your runs are sent automatically. Every day, the daily concession gives everyone the same start, with its own leaderboard.</p></div>
+      <div class="atout"><h3>The mystery of the Relay</h3><p>Eight fragments of Elias Varn's journal, the former manager, are hidden across your runs. What happened to the station before you?</p></div>
+    </div>
   </div>
 
   <div class="bande">
@@ -279,15 +335,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="visage"><img class="pixel" src="../portraits/lyra_vance.png" alt=""><div><b>Lyra Vance</b><small>Captain of the liner Aurélie</small></div></div>
       <div class="visage"><img class="pixel" src="../portraits/sef_fantome.png" alt=""><div><b>Sef “Ghost”</b><small>Nox smuggler</small></div></div>
     </div>
-    <div class="rangee"><a class="bouton" href="#wiki-personnages">All the characters</a></div>
-  </div>
-
-  <div class="bande">
-    <h2>In motion</h2>
-    <figure>
-      <img class="capture pixel" src="../images/dockfall_partie.gif" alt="Animation: a pirate ship fires at the station, fire spreads through the dock and the workshop, the crew runs everywhere." loading="lazy" width="720" height="405">
-      <figcaption>A fire in the dock and the workshop while three pirates board the station. It happens.</figcaption>
-    </figure>
+    <div class="rangee"><a class="bouton" href="#wiki-personnages">All the characters</a> <a class="bouton" href="#captures">All screenshots</a></div>
   </div>
 
   <div class="bande" id="partager">
@@ -311,14 +359,15 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <dt>Genre</dt><dd>Space station management, roguelite</dd>
         <dt>Platform</dt><dd>Windows 10 and 11</dd>
         <dt>Price</dt><dd>Free</dd>
+        <dt>Players</dt><dd>Single player, multiplayer for 2 to 4 (LAN or Internet)</dd>
         <dt>Languages</dt><dd>English, French</dd>
         <dt>Engine</dt><dd>Godot 4</dd>
-        <dt>Version</dt><dd>Prototype <span class="version-site">0.32</span></dd>
+        <dt>Version</dt><dd>Prototype 0.32</dd>
         <dt>Website</dt><dd><a href="https://dockfall.pages.dev/en/">dockfall.pages.dev</a></dd>
       </dl>
       <p class="lecture">Dockfall is a pixel-art roguelite management game: you take over a refueling space station deep in debt and must pay the Company, deadline after deadline.</p>
-      <p class="lecture calme">Refuel and repair ships at the prices you set, build and upgrade the station's modules, hire a crew of four species and keep them alive through fires, pirates and inspectors. After six deadlines the station is yours: carry on as owner and aim for the highest score on the world leaderboard. Every run is different: three sectors, three starting stations, conditions, challenges, a daily concession and a mystery to uncover, the former manager's journal.</p>
-      <p class="lecture">Images and animation, free to use to talk about the game: <a href="../images/dockfall_partie.gif" download>GIF</a> • <a href="../images/en/station.png" download>station.png</a> • <a href="../images/en/incendie.png" download>incendie.png</a> • <a href="../images/en/abordage.png" download>abordage.png</a> • <a href="../images/en/voisinage.png" download>voisinage.png</a> • <a href="../images/en/equipe.png" download>equipe.png</a> • <a href="../images/en/victoire.png" download>victoire.png</a> • <a href="../images/station_art.png" download>station_art.png</a> • <a href="../images/icone.png" download>icone.png</a></p>
+      <p class="lecture calme">Refuel and repair ships at the prices you set, build and upgrade 38 modules, hire a crew of four species and keep them alive through fires, pirates and inspectors. After six deadlines the station is yours: carry on as owner and aim for the highest score on the world leaderboard. Every run is different: three sectors, three starting stations, conditions, challenges, a daily concession and a mystery to uncover. In multiplayer, up to four friends compete, each on their own station, in quick, long or endless games.</p>
+      <p class="lecture">Images free to use to talk about the game: <a href="../images/en/station.png" download>station.png</a> • <a href="../images/en/incendie.png" download>incendie.png</a> • <a href="../images/en/abordage.png" download>abordage.png</a> • <a href="../images/en/construire.png" download>construire.png</a> • <a href="../images/en/ameliorations.png" download>ameliorations.png</a> • <a href="../images/en/multijoueur.png" download>multijoueur.png</a> • <a href="../images/en/victoire.png" download>victoire.png</a> • <a href="../images/station_art.png" download>station_art.png</a> • <a href="../images/icone.png" download>icone.png</a></p>
       <p class="note">You may show, record and monetize videos of Dockfall without asking.</p>
     </details>
   </div>
@@ -414,7 +463,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="pile" style="margin-bottom: 32px">
     <p class="surtitre">Screenshots</p>
     <h2>The Relay in pictures</h2>
-    <p class="calme">Every image comes straight from the game. Click to enlarge. Some screenshots show the French version.</p>
+    <p class="calme">Every image comes straight from the game. Click to enlarge.</p>
   </div>
   <div class="galerie" id="galerie"></div>
   <dialog id="visionneuse">
@@ -425,119 +474,19 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <!-- ============================== NEWS ============================== -->
 <section class="vue wrap" id="vue-nouveautes" data-vue="nouveautes" hidden>
-  <div class="pile" style="margin-bottom: 36px">
+  <div class="pile" style="margin-bottom: 28px">
     <p class="surtitre">News</p>
     <h2>Version history</h2>
+    <p class="lecture calme">The game updates itself: when a version comes out, an “Update” button appears in the main menu.</p>
   </div>
-  <div class="journal">
-    <div class="version">
-      <div><p class="num">0.11 – 0.32</p><p class="date">December 2026</p></div>
-      <ul>
-        <li><b>Endless multiplayer</b>: besides the quick 12-minute game, a long 24-minute game and an endless one, where the last one standing wins (or the best score when the host stops the game). The holographic sign can also go outside, on the station’s roof.</li>
-        <li><b>Bulk buying and visible upgrades</b>: choose how much fuel and how many parts to buy, with the unit price and a discount for large orders; the price of parts now changes every cycle. Upgraded modules show it (fans, lamps, cameras, cranes, gold corners at level 3), and a MENU button in the top right does what Escape does, with the mouse.</li>
-        <li><b>No more menu pauses</b>: opening Prices, Staff, Sector, Major projects or Licenses no longer pauses the game; the station keeps running.</li>
-        <li><b>Patient ships</b>: a ship now waits for its passengers to walk back aboard from the station before it leaves.</li>
-        <li><b>Fixes</b>: Escape properly closes every menu, a paused game stays paused, ships no longer cover the floor above, and License is now spelled the same everywhere.</li>
-        <li><b>Icon achievements and Shop</b>: 13 new achievements (28 in all), shown as an icon grid; the ones you haven’t earned stay question marks, left for you to discover. The Shop and Licenses also become a grid, with the price on each tile.</li>
-        <li><b>A livelier station</b>: grand projects now show on the station (dish, residential wing, shield, shipyard, guild crest), and so does Vasko’s shady crate. Docks can go at the end of any floor, no more black bars on wide screens, the top bar always shows everything, the game stays paused when you close a menu, and the main menu is shorter.</li>
-        <li><b>Shop</b> in the main menu: Licenses are now spent between runs (sectors, stations, modules, traits, perks), and a Cosmetics section is coming soon. The Staff menu becomes a band on the left, the building sheet keeps only the essentials, and welcome messages no longer clutter the screen.</li>
-        <li><b>Daily concession</b>: the same start for everyone, with its own leaderboard.</li>
-        <li><b>12 brand-new modules</b>: express dock, tandem dock (two ships at once), prestige dock, drone bay, exercise wheel (a crew member runs to produce energy), fuel generator, fusion reactor, hydroponic greenhouse, first-aid post, clinic, cryo pod, casino and holographic sign. Nine building tabs, each module with its preview.</li>
-        <li><b>Lighter Staff and Prices panels</b>: the essentials on one line, details on hover. The mouse wheel no longer zooms the station when the pointer is over a menu.</li>
-        <li><b>Tidier menus</b>: only one panel open at a time, each in its own place (building at the bottom, staff on the left, prices and sector on the right), and the station stays visible. New building menu with categories and a detailed sheet on hover.</li>
-        <li><b>13 new modules</b>: every room comes small, medium or large. Cabin (1 bed), dormitory (3) or crew quarters (6); workbench, workshop or large workshop; guard booth, security post or barracks; small and large recycler, fuel tank and large reservoir, locker and large warehouse, large reactor.</li>
-        <li><b>Lighter game screen</b>: the top bar keeps only credits, fuel, score and deadline (the rest appears when it matters, or always with the “Detailed top bar” option); one alert at a time; a shorter tutorial, one thing to do per step.</li>
-        <li><b>Easier to pick up</b>: a shorter main menu (leaderboard, achievements, archives and credits under “Progress”), the first game starts straight away with the tutorial, a “Quick game” button in setup, and in game, buttons that appear when they become useful, at most two alerts and three messages.</li>
-        <li><b>Cleaner multiplayer screen</b>: events become a small card on the right (auto-pick after 20 s) that no longer hides the station or closes your menus; fewer events, at most two alerts and two messages, automatic ship docking.</li>
-        <li><b>Clearer multiplayer</b>: a briefing before each game (the clock starts when everyone is ready), a lighter screen, and menus that no longer flicker or jump back to the top.</li>
-        <li><b>Multiplayer for up to 4</b>: duel, free-for-all or 2 vs 2, in 12-minute games at a fixed speed. Sector contracts to win, shields, a final rush, guild support and teamwork. <a href="#wiki-duel">Learn more</a>.</li>
-        <li><b>Duel with friends</b>: one on one, a station each, same start, no server (one hosts, the other joins with a code). The highest score wins, and five dirty tricks are allowed: pirates, sabotage, rumours, stealing customers, tip-offs. <a href="#wiki-duel">Learn more</a>.</li>
-        <li><b>Faster download</b> and a fixed main menu (the quote no longer covers the buttons).</li>
-        <li><b>Sharing</b>: a button at the end of a run copies your score and the game link; press kit and share buttons on the website.</li>
-        <li><b>Run summaries</b>: along with the anonymous stats, a short summary of every run (even abandoned ones) to spot what gets players stuck and what the game is missing.</li>
-        <li><b>The Relay mystery</b>: eight fragments of Elias Varn’s journal, the former manager, to discover by playing and reread in the Archives menu.</li>
-        <li><b>Crew reactions</b>: small icons above heads (alert, nickname, friendship, mourning).</li>
-        <li><b>Crew stories</b>: nicknames earned through feats, friendships, a memorial, and a logbook for every run.</li>
-        <li><b>Give feedback</b>: from the pause menu or the end screen, write directly to the team.</li>
-        <li><b>Anonymous end-of-run statistics</b> to balance the game (can be turned off in Options).</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.10</p><p class="date">November 2026</p></div>
-      <ul>
-        <li><b>English version</b>: the whole game is translated. Choose the language in Options; by default, French if Windows is in French, English otherwise.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.9</p><p class="date">November 2026</p></div>
-      <ul>
-        <li><b>Visible earnings</b>: each payment rises above the dock, in gold for big amounts.</li>
-        <li><b>End-of-run chart</b>: your till cycle by cycle, with paid and missed deadlines.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.8</p><p class="date">November 2026</p></div>
-      <ul>
-        <li><b>9 new licences</b> (19 in total): working capital, recruitment office, lawyer, negotiator, address book, urban planner, veterans, expanded crew, reprieve.</li>
-        <li><b>4 challenges</b> to pick before a run: Green energy, Skeleton crew, Lone wolf, Empty till. More score, and 3 licences on the first success.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.7</p><p class="date">November 2026</p></div>
-      <ul>
-        <li><b>Major projects</b> (O key): beacon, residential wing, shield, shipyard, guild headquarters. Big works with a permanent effect, worth score.</li>
-        <li><b>Late-game threats</b>: blockade, great raid, major storm and the Company's buyout offer.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.6</p><p class="date">November 2026</p></div>
-      <ul>
-        <li><b>Starting stations</b>: the Relay, the Wreck (worn but rich) and the Outpost (military), unlocked with licences.</li>
-        <li><b>Concession conditions</b>: a perk and a drawback drawn each run, redrawable once.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.5</p><p class="date">November 2026</p></div>
-      <ul>
-        <li><b>Adjacency</b>: module placement matters. Workshop next to a dock, market next to the warehouse, canteen, infirmary or recycler near the quarters, security near a dock: each pair gives a bonus. The reactor heats its neighbors.</li>
-        <li>Staff stats renamed Work, Stamina and Morale, shown as even squares.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.4</p><p class="date">November 2026</p></div>
-      <ul>
-        <li><b>World leaderboard</b>: the longest run wins. Pick a nickname in the game; finished runs are sent automatically.</li>
-        <li><b>Automatic updates</b>: when a new version comes out, an “Update” button appears in the menu. One click and the game downloads, checks, replaces and restarts itself. Save and licences are kept.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.3</p><p class="date">November 2026</p></div>
-      <ul>
-        <li><b>The goal is the score.</b> It's shown live at the top of the screen, and the end screen announces new records.</li>
-        <li><b>Owner mode.</b> After buying the station, the run goes on: a sector tax replaces the deadlines, licences are bought with credits, and you retire whenever you want.</li>
-        <li><b>Staff stats</b>: rarity now comes from their total, instead of being random.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.2</p><p class="date">November 2026</p></div>
-      <ul>
-        <li><b>The buyout</b>, <b>Threat levels 1 to 5</b>, <b>achievements</b>, a <b>quick guide</b> (H key) and <b>remappable keys</b>.</li>
-        <li><b>Missions</b>, <b>module upgrades</b>, <b>live crises</b> (spreading fires, boarding pirates), staff rarities and alien employees.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.1</p><p class="date">November 2026</p></div>
-      <ul>
-        <li>First playable prototype: cross-section station, ships, prices, staff, energy and oxygen, Company deadlines, choice events, licences, autosave, tutorial, music and sound.</li>
-      </ul>
-    </div>
-  </div>
+  <div class="journal" id="journal"></div>
+  <div class="filtres" style="margin-top: 20px" id="filtres" role="group" aria-label="Filter versions"></div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>Dockfall • prototype 0.22 • made with Godot 4 • <a href="#presse">Press kit</a> • <a href="#partager">Share</a></span>
+    <span>Dockfall • prototype 0.32 • made with Godot 4 • <a href="#presse">Press kit</a> • <a href="#partager">Share</a></span>
     <span>Site fonts: VT323 and IBM Plex (OFL license)</span>
   </div>
 </footer>
@@ -565,17 +514,33 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     ['Dock S', '4fd1c5', 600, '-1', 10, 'Small dock: miners and smugglers only. Always at the end of a floor.'],
     ['Dock M', '35a89d', 1100, '-1', 15, 'Large dock: every ship. Post: trade, refueling goes twice as fast.'],
     ['Workshop', 'd9822b', 1200, '-3', 15, '2 mechanic posts: repairs docked ships and broken-down modules.'],
-    ['Quarters', '7a5c9e', 700, '-1', 5, '3 beds. One bed per person is needed to hire and to sleep.'],
+    ['Dormitory', '7a5c9e', 700, '-1', 5, '3 beds. One bed per person is needed to hire and to sleep.'],
     ['Infirmary', 'dfe7f2', 800, '-2', 10, 'One doctor post: the injured and sick heal 4 times faster.'],
     ['Warehouse', '8a7b62', 500, '0', 5, '40 more spare parts in stock.'],
     ['Market', '8fd16a', 1000, '-2', 10, 'Ships sell their cargo here, you take a commission. Post: trade.'],
     ['Security post', 'c0392b', 700, '-1', 10, '2 officers: each counts double against pirates and discourages inspectors.'],
     ['Reactor', 'e5484d', 1800, '+14', 25, 'Licence. A big energy producer; without a technician on duty, beware of incidents.'],
     ['Canteen', 'd9a441', 900, '-2', 10, 'Licence. Docked crews eat here: 30 ¢ per person per cycle.'],
+    ['Exercise wheel', 'c9a227', 700, '+8', 4, 'Someone runs in a giant wheel: up to +8 energy while they run. They tire quickly.'],
+    ['Fuel generator', 'b0563a', 1100, '+10', 8, '+10 energy with nobody on duty, but burns 20 u of fuel per cycle.'],
+    ['Holographic sign', 'e05fd0', 1300, '-2', 10, '20 % more ships. Goes inside the station or outside, on the roof.'],
+  ];
+  const VARIANTES = [
+    ['Dormitory', 'Cabin (1 bed, 300 ¢)', 'Crew quarters (6 beds, 1,500 ¢)'],
+    ['Workshop', 'Workbench (1 post, 650 ¢)', 'Large workshop (3 posts, 2,000 ¢) • Drone bay (no crew, 2,400 ¢)'],
+    ['Security post', 'Guard booth (1 officer, 400 ¢)', 'Barracks (4 officers, 1,500 ¢)'],
+    ['Recycler', 'Small recycler (4 places, 500 ¢)', 'Large recycler (16 places, 1,700 ¢) • Hydroponic greenhouse (6 places and morale, 1,200 ¢)'],
+    ['Tank', 'Fuel tank (150 u, 300 ¢)', 'Large reservoir (600 u, 1,000 ¢)'],
+    ['Warehouse', 'Locker (20 parts, 300 ¢)', 'Large warehouse (80 parts, 900 ¢)'],
+    ['Infirmary', 'First-aid post (care ×2, 450 ¢)', 'Clinic (2 doctors, 2,000 ¢) • Cryo pod (no doctor, 1,600 ¢)'],
+    ['Reactor', '-', 'Fusion reactor (+24 energy, 3,200 ¢)'],
+    ['Dock S', 'Express dock (refuel ×2, 1,000 ¢)', '-'],
+    ['Dock M', '-', 'Tandem dock (2 ships, 2,200 ¢) • Prestige dock (reputation, 2,400 ¢)'],
+    ['Canteen', '-', 'Casino (earnings ×2.5, but the Company is watching, 2,400 ¢)'],
   ];
   const AMELIORATIONS = [
     ['Workshop', '+1 mechanic post, work +25 %'], ['Dock S and M', 'refueling 30 % faster, work +25 %'],
-    ['Recycler', '+4 oxygen places, work +25 %'], ['Tank', '+150 u of fuel'], ['Quarters', '+2 beds'],
+    ['Recycler', '+4 oxygen places, work +25 %'], ['Tank', '+150 u of fuel'], ['Dormitory', '+2 beds'],
     ['Infirmary', 'care 25 % faster'], ['Warehouse', '+40 parts'], ['Market', 'trade 25 % faster'],
     ['Security post', '+1 officer post, defense +25 %'], ['Reactor', '+6 energy'], ['Canteen', 'meals 25 % more profitable'],
   ];
@@ -601,14 +566,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     ['Stamina', 'Their fatigue (less is better)', '115 %', '100 %', '90 %', '80 %', '65 %'],
     ['Morale', 'The floor of their morale', '0', '0', '10', '25', '40'],
   ];
-  const SUCCES = [
-    ['Owner', 'Buy the station for the first time.'], ['Punctual', 'Buy the station without missing a deadline.'],
-    ['Nobody left behind', 'Buy the station without losing anyone.'], ['Globetrotter', 'Buy the station in all three sectors.'],
-    ['Against the winds and the Company', 'Buy the station at Threat 5.'], ['Hub', 'Serve 100 ships in one run.'],
-    ['Full vault', 'Have 10,000 ¢ in the till.'], ['Not on my dock', 'Repel a boarding.'], ['Firefighters', 'Put out a fire.'],
-    ['Rare gem', 'Have a legendary employee on the team.'], ['Top of the range', 'Bring a module to level 3.'],
-    ['Always up for it', 'Complete 5 missions in one run.'], ['Make or break', 'Buy the station with a challenge.'],
-  ];
   const tableau = (entetes, lignes) => '<div class="tableau"><table><thead><tr>' + entetes.map(e => '<th>' + e + '</th>').join('') +
     '</tr></thead><tbody>' + lignes.map(l => '<tr>' + l.map(c => '<td' + (typeof c === 'number' || /^[+\-]?\d/.test(String(c)) ? ' class="n"' : '') + '>' + c + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
   const prix = n => n.toLocaleString('en-US') + ' ¢';
@@ -623,11 +580,11 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li>Let the first ships dock. Docking is automatic; you can switch to radar mode to accept or refuse each request.</li>
         <li>Open <b>Prices</b> (T): set your prices and buy fuel from the tanker and parts from the supplier before you run out.</li>
         <li>Open <b>Staff</b> (P): check that everyone holds a post that matches their job.</li>
-        <li>Build (C) quarters before hiring: one bed per person is needed.</li>
+        <li>Build (C) a dormitory before hiring: one bed per person is needed.</li>
         <li>Watch the <b>DEADLINE</b> box at the top right: the amount and the cycles left before the payment.</li>
       </ul>
-      <div class="encart">A cycle lasts 2 minutes at normal speed. Space pauses; 1, 2 and 3 change the speed. The H key opens the quick guide at any time.</div>
-      <figure><img class="capture" src="../images/en/tutoriel.png" alt="The first tutorial tip." loading="lazy"><figcaption>The tutorial walks you through your first run.</figcaption></figure>` },
+      <div class="encart">A cycle lasts 2 minutes at normal speed. Menus don't pause the game: Space (or the ⏸ button at the top) does. 1, 2 and 3 change the speed, the H key opens the quick guide and the MENU button, at the top right, opens the pause menu.</div>
+      <figure><img class="capture" src="../images/en/preparation.png" alt="The preparation screen: sector, starting station and Threat level." loading="lazy"><figcaption>Preparation: the sector, the starting station and the Threat level.</figcaption></figure>` },
     { id: 'echeances', titre: 'Score and buyout', corps: `
       <p>The goal of Dockfall is the <b>highest score</b>. It's shown live in yellow at the top of the screen: it's what you keep if the run ends now. At the end of a run, it turns into licences (one per 60 points) and the menu keeps your record.</p>
       ${tableau(['What counts', 'Points'], [['Each cycle survived', 10], ['Each 100 ¢ paid to the Company', 1], ['Your best reputation', '1 per point'], ['Each survivor at the end', 25], ['Buying the station', 500], ['Each major project completed', '200 to 700'], ['Each Threat level', '+20 % on the total']])}
@@ -663,14 +620,23 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </ul>
       <div class="encart compagnie">Vega changes target from time to time: Ines Calder slashes her prices on fuel or on repairs. Keep an ear on the radio.</div>` },
     { id: 'stocks', titre: 'Fuel and parts', corps: `
-      <p><b>Fuel</b> is bought in batches from the tanker, whose price changes every cycle. The <b>tank</b> increases your capacity. Without fuel, ships that came to refuel leave unhappy.</p>
-      <p><b>Spare parts</b> are bought from the supplier. The workshop uses them to repair ships, and idle mechanics use them to maintain worn modules. The <b>warehouse</b> increases your stock.</p>
-      <p>Each purchase brings a delivery ship that docks at your station for a few seconds.</p>` },
+      <p><b>Fuel</b> is bought from the tanker and <b>spare parts</b> from the supplier, in the <b>Prices</b> panel (T). Pick the quantity (or click <b>Max</b> to fill what your till and storage allow): the panel shows the unit price, the total and the discount.</p>
+      <h3>Prices that move</h3>
+      <p>Both prices change <b>every cycle</b>: fuel between 6 and 9 ¢ per unit, parts between 11 and 20 ¢. A hint tells you whether it's a good price, an average price or expensive. The Negotiator licence lowers both by 10 %.</p>
+      <h3>Buying in bulk</h3>
+      ${tableau(['Discount', 'Fuel', 'Parts'], [['-5 %', 'from 50 u', 'from 10 parts'], ['-10 %', 'from 100 u', 'from 20 parts'], ['-20 %', 'from 200 u', 'from 40 parts']])}
+      <p>The <b>tank</b> raises your fuel capacity, the <b>warehouse</b> your parts storage: more room also means bigger discounts. Without fuel, ships that came to refuel leave unhappy. The workshop uses parts to repair ships, and idle mechanics use them to maintain worn modules.</p>
+      <p>Each purchase brings a delivery ship that docks at your station for a few seconds.</p>
+      <figure><img class="capture" src="../images/en/tarifs.png" alt="The Prices panel: service prices and bulk buying." loading="lazy"><figcaption>The Prices panel: service prices, then fuel and parts, with quantity, discount and total.</figcaption></figure>` },
     { id: 'modules', titre: 'Modules', corps: `
-      <p>Open <b>Build</b> (C), pick a module then a dotted slot. The station can grow 3 floors up and 4 floors down; docks always go at the end of a floor, facing space.</p>
+      <p>Open <b>Build</b> (C): modules are sorted into nine tabs (docking, mechanics, energy, oxygen, care, storage, trade, crew, security). Pick a module then a dotted slot. The station can grow 3 floors up and 4 floors down; docks go at the end of any floor, facing space. Solar panels and the <b>holographic sign</b> also go on the roof.</p>
       ${tableau(['Module', 'Price', 'Energy', 'Upkeep', 'Role'], MODULES.map(m => ['<span class="pastille" style="background:#' + m[1] + '"></span>' + m[0], prix(m[2]), m[3], prix(m[4]), m[5]]))}
+      <h3>Small, medium or large</h3>
+      <p>Most modules come in several sizes and versions. A variant does the same job as its base module, smaller and cheaper, or bigger and more efficient.</p>
+      ${tableau(['Base module', 'Small', 'Large or special'], VARIANTES)}
       <h3>Upgrades</h3>
-      <p>Click a module to open its sheet, then <b>Upgrade</b>. Level 2 costs 60 % of the module's price, level 3 costs 120 %. An upgraded module uses a bit more energy and upkeep.</p>
+      <p>Click a module to open its sheet, then <b>Upgrade</b>. Level 2 costs 60 % of the module's price, level 3 costs 120 %. An upgraded module uses a bit more energy and upkeep, and <b>it shows</b>: a trim in its color at level 2, golden corners and extra equipment at level 3 (fans, lamps, cameras, gantry crane…).</p>
+      <figure><img class="capture" src="../images/en/ameliorations.png" alt="Modules at levels 1, 2 and 3." loading="lazy"><figcaption>The same module at levels 1, 2 and 3: the equipment grows with each upgrade.</figcaption></figure>
       ${tableau(['Module', 'Each extra level'], AMELIORATIONS)}
       <h3>Wear and breakdowns</h3>
       <p>A working module wears out. Below 35 % integrity, it may break down at the end of each cycle. Idle mechanics maintain it, one part per 10 integrity points.</p>` },
@@ -691,9 +657,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li>A module's sheet lists what its neighbors bring it, or suggests good neighbors if it has none.</li>
         <li>In build mode, the hovered slot tells you in advance what effects it will bring.</li>
       </ul>
-      <div class="encart">The reactor is powerful but hot: isolate it at the end of a floor, or next to a module whose wear matters little, like a warehouse.</div>` },
+      <div class="encart">The reactor is powerful but hot: isolate it at the end of a floor, or next to a module whose wear matters little, like a warehouse.</div>
+      <figure><img class="capture" src="../images/en/voisinage.png" alt="Build mode: the hovered slot announces an adjacency bonus." loading="lazy"><figcaption>Building an infirmary above a dormitory: the effect shows before you even place it.</figcaption></figure>` },
     { id: 'energie', titre: 'Energy and oxygen', corps: `
-      <p>Solar panels (+6) and the reactor (+14) produce energy; almost every other module consumes it. The balance is shown at the top of the screen.</p>
+      <p>Solar panels (+6), the exercise wheel (up to +8), the fuel generator (+10) and the reactor (+14, or +24 for the fusion reactor) produce energy; almost every other module consumes it. The balance is shown at the top of the screen.</p>
       <p>During a <b>shortage</b>, the station shuts modules down in this order: canteen, market, workshop, docks, security, quarters, infirmary, tank, and the recycler last. You can change the order by setting a module's <b>priority</b> on its sheet (low, normal, high).</p>
       <p><b>Oxygen</b> drops when there are more people on board than places in the recyclers, visiting crews included. At 0 %, a crew member dies every 60 seconds.</p>` },
     { id: 'projets', titre: 'Major projects', corps: `
@@ -750,7 +717,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li><b>Epidemic</b>: a sick crew at the dock can infect yours.</li>
         <li><b>Poaching</b>: Ines Calder tries to hire one of your employees.</li>
       </ul>
-      <figure><img class="capture" src="../images/en/evenement.png" alt="A poaching event: Ines Calder makes an offer to Mara Ilves." loading="lazy"><figcaption>An event: Ines Calder tries to poach Mara. Raise, persuade, or let her go.</figcaption></figure>` },
+      <figure><img class="capture" src="../images/en/incendie.png" alt="A fire in the workshop, the module sheet open." loading="lazy"><figcaption>The workshop is burning: the crew is on its way, the module sheet follows the fight.</figcaption></figure>` },
     { id: 'missions', titre: 'Missions', corps: `
       <p>From time to time, a character offers you a small mission. The <b>MISSIONS</b> tab, on the left edge of the screen, blinks when an offer arrives. Click it or press M to open the panel.</p>
       ${tableau(['Who', 'Mission'], [['Vasko Hale', 'Serve 3 ships by the end of the cycle, or take in 600 ¢ in services.'], ['Oskar Brenn', 'Sell 120 u of fuel within the cycle.'], ['Lyra Vance', 'No unhappy customer during the cycle.'], ['Cdr Ayo Korr', 'Deliver 10 spare parts right away.'], ['A docked captain', 'Repair their ship in under 40 seconds.']])}
@@ -784,7 +751,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     { id: 'secteurs', titre: 'Sectors', corps: `
       ${tableau(['Sector', 'Customers', 'Prices', 'Pirates', 'Unlocked by'], [['Tarn Belt', 'Miners and freighters, a few liners.', '×1', 'rare', 'From the start'], ['Nox Fringes', 'Smuggling and pirates.', '×1.15', 'frequent', '5 licences'], ['Pell Ring', 'Luxury liners and wealthy freighters. Vega is fierce and oxygen goes fast.', '×1.25', 'few', '6 licences']])}` },
     { id: 'licences', titre: 'Licences', corps: `
-      <p>At the end of each run, your score turns into <b>licences</b> (one per 60 points). You spend them on the preparation screen, and they stay yours for all following runs. Once the station is bought, you can also buy them in the game with your credits: 1,500 ¢ per licence point (a reactor, at 4 licences, costs 6,000 ¢).</p>
+      <p>At the end of each run, your score turns into <b>licences</b> (one per 60 points). You spend them in the <b>Shop</b> in the main menu, and they stay yours for all following runs. Once the station is bought, you can also buy them in the game with your credits: 1,500 ¢ per licence point (a reactor, at 4 licences, costs 6,000 ¢).</p>
       ${tableau(['Licence', 'Cost', 'Effect'], [['Module: reactor', 4, '+14 energy, but incidents without a technician.'], ['Module: canteen', 3, 'Charges visiting crews for meals.'], ['Trait: tireless', 2, 'Candidates who get tired less.'], ['Trait: loyal', 2, 'Candidates Vega can’t poach.'], ['Trait: former pirate', 3, 'Candidates formidable against pirates.'], ['Trait: insomniac', 2, 'Candidates who sleep little, at the cost of their morale.'], ['Sector: Nox Fringes', 5, 'Smuggling, pirates and richer customers.'], ['Sector: Pell Ring', 6, 'Luxury liners, generous customers, fierce Vega.'], ['Station: the Wreck', 3, 'Start on a worn-out wreck, but with more credits.'], ['Station: the Outpost', 4, 'Start on a former military base, with a security post.'], ['Working capital', 2, '+500 ¢ in the till at the start of every run.'], ['Recruitment office', 2, '2 extra candidate draws during preparation.'], ['Business lawyer', 2, 'Conditions can be redrawn 2 times instead of once.'], ['Negotiator', 3, 'Tanker and supplier 10 % cheaper.'], ['Address book', 3, 'Missions pay 30 % more.'], ['Urban planner', 3, 'Major projects open one deadline earlier.'], ['Veterans', 4, 'Each candidate gets +1 in their weakest stat.'], ['Expanded crew', 5, '4 people at the start instead of 3.'], ['Reprieve', 6, 'The first missed deadline of each run is forgiven.']])}
       <h3>Challenges</h3>
       <p>At the “station” step of the preparation, you can pick a challenge: a constraint for the whole run, in exchange for more score. Buying the station with a challenge completes it; the first time, it earns <b>3 licences</b> and the “Make or break” achievement.</p>
@@ -793,8 +760,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p>Buying the station unlocks the next <b>Threat</b> level, up to 5. You choose it below the sectors, on the preparation screen. Each level keeps the effects of the previous ones and multiplies the score (+20 % per level).</p>
       ${tableau(['Level', 'What changes'], [[0, 'The Company’s usual terms.'], [1, 'Deadlines 15 % heavier.'], [2, 'Crises 25 % more frequent.'], [3, 'Start with 2,200 ¢ instead of 3,000 ¢.'], [4, 'Vasko holds more grudges, tanker 20 % more expensive.'], [5, 'A single missed deadline and the station is seized.']])}` },
     { id: 'succes', titre: 'Achievements', corps: `
-      <p>Thirteen achievements, viewable from the main menu. They're kept from one run to the next.</p>
-      ${tableau(['Achievement', 'Condition'], SUCCES)}` },
+      <p><b>28 achievements</b>, viewable from the main menu (Progress › Achievements). They're kept from one run to the next and shown as a grid of icons.</p>
+      <p>The ones you haven't earned yet stay <b>question marks</b>: it's up to you to discover them. Some come from buying the station under tough conditions, others from holding firm through crises, others still from building an extraordinary station.</p>
+      <figure><img class="capture" src="../images/en/succes.png" alt="The achievements grid, some still hidden." loading="lazy"><figcaption>Half of the achievements earned: the rest are waiting to be discovered.</figcaption></figure>` },
     { groupe: 'Multiplayer' },
     { id: 'duel', titre: 'Multiplayer', corps: `
       <p>Up to <b>4 friends</b>, each on their own computer and with no server: each runs their own station, at the same time and from the same start. Three lengths to choose from, always at a <b>fixed speed, the same for everyone, with no pause</b>: <b>quick</b> (12 minutes, the highest score at the 3rd deadline wins), <b>long</b> (24 minutes, 6 deadlines) or <b>endless</b> (the last one standing wins, or the highest score when the host stops the game).</p>
@@ -814,7 +782,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li><b>Sector contracts</b>: every 3 cycles, a contract for everyone (serve ships, take in credits, sell fuel, bill repairs). The first to complete it wins <b>+600 ¢ and +120 score</b>.</li>
         <li><b>Dirty tricks</b> (D key): bought against the opponent of your choice. <b>Shield</b> (500 ¢): stops the next dirty trick received within 2 cycles.</li>
         <li><b>Guild support</b>: at each deadline, the last player in the standings gets 800 ¢ to catch up.</li>
-        <li><b>Final rush</b>: in the last 2 cycles, dirty tricks are half price and contract rewards are doubled.</li>
+        <li><b>Final rush</b> (quick and long games): in the last 2 cycles, dirty tricks are half price and contract rewards are doubled.</li>
+        <li><b>Endless</b>: no rush; the game goes on as long as at least two stations are standing, and only the host can stop it (“Stop the game” button in the pause menu).</li>
         <li><b>In teams</b>: send 500 ¢ to a teammate, once per cycle.</li>
         <li>A seized station is eliminated; if no opponent is left standing, the game ends. Leaving the game counts as a forfeit.</li>
       </ul>
@@ -824,11 +793,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         ['Rumour', prix(400), '2 cycles', 'Reputation -10'],
         ['Steal customers', prix(600), '2.5 cycles', '-35% ships for them, +35% for you, for 1 cycle'],
         ['Tip-off', prix(800), '4 cycles', 'A Company inspector shows up'],
-      ])}` },
+      ])}
+      <figure><img class="capture" src="../images/en/multijoueur.png" alt="The multiplayer lobby." loading="lazy"><figcaption>The lobby: the host picks the mode, sector, threat and game length.</figcaption></figure>` },
     { groupe: 'Practical' },
     { id: 'touches', titre: 'Keys', corps: `
       <p>Shortcuts can be changed in <b>Options › Keyboard keys</b>, in the main menu. Here are the default keys.</p>
-      ${tableau(['Key', 'Action'], [['<kbd>C</kbd>', 'Build'], ['<kbd>P</kbd>', 'Staff'], ['<kbd>T</kbd>', 'Prices, tanker and supplier'], ['<kbd>S</kbd>', 'Sector: Vega, captains, inspection'], ['<kbd>M</kbd>', 'Missions panel'], ['<kbd>O</kbd>', 'Major projects (after the 2nd deadline)'], ['<kbd>L</kbd>', 'Licences (once owner)'], ['<kbd>A</kbd>', 'General alert'], ['<kbd>Space</kbd>', 'Pause'], ['<kbd>H</kbd>', 'Quick guide'], ['<kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd>', 'Normal speed, ×2, ×3 (fixed)'], ['<kbd>Esc</kbd>', 'Close a panel, pause menu (fixed)'], ['Wheel', 'Zoom'], ['Arrows, middle click', 'Move the view'], ['<kbd>F11</kbd>', 'Fullscreen (fixed)']])}` },
+      ${tableau(['Key', 'Action'], [['<kbd>C</kbd>', 'Build'], ['<kbd>P</kbd>', 'Staff'], ['<kbd>T</kbd>', 'Prices, tanker and supplier'], ['<kbd>S</kbd>', 'Sector: Vega, captains, inspection'], ['<kbd>M</kbd>', 'Missions panel'], ['<kbd>O</kbd>', 'Major projects (after the 2nd deadline)'], ['<kbd>L</kbd>', 'Licences (once owner)'], ['<kbd>A</kbd>', 'General alert'], ['<kbd>D</kbd>', 'Dirty tricks (multiplayer)'], ['<kbd>Space</kbd>', 'Pause'], ['<kbd>H</kbd>', 'Quick guide'], ['<kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd>', 'Normal speed, ×2, ×3 (fixed)'], ['<kbd>Esc</kbd> or MENU button', 'Close a panel, pause menu (fixed)'], ['Wheel', 'Zoom'], ['Arrows, middle click', 'Move the view'], ['<kbd>F11</kbd>', 'Fullscreen (fixed)']])}` },
   ];
   const PAGES = ARTICLES.filter(a => a.id);
 
@@ -847,14 +817,21 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
   // ---------------------------------------------------------------- screenshots
   const CAPTURES = [
-    ['en/station.png', 'A miner leaves and pays; the recycler reaches level 2.'],
-    ['en/tutoriel.png', 'The tutorial welcomes you to the Relay.'],
-    ['en/evenement.png', 'Ines Calder tries to poach Mara.'],
-    ['en/personnel.png', 'The Staff panel and an employee’s sheet.'],
-    ['en/equipe.png', 'Picking the starting crew.'],
-    ['incendie.png', 'Fire in the workshop: the crew runs to put it out (French version).'],
-    ['abordage.png', 'Boarding: three pirates on board (French version).'],
-    ['victoire.png', 'The station is bought: carry on as owner or retire (French version).'],
+    ['en/station.png', 'A well-oiled station: five floors, a freighter docked and the holographic sign on the roof.'],
+    ['en/incendie.png', 'Fire in the workshop: the crew runs to put it out, the module sheet follows the fight.'],
+    ['en/abordage.png', 'Boarding: one pirate still aboard, the crew fights in the corridors.'],
+    ['en/tarifs.png', 'Prices: the price of each service, and bulk buying of fuel and parts.'],
+    ['en/construire.png', 'Build: 38 modules in nine categories, each with its sheet.'],
+    ['en/ameliorations.png', 'Upgraded modules: a trim at level 2, golden corners and equipment at level 3.'],
+    ['en/personnel.png', 'The Staff panel: each post, its ideal job, and the crew.'],
+    ['en/missions.png', 'The missions panel, with a mission in progress.'],
+    ['en/voisinage.png', 'Adjacency: the hovered slot announces its bonus before you even build.'],
+    ['en/multijoueur.png', 'The multiplayer lobby: up to 4 players, in quick, long or endless games.'],
+    ['en/preparation.png', 'Preparation: sector, starting station and Threat level.'],
+    ['en/equipe.png', 'Preparation: picking your crew out of six candidates.'],
+    ['en/succes.png', '28 achievements, many of them secret until you earn them.'],
+    ['en/boutique.png', 'The Shop: licences you earn are spent between runs.'],
+    ['en/victoire.png', 'The station is bought: carry on as owner or retire.'],
     ['en/menu.png', 'The main menu.'],
   ];
   const galerie = document.getElementById('galerie');
@@ -892,7 +869,126 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     remplir('/api/scores?jour=' + jour, 'jour-etat', 'jour-tableau', 'jour-lignes');
   }
 
-  // ---------------------------------------------------------------- tab navigation (#accueil, #wiki-modules…)
+  const TXT = { derniere: 'Latest version', toutVoir: 'Show the %d earlier versions', moinsVoir: 'Hide earlier versions', toutJournal: 'Full version history' };
+  // ---------------------------------------------------------------- version history (the first one is the live version)
+  const JOURNAL = [
+    ['0.32', 'December 6, 2026', 'Endless multiplayer', [
+      '<b>Three lengths in multiplayer</b>: quick game (12 minutes, 3 deadlines), long (24 minutes, 6 deadlines) or <b>endless</b>, where the last one standing wins, or the highest score when the host stops the game.',
+      'In endless mode, there’s no final rush and guild support keeps coming at every deadline.',
+      '<b>Sign on the roof</b>: the holographic sign can be placed outside, above the station, on a mast.']],
+    ['0.31', 'December 6, 2026', 'Bulk buying and visible upgrades', [
+      '<b>Bulk buying</b>: choose how much fuel and how many parts to buy, with the unit price and the total. The more you buy, the cheaper it gets: up to -20 %.',
+      '<b>Part prices vary</b> every cycle, between 11 and 20 ¢: the panel tells you whether it’s a good time to buy.',
+      '<b>Visible upgrades</b>: an upgraded module changes its look (fans, lamps, cameras, gantry crane, surgical light…), with a trim at level 2 and golden corners at level 3.',
+      '<b>MENU button</b> at the top right: everything the Esc key does, with the mouse.']],
+    ['0.30', 'December 6, 2026', 'Menus without pause', [
+      'Opening Prices, Staff, Sector, Major projects or Licences no longer pauses the game: the station keeps running while you handle your business.']],
+    ['0.29', 'December 6, 2026', 'Patient ships', [
+      'A ship waits for its passengers who went to visit the station to come back aboard before leaving.']],
+    ['0.28', 'December 6, 2026', 'Fixes', [
+      'The Esc key properly closes every menu and pause stays paused.',
+      'Ships no longer cover the floor above.']],
+    ['0.27', 'December 6, 2026', 'Achievements and Shop as icons', [
+      '<b>13 new achievements</b> (28 in total), shown as a grid of icons. The ones you haven’t earned yet stay question marks, waiting to be discovered.',
+      'The Shop and Licences also become grids, with the price on each tile.']],
+    ['0.26', 'December 6, 2026', 'A livelier station', [
+      '<b>Major projects show up</b> on the station: dish, residential wing, shield, shipyard, guild crest. So does Vasko’s shady crate.',
+      'Docks can go at the end of any floor.',
+      'No more black bars on wide screens, and the top bar shows everything at all times.',
+      'Shorter main menu.']],
+    ['0.25', 'December 6, 2026', 'The Shop', [
+      '<b>Shop</b> in the main menu: licences are spent there between runs (sectors, stations, modules, personalities, perks).',
+      'The Staff panel becomes a strip on the left of the screen, and the build sheet keeps only the essentials.',
+      'Welcome messages no longer clutter the screen.']],
+    ['0.24', 'December 6, 2026', '12 brand-new modules', [
+      '<b>New modules</b>: express dock, tandem dock (two ships at once), prestige dock, drone bay, exercise wheel (a crew member runs to make energy), fuel generator, hydroponic greenhouse, first-aid post, clinic, cryo pod, casino and holographic sign.',
+      'Lighter Staff and Prices panels: the essentials on one line, details on hover.',
+      'The mouse wheel no longer zooms the station when the mouse is over a menu.']],
+    ['0.23', 'December 5, 2026', 'Modules in three sizes', [
+      '<b>Every room in small, medium or large</b>: cabin (1 bed), dormitory (3) or crew quarters (6); workbench, workshop or large workshop; guard booth, security post or barracks; small and large recycler, fuel tank and large reservoir, locker and large warehouse, fusion reactor.',
+      '<b>New build menu</b> in nine categories, with a preview of each module and a detailed sheet on hover.',
+      'Tidier menus: one panel open at a time, each in its place, and the station stays visible.']],
+    ['0.22', 'December 5, 2026', 'Lighter game screen', [
+      'The top bar keeps only credits, fuel, score and deadline (the rest appears when it matters).',
+      'One alert at a time, and a shorter tutorial: one thing to do per step.']],
+    ['0.21', 'December 5, 2026', 'Easier to pick up', [
+      'Tighter main menu: leaderboard, achievements, archives and credits grouped under “Progress”.',
+      'The first run starts right away with the tutorial, and a “Quick game” button skips the preparation.',
+      'In the game, buttons appear when they become useful.']],
+    ['0.20', 'December 5, 2026', 'Cleaner multiplayer screen', [
+      'Events become a small card on the right (automatic choice after 20 s) that no longer hides the station.',
+      'Fewer events and messages, automatic ship docking.']],
+    ['0.19', 'December 5, 2026', 'Clearer multiplayer', [
+      '<b>Briefing</b> before each game: the clock starts when everyone is ready.',
+      'Lighter screen, and menus that no longer flicker or jump back to the top.']],
+    ['0.18', 'December 3, 2026', 'Multiplayer up to 4', [
+      '<b>Three modes</b>: duel, free-for-all or 2 vs 2, at a fixed speed.',
+      'Sector contracts to win, shield, final rush, guild support and team help. <a href="#wiki-duel">Learn more</a>.']],
+    ['0.17', 'December 3, 2026', 'Duel with friends', [
+      '<b>One on one</b>, each with their own station, same start, no server: one hosts, the other joins with a code.',
+      'The highest score wins, and five dirty tricks are allowed: pirates, sabotage, rumour, customer theft, tip-off.']],
+    ['0.16', 'November 18, 2026', 'Faster download', [
+      'The game downloads faster, and the main menu quote no longer covers the buttons.']],
+    ['0.15', 'November 18, 2026', 'Sharing', [
+      'A button at the end of a run copies your score and the game’s link.',
+      'Press kit and share buttons on the website.']],
+    ['0.14', 'November 18, 2026', 'Run summaries', [
+      'Along with the anonymous statistics, a short summary of each run (even abandoned ones) to spot what gets in the way and what the game is missing.']],
+    ['0.13', 'November 18, 2026', 'The mystery of the Relay', [
+      '<b>Eight fragments of Elias Varn’s journal</b>, the former manager, to discover while playing and reread in the Archives menu.',
+      '<b>Crew reactions</b>: small icons above their heads (alert, nickname, friendship, grief).']],
+    ['0.12', 'November 18, 2026', 'Daily concession', [
+      '<b>Daily concession</b>: the same start for everyone, with its own leaderboard.',
+      '<b>Crew stories</b>: nicknames earned through exploits, friendships, a memorial, and a logbook for every run.']],
+    ['0.11', 'November 18, 2026', 'Give feedback', [
+      '<b>Give feedback</b>: from the pause menu or the end screen, write directly to the team.',
+      '<b>Anonymous end-of-run statistics</b> to balance the game (can be turned off in Options).']],
+    ['0.10', 'November 2026', 'English version', [
+      'The whole game is translated. The language is chosen in Options; by default, French if Windows is in French, English otherwise.']],
+    ['0.9', 'November 2026', 'Visible earnings', [
+      'Each payment rises above the dock, in gold for big sums.',
+      '<b>End-of-run chart</b>: the till cycle by cycle, with deadlines paid and missed.']],
+    ['0.8', 'November 2026', 'Licences and challenges', [
+      '<b>9 new licences</b> (19 in all): working capital, recruitment office, lawyer, negotiator, address book, urban planner, veterans, expanded crew, reprieve.',
+      '<b>4 challenges</b> to pick before a run: Green energy, Skeleton crew, Lone wolf, Empty till. More score, and 3 licences the first time.']],
+    ['0.7', 'November 2026', 'Major projects', [
+      '<b>Major projects</b> (O key): beacon, residential wing, shield, shipyard, guild headquarters. Big works with a permanent effect, worth score.',
+      '<b>Late-game threats</b>: blockade, great raid, major storm and the Company’s buyout offer.']],
+    ['0.6', 'November 2026', 'Starting stations', [
+      '<b>Three stations</b>: the Relay, the Wreck (worn but rich) and the Outpost (military).',
+      '<b>Concession conditions</b>: a perk and a drawback drawn each run, redrawable once.',
+      'Preparation in three steps: sector, station, crew.']],
+    ['0.5', 'November 2026', 'Adjacency', [
+      '<b>Module placement matters</b>: workshop next to the dock, market next to the warehouse, canteen, infirmary or recycler near the quarters, security near a dock. The reactor, though, heats up its neighbors.',
+      'Green and red badges on the walls, and a preview of the bonuses before you build.']],
+    ['0.4', 'November 2026', 'World leaderboard', [
+      '<b>World leaderboard</b>: the longest run wins. Pick a nickname in the game, your finished runs are sent automatically.',
+      '<b>Automatic updates</b>: one click in the menu, and the game downloads, checks, replaces itself and restarts. Save and licences are kept.']],
+    ['0.3', 'November 2026', 'Score first', [
+      'The score is shown live, and the end screen announces new records.',
+      '<b>Owner mode</b>: after the buyout, the run goes on with a sector tax, and you retire whenever you want.',
+      'Employee stats from 1 to 5, and a starting crew that’s always playable.']],
+    ['0.2', 'November 2026', 'The buyout', [
+      'Pay the sixth deadline and the station is yours. Each win unlocks one more <b>Threat</b> level (up to 5).',
+      'Achievements, missions, module upgrades, live crises (fires, boardings), staff rarities, quick guide and rebindable keys.']],
+    ['0.1', 'November 2026', 'First prototype', [
+      'Station in cross-section, ships, prices, staff, energy and oxygen, Company deadlines, choice events, licences, autosave, tutorial, music and sound.']],
+  ];
+  const RECENTES = 12;
+  const carteVersion = (v, i) => '<article class="version' + (i === 0 ? ' recente' : '') + '" id="v' + v[0].replace('.', '-') + '"' + (i >= RECENTES ? ' data-ancienne hidden' : '') + '><div><p class="num">' + v[0] + '</p><p class="date">' + v[1] + '</p>' + (i === 0 ? '<span class="etiquette">' + TXT.derniere + '</span>' : '') + '</div><div><h3>' + v[2] + '</h3><ul>' + v[3].map(l => '<li>' + l + '</li>').join('') + '</ul></div></article>';
+  document.getElementById('journal').innerHTML = JOURNAL.map(carteVersion).join('');
+  const filtres = document.getElementById('filtres');
+  filtres.innerHTML = '<button type="button" aria-pressed="false" id="tout-voir">' + TXT.toutVoir.replace('%d', JOURNAL.length - RECENTES) + '</button>';
+  document.getElementById('tout-voir').addEventListener('click', e => {
+    const ouvert = e.currentTarget.getAttribute('aria-pressed') !== 'true';
+    e.currentTarget.setAttribute('aria-pressed', ouvert);
+    e.currentTarget.textContent = ouvert ? TXT.moinsVoir : TXT.toutVoir.replace('%d', JOURNAL.length - RECENTES);
+    document.querySelectorAll('[data-ancienne]').forEach(a => { a.hidden = !ouvert; });
+  });
+  const d = JOURNAL[0];
+  document.getElementById('derniere').innerHTML = '<p class="num">' + d[0] + '</p><div><h3>' + d[2] + '</h3><p class="date calme">' + d[1] + '</p><ul>' + d[3].map(l => '<li>' + l + '</li>').join('') + '</ul><a class="bouton" href="#nouveautes">' + TXT.toutJournal + '</a></div>';
+
+  // ---------------------------------------------------------------- navigation by tabs (#accueil, #wiki-modules…)
   const VUES = ['accueil', 'telecharger', 'wiki', 'classement', 'captures', 'nouveautes'];
   function router() {
     const h = (location.hash || '#accueil').slice(1);

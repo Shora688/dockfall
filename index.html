@@ -31,7 +31,7 @@
 <meta name="twitter:title" content="Dockfall • Jeu gratuit de gestion de station spatiale roguelite (Windows)">
 <meta name="twitter:description" content="Dockfall est un jeu de gestion roguelite gratuit en pixel art pour Windows : dirige une station spatiale de ravitaillement endettée, ravitaille et répare les vaisseaux, recrute ton équipage, repousse les pirates et rachète la station. Classement mondial, wiki, en français et en anglais.">
 <meta name="twitter:image" content="https://dockfall.pages.dev/images/station.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/","description":"Dockfall est un jeu de gestion roguelite gratuit en pixel art pour Windows : dirige une station spatiale de ravitaillement endettée, ravitaille et répare les vaisseaux, recrute ton équipage, repousse les pirates et rachète la station. Classement mondial, wiki, en français et en anglais.","image":"https://dockfall.pages.dev/images/station.png","screenshot":["https://dockfall.pages.dev/images/station.png","https://dockfall.pages.dev/images/incendie.png","https://dockfall.pages.dev/images/abordage.png","https://dockfall.pages.dev/images/voisinage.png"],"genre":["Gestion","Simulation","Roguelite","Stratégie"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":"SinglePlayer","inLanguage":["fr","en"],"softwareVersion":"0.32","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/#telecharger"},"publisher":{"@type":"Organization","name":"Dockfall","url":"https://dockfall.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/","description":"Dockfall est un jeu de gestion roguelite gratuit en pixel art pour Windows : dirige une station spatiale de ravitaillement endettée, ravitaille et répare les vaisseaux, recrute ton équipage, repousse les pirates et rachète la station. Classement mondial, wiki, en français et en anglais.","image":"https://dockfall.pages.dev/images/station.png","screenshot":["https://dockfall.pages.dev/images/station.png","https://dockfall.pages.dev/images/incendie.png","https://dockfall.pages.dev/images/abordage.png","https://dockfall.pages.dev/images/construire.png","https://dockfall.pages.dev/images/ameliorations.png","https://dockfall.pages.dev/images/multijoueur.png"],"genre":["Gestion","Simulation","Roguelite","Stratégie"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":4},"inLanguage":["fr","en"],"softwareVersion":"0.32","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/#telecharger"},"publisher":{"@type":"Organization","name":"Dockfall","url":"https://dockfall.pages.dev/"}}</script>
 <link rel="icon" href="images/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -174,13 +174,52 @@ dialog img { display: block; width: 100%; height: auto; }
 dialog form { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 14px; }
 dialog p { font: 14px/1.4 var(--f-mono); color: var(--quiet); }
 
-/* --- nouveautés ------------------------------------------------------------- */
-.journal { display: flex; flex-direction: column; gap: 40px; max-width: 760px; }
-.version { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 24px; }
-.version .num { font: 34px/1 var(--f-pixel); color: var(--ink); }
+/* --- accueil refondu ------------------------------------------------------------- */
+.une2 { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; align-items: center; padding-top: 8px; }
+.une2 .pile { gap: 20px; }
+.une2 .accroche { font-size: 19px; color: var(--text); max-width: 46ch; }
+.ecran { position: relative; border: 1px solid var(--line-2); background: #000; box-shadow: 0 0 0 6px var(--panel), 0 24px 60px rgba(0,0,0,.6); }
+.ecran img { display: block; width: 100%; height: auto; }
+.badge { display: inline-flex; align-items: center; gap: 10px; width: fit-content; padding: 6px 12px; border: 1px solid var(--cyan); background: var(--cyan-deep); color: var(--ink); text-decoration: none; font: 20px/1 var(--f-pixel); }
+.badge b { font-weight: 400; color: var(--cyan); }
+.badge:hover { background: #1a4d49; color: var(--ink); }
+.chiffres { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 56px; }
+.chiffres div { background: var(--panel); padding: 16px 14px; text-align: center; }
+.chiffres b { display: block; font: 44px/1 var(--f-pixel); color: var(--gold); font-weight: 400; }
+.chiffres span { display: block; font: 12.5px/1.3 var(--f-mono); color: var(--quiet); margin-top: 6px; text-transform: uppercase; letter-spacing: 0.08em; }
+.atouts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.atout2 { background: var(--panel); border: 1px solid var(--line); display: flex; flex-direction: column; }
+.atout2 img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
+.atout2 div { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 8px; }
+.atout2 h3 { font-size: 30px; }
+.atout2 p { font-size: 15px; }
+.derniere { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 28px; align-items: start; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--gold); padding: 22px 24px; }
+.derniere .num { font: 52px/0.9 var(--f-pixel); color: var(--gold); }
+.derniere h3 { font-size: 30px; }
+.derniere ul { margin: 8px 0 12px; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
+
+/* --- journal des versions ------------------------------------------------------------- */
+.journal { display: flex; flex-direction: column; gap: 16px; max-width: 860px; }
+.version { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 24px; background: var(--panel); border: 1px solid var(--line); padding: 20px 22px; }
+.version.recente { border-color: var(--gold); }
+.version .num { font: 40px/1 var(--f-pixel); color: var(--ink); white-space: nowrap; }
+.version.recente .num { color: var(--gold); }
 .version .date { font: 12.5px/1.4 var(--f-mono); color: var(--quiet); margin-top: 6px; }
+.version .etiquette { display: inline-block; margin-top: 8px; font: 500 11px/1 var(--f-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--bg); background: var(--gold); padding: 4px 6px; }
+.version h3 { font-size: 28px; margin-bottom: 10px; }
 .version ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 8px; }
 .version li b { color: var(--ink); font-weight: 600; }
+.filtres { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+.filtres button { font: 20px/1 var(--f-pixel); padding: 6px 12px; background: var(--panel); color: var(--quiet); border: 1px solid var(--line-2); cursor: pointer; }
+.filtres button[aria-pressed="true"] { color: var(--cyan); border-color: var(--cyan); background: var(--cyan-deep); }
+@media (max-width: 860px) {
+  .une2, .derniere { grid-template-columns: minmax(0, 1fr); }
+  .chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chiffres div:last-child { grid-column: 1 / -1; }
+  .atouts { grid-template-columns: minmax(0, 1fr); }
+  .version { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+@media (min-width: 861px) and (max-width: 1060px) { .atouts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font: 13px/1.6 var(--f-mono); color: var(--dim); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
@@ -192,7 +231,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .sommaire a { border-left: 0; border: 1px solid var(--line); }
   .sommaire a[aria-current="true"] { border-color: var(--cyan); }
   .trois, .galerie, .grille-2 { grid-template-columns: minmax(0, 1fr); }
-  .version { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   nav.onglets { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .station .balise { animation: none; } }
@@ -219,54 +257,72 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <main>
 <!-- ============================== ACCUEIL ============================== -->
 <section class="vue wrap" id="vue-accueil" data-vue="accueil">
-  <div class="une">
+  <div class="une2">
     <div class="pile">
-      <p class="surtitre">Jeu gratuit • gestion de station spatiale • roguelite • pixel art • Windows</p>
+      <a class="badge" href="#nouveautes"><b>Version 0.32</b> • voir les nouveautés ›</a>
       <h1>Une station.<br>Une dette.<br>Un record à battre.</h1>
-      <p class="accroche">Tu reprends le Relais, une station de ravitaillement perdue dans la ceinture, et la dette qui va avec. Fais le plein des vaisseaux, répare leurs coques, garde ton équipage en vie et paie la Compagnie. Rachète la station au bout de six échéances, puis continue en propriétaire : le but, c'est le plus gros score.</p>
+      <p class="accroche">Tu reprends le Relais, une station de ravitaillement perdue dans la ceinture, et la dette qui va avec. Fais le plein des vaisseaux, répare leurs coques, garde ton équipage en vie et paie la Compagnie. Rachète la station au bout de six échéances, puis continue en propriétaire : le but, c'est le plus gros score. Seul, ou contre tes amis.</p>
       <p class="echeance" aria-label="Exemple d'échéance"><b>ÉCHÉANCE</b> <span>1/6 • 2 000 ¢ • <span id="compte">7,0</span> cycles</span></p>
       <div class="rangee">
-        <a class="bouton principal" href="#telecharger">Télécharger pour Windows</a>
+        <a class="bouton principal" href="#telecharger">Télécharger gratuitement</a>
         <a class="bouton" href="#wiki">Lire le wiki</a>
       </div>
+      <p class="surtitre">Gratuit • Windows • français et anglais • solo et multijoueur</p>
     </div>
-    <div class="station">
-      <img class="pixel" src="images/station_art.png" alt="Le Relais en coupe : trois étages de modules, l'ascenseur au centre et un cargo amarré à droite." width="690" height="350">
-      <span class="balise" aria-hidden="true"></span>
-    </div>
+    <figure class="ecran">
+      <img src="images/station.png" alt="Une partie en cours : la station en coupe sur cinq étages, un cargo à quai, l'enseigne holographique sur le toit." width="1440" height="810" fetchpriority="high">
+    </figure>
+  </div>
+
+  <div class="chiffres" aria-label="Dockfall en chiffres">
+    <div><b>38</b><span>modules à construire</span></div>
+    <div><b>3</b><span>niveaux d'amélioration</span></div>
+    <div><b>4</b><span>espèces dans l'équipage</span></div>
+    <div><b>28</b><span>succès à découvrir</span></div>
+    <div><b>1-4</b><span>joueurs</span></div>
   </div>
 
   <div class="bande">
-    <figure>
-      <img class="capture" src="images/station.png" alt="Une partie en cours : la station en coupe, deux paquebots à quai, la barre des ressources en haut." loading="lazy" width="1440" height="810">
-      <figcaption>Cycle 9 : deux paquebots font le plein, la caisse est à 9 969 ¢ et la deuxième échéance tombe dans 4 cycles.</figcaption>
-    </figure>
+    <div class="pile"><p class="surtitre">Dernière mise à jour</p></div>
+    <div class="derniere" id="derniere"></div>
   </div>
 
   <div class="bande">
     <h2>Ce que tu fais au Relais</h2>
-    <div class="trois">
-      <div class="atout">
-        <h3>Vendre à prix juste</h3>
-        <p>Chaque vaisseau paie l'amarrage, le carburant, les réparations, le commerce et les soins au prix que tu fixes, au crédit près. Trop cher, il file chez Vega, le comptoir d'en face. Pas assez cher, tu travailles pour rien.</p>
-      </div>
-      <div class="atout">
-        <h3>Construire et améliorer</h3>
-        <p>Quais, atelier, recycleur d'oxygène, quartiers, marché, poste de sécurité, réacteur… Agrandis la station étage par étage et monte chaque module jusqu'au niveau 3. Garde un œil sur l'énergie : en déficit, des modules s'éteignent.</p>
-      </div>
-      <div class="atout">
+    <div class="atouts">
+      <article class="atout2"><img src="images/tarifs.png" alt="Le panneau Tarifs : prix de chaque service, achat de carburant et de pièces." loading="lazy" width="1440" height="810"><div>
+        <h3>Vendre au juste prix</h3>
+        <p>Amarrage, carburant, réparations, commerce, soins : tu fixes chaque prix au crédit près. Trop cher, le capitaine file chez Vega, le comptoir d'en face. Achète carburant et pièces en gros pour payer moins cher, au bon moment : les cours changent à chaque cycle.</p></div></article>
+      <article class="atout2"><img src="images/construire.png" alt="Le menu de construction par catégories, avec la fiche d'un module." loading="lazy" width="1440" height="810"><div>
+        <h3>Construire la station</h3>
+        <p>38 modules en neuf catégories, du petit casier au réacteur à fusion, en passant par le casino et la serre hydroponique. Pose les quais au bout des étages, l'enseigne sur le toit, et place bien les voisins : un atelier collé au quai répare plus vite.</p></div></article>
+      <article class="atout2"><img src="images/ameliorations.png" alt="Des modules améliorés au niveau 2 et 3 : liserés, cornières dorées, équipement." loading="lazy" width="1440" height="810"><div>
+        <h3>Améliorer, et le voir</h3>
+        <p>Chaque module monte jusqu'au niveau 3, et ça se voit : ventilateurs, lampes, caméras, pont roulant, cornières dorées. Les grands projets aussi apparaissent sur la station : parabole, bouclier, chantier naval.</p></div></article>
+      <article class="atout2"><img src="images/personnel.png" alt="Le panneau Personnel : les postes, l'équipe et la fiche d'un employé." loading="lazy" width="1440" height="810"><div>
         <h3>Tenir une équipe</h3>
-        <p>Humains, Velkans, Ossarites, Thuuls : chacun a un métier, un caractère et une rareté, du commun au légendaire. Ils se fatiguent, perdent le moral et se laissent parfois débaucher par Vega.</p>
-      </div>
-      <div class="atout">
+        <p>Humains, Velkans, Ossarites, Thuuls : chacun a un métier, un caractère et une rareté, du commun au légendaire. Ils se fatiguent, se lient d'amitié, gagnent des surnoms et se laissent parfois débaucher par Vega.</p></div></article>
+      <article class="atout2"><img src="images/abordage.png" alt="Des pirates à bord : l'équipage se bat dans les couloirs." loading="lazy" width="1440" height="810"><div>
         <h3>Encaisser les coups</h3>
-        <p>Un incendie gagne l'atelier, trois pirates montent à bord, un inspecteur fouille tes cales. Tu envoies l'équipe, tu sonnes l'alerte, tu négocies. Et entre deux crises, Vasko Hale vient prendre des nouvelles de ta caisse.</p>
-      </div>
+        <p>Un incendie gagne l'atelier, des pirates montent à bord, un inspecteur fouille tes cales. Tu envoies l'équipe, tu sonnes l'alerte, tu négocies. Et entre deux crises, Vasko Hale vient prendre des nouvelles de ta caisse.</p></div></article>
+      <article class="atout2"><img src="images/multijoueur.png" alt="Le salon multijoueur : mode, secteur, menace et durée de la partie." loading="lazy" width="1440" height="810"><div>
+        <h3>Jouer entre amis</h3>
+        <p>Jusqu'à 4 joueurs sans serveur, chacun sa station : duel, chacun pour soi ou 2 contre 2. Partie rapide de 12 minutes, longue de 24, ou sans fin. Contrats à remporter et coups bas permis : pirates, sabotage, rumeurs…</p></div></article>
     </div>
   </div>
 
   <div class="bande">
     <blockquote class="citation">« Chaque station finit par tomber. La vôtre peut choisir quand. »<cite>Vasko Hale • la Compagnie</cite></blockquote>
+  </div>
+
+  <div class="bande">
+    <h2>Une partie n'est jamais la même</h2>
+    <div class="trois">
+      <div class="atout"><h3>Trois secteurs, trois stations</h3><p>La ceinture de Tarn, les Marges du Nox et ses contrebandiers, l'Anneau de Pell et ses paquebots de luxe. Pars du Relais, de l'Épave ou de l'Avant-poste, avec un atout et un handicap tirés au hasard.</p></div>
+      <div class="atout"><h3>Une progression qui reste</h3><p>Ton score devient des licences, à dépenser à la Boutique entre deux parties : nouveaux secteurs, stations, modules, caractères et avantages. Cinq niveaux de Menace, des défis, et 28 succès dont beaucoup restent secrets.</p></div>
+      <div class="atout"><h3>Le classement mondial</h3><p>Choisis un pseudo et tes parties sont envoyées toutes seules. Chaque jour, la concession du jour donne le même départ à tout le monde, avec son propre classement.</p></div>
+      <div class="atout"><h3>Le mystère du Relais</h3><p>Huit fragments du journal d'Elias Varn, l'ancien gérant, sont cachés au fil des parties. Qu'est-il arrivé à la station avant toi ?</p></div>
+    </div>
   </div>
 
   <div class="bande">
@@ -279,15 +335,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="visage"><img class="pixel" src="portraits/lyra_vance.png" alt=""><div><b>Lyra Vance</b><small>Capitaine du paquebot Aurélie</small></div></div>
       <div class="visage"><img class="pixel" src="portraits/sef_fantome.png" alt=""><div><b>Sef « Fantôme »</b><small>Contrebandier du Nox</small></div></div>
     </div>
-    <div class="rangee"><a class="bouton" href="#wiki-personnages">Tous les personnages</a></div>
-  </div>
-
-  <div class="bande">
-    <h2>En mouvement</h2>
-    <figure>
-      <img class="capture pixel" src="images/dockfall_partie.gif" alt="Animation : un vaisseau pirate tire sur la station, le feu gagne le quai et l'atelier, l'équipage court partout." loading="lazy" width="720" height="405">
-      <figcaption>Un incendie au quai et à l'atelier pendant que trois pirates montent à bord. Ça arrive.</figcaption>
-    </figure>
+    <div class="rangee"><a class="bouton" href="#wiki-personnages">Tous les personnages</a> <a class="bouton" href="#captures">Toutes les captures</a></div>
   </div>
 
   <div class="bande" id="partager">
@@ -311,14 +359,15 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <dt>Genre</dt><dd>Gestion de station spatiale, roguelite</dd>
         <dt>Plateforme</dt><dd>Windows 10 et 11</dd>
         <dt>Prix</dt><dd>Gratuit</dd>
+        <dt>Joueurs</dt><dd>Solo, multijoueur de 2 à 4 (réseau local ou Internet)</dd>
         <dt>Langues</dt><dd>Français, anglais</dd>
         <dt>Moteur</dt><dd>Godot 4</dd>
-        <dt>Version</dt><dd>Prototype <span class="version-site">0.32</span></dd>
+        <dt>Version</dt><dd>Prototype 0.32</dd>
         <dt>Site</dt><dd><a href="https://dockfall.pages.dev/">dockfall.pages.dev</a></dd>
       </dl>
       <p class="lecture">Dockfall est un jeu de gestion roguelite en pixel art : tu reprends une station de ravitaillement spatiale endettée et tu dois payer la Compagnie, échéance après échéance.</p>
-      <p class="lecture calme">Ravitaille et répare les vaisseaux au prix que tu fixes, construis et améliore les modules de la station, recrute un équipage de quatre espèces et garde-le en vie face aux incendies, aux pirates et aux inspecteurs. Après six échéances, la station est à toi : continue en propriétaire pour viser le plus gros score du classement mondial. Chaque partie est différente : trois secteurs, trois stations de départ, des conditions, des défis, une concession du jour et un mystère à percer, le journal de l'ancien gérant.</p>
-      <p class="lecture">Images et animation, libres d'utilisation pour parler du jeu : <a href="images/dockfall_partie.gif" download>GIF</a> • <a href="images/station.png" download>station.png</a> • <a href="images/incendie.png" download>incendie.png</a> • <a href="images/abordage.png" download>abordage.png</a> • <a href="images/voisinage.png" download>voisinage.png</a> • <a href="images/equipe.png" download>equipe.png</a> • <a href="images/victoire.png" download>victoire.png</a> • <a href="images/station_art.png" download>station_art.png</a> • <a href="images/icone.png" download>icone.png</a></p>
+      <p class="lecture calme">Ravitaille et répare les vaisseaux au prix que tu fixes, construis et améliore 38 modules, recrute un équipage de quatre espèces et garde-le en vie face aux incendies, aux pirates et aux inspecteurs. Après six échéances, la station est à toi : continue en propriétaire pour viser le plus gros score du classement mondial. Chaque partie est différente : trois secteurs, trois stations de départ, des conditions, des défis, une concession du jour et un mystère à percer. En multijoueur, jusqu'à quatre amis s'affrontent, chacun sur sa station, en partie rapide, longue ou sans fin.</p>
+      <p class="lecture">Images libres d'utilisation pour parler du jeu : <a href="images/station.png" download>station.png</a> • <a href="images/incendie.png" download>incendie.png</a> • <a href="images/abordage.png" download>abordage.png</a> • <a href="images/construire.png" download>construire.png</a> • <a href="images/ameliorations.png" download>ameliorations.png</a> • <a href="images/multijoueur.png" download>multijoueur.png</a> • <a href="images/victoire.png" download>victoire.png</a> • <a href="images/station_art.png" download>station_art.png</a> • <a href="images/icone.png" download>icone.png</a></p>
       <p class="note">Tu peux montrer, enregistrer et monétiser des vidéos de Dockfall sans demander.</p>
     </details>
   </div>
@@ -425,136 +474,19 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <!-- ============================== NOUVEAUTÉS ============================== -->
 <section class="vue wrap" id="vue-nouveautes" data-vue="nouveautes" hidden>
-  <div class="pile" style="margin-bottom: 36px">
+  <div class="pile" style="margin-bottom: 28px">
     <p class="surtitre">Nouveautés</p>
     <h2>Journal des versions</h2>
+    <p class="lecture calme">Le jeu se met à jour tout seul : quand une version sort, un bouton « Mettre à jour » apparaît au menu principal.</p>
   </div>
-  <div class="journal">
-    <div class="version">
-      <div><p class="num">0.11 – 0.32</p><p class="date">Décembre 2026</p></div>
-      <ul>
-        <li><b>Multijoueur sans fin</b> : en plus de la partie rapide de 12 minutes, une partie longue de 24 minutes et une partie sans fin, où le dernier debout gagne (ou le meilleur score quand l’hôte arrête la partie). L’enseigne holographique peut aussi se poser dehors, sur le toit de la station.</li>
-        <li><b>Achats en gros et améliorations visibles</b> : on choisit combien de carburant et de pièces acheter, avec le prix à l’unité et une remise quand on achète beaucoup ; le prix des pièces change à chaque cycle. Les modules améliorés se voient (ventilateurs, lampes, caméras, grue, cornières dorées au niveau 3), et un bouton MENU en haut à droite remplace la touche Échap à la souris.</li>
-        <li><b>Menus sans pause</b> : ouvrir Tarifs, Personnel, Secteur, Grands projets ou Licences ne met plus la partie en pause, la station continue de tourner.</li>
-        <li><b>Vaisseaux patients</b> : un vaisseau attend que ses passagers partis se promener dans la station soient remontés à bord avant de repartir.</li>
-        <li><b>Corrections</b> : la touche Échap ferme bien tous les menus, la pause reste en pause, les vaisseaux ne couvrent plus l’étage du dessus, et les textes s’accordent au féminin (« Mara est blessée », « la Frégate »).</li>
-        <li><b>Succès et Boutique en icônes</b> : 13 nouveaux succès (28 au total), présentés en grille d’icônes ; ceux qu’on n’a pas encore obtenus restent des points d’interrogation, à découvrir. La Boutique et les Licences passent aussi en grille, avec le prix sur chaque case.</li>
-        <li><b>Station plus vivante</b> : les grands projets se voient sur la station (parabole, aile résidentielle, bouclier, chantier naval, blason de la guilde), la caisse douteuse de Vasko aussi. Les quais se posent au bout de n’importe quel étage, plus de bandes noires sur les écrans larges, la barre du haut montre tout en permanence, la partie reste en pause quand on ferme un menu, et le menu principal est plus court.</li>
-        <li><b>Boutique</b> au menu principal : les Licences s’y dépensent entre deux parties (secteurs, stations, modules, traits, avantages), et une section Apparence arrive bientôt. Le menu Personnel devient une bande à gauche, la fiche de construction ne garde que l’essentiel, et les messages d’accueil ne chargent plus l’écran.</li>
-        <li><b>Concession du jour</b> : même départ pour tout le monde, avec son propre classement.</li>
-        <li><b>12 modules inédits</b> : quai express, quai tandem (deux vaisseaux à la fois), quai de prestige, baie à drones, roue d’exercice (un membre d’équipage court pour produire de l’énergie), générateur au carburant, réacteur à fusion, serre hydroponique, poste de soins, clinique, caisson cryogénique, casino et enseigne holographique. Neuf onglets de construction, chaque module avec son aperçu.</li>
-        <li><b>Personnel et Tarifs allégés</b> : l’essentiel en une ligne, le détail au survol. La molette ne zoome plus la station quand la souris est sur un menu.</li>
-        <li><b>Menus rangés</b> : un seul panneau ouvert à la fois, chacun à sa place (construction en bas, personnel à gauche, tarifs et secteur à droite), et la station reste visible. Nouveau menu de construction par catégories, avec une fiche détaillée au survol.</li>
-        <li><b>13 nouveaux modules</b> : chaque salle en petit, moyen ou grand. Chambre (1 lit), dortoir (3) ou quartier d’équipage (6) ; établi, atelier ou grand atelier ; guérite, poste de sécurité ou caserne ; petit et grand recycleur, citerne et grand réservoir, casier et grand entrepôt, grand réacteur.</li>
-        <li><b>Écran de jeu allégé</b> : la barre du haut ne garde que crédits, carburant, score et échéance (le reste apparaît quand il compte, ou toujours avec l’option « Barre du haut détaillée ») ; une seule alerte à la fois ; tutoriel plus court, une chose à faire par étape.</li>
-        <li><b>Prise en main simplifiée</b> : menu principal resserré (classement, succès, archives et crédits dans « Progression »), première partie lancée directement avec le tutoriel, bouton « Partie rapide » dans la préparation, et en jeu des boutons qui apparaissent quand ils deviennent utiles, deux alertes et trois messages au plus.</li>
-        <li><b>Écran multijoueur épuré</b> : les événements deviennent une petite carte à droite (choix automatique au bout de 20 s), qui ne cache plus la station ni ne ferme tes menus ; moins d’événements, deux alertes et deux messages au plus, accueil des vaisseaux automatique.</li>
-        <li><b>Multijoueur plus clair</b> : briefing avant chaque partie (le temps démarre quand tout le monde est prêt), écran allégé, et menus qui ne clignotent plus ni ne remontent en haut.</li>
-        <li><b>Multijoueur jusqu’à 4</b> : duel, chacun pour soi ou 2 contre 2, en parties de 12 minutes à vitesse fixe. Contrats du secteur à remporter, bouclier, ruée finale, soutien de la guilde et entraide en équipe. <a href="#wiki-duel">Tout savoir</a>.</li>
-        <li><b>Duel entre amis</b> : un contre un, chacun sa station, même départ, sans serveur (l’un héberge, l’autre rejoint avec un code). Le meilleur score gagne, et cinq coups bas sont permis : pirates, sabotage, rumeur, vol de clientèle, dénonciation. <a href="#wiki-duel">Tout savoir</a>.</li>
-        <li><b>Téléchargement</b> plus rapide et menu principal corrigé (la citation ne recouvre plus les boutons).</li>
-        <li><b>Partager</b> : un bouton en fin de partie copie ton score et le lien du jeu ; kit presse et boutons de partage sur le site.</li>
-        <li><b>Résumés de parties</b> : avec les statistiques anonymes, un court résumé de chaque partie (même abandonnée) pour repérer ce qui bloque et ce qui manque au jeu.</li>
-        <li><b>Le mystère du Relais</b> : huit fragments du journal d’Elias Varn, l’ancien gérant, à découvrir en jouant et à relire dans le menu Archives.</li>
-        <li><b>Réactions de l’équipage</b> : petites icônes au-dessus des têtes (alerte, surnom, amitié, deuil).</li>
-        <li><b>Histoires d’équipage</b> : surnoms gagnés par les exploits, amitiés, mémorial, et un journal de bord de chaque partie.</li>
-        <li><b>Donner mon avis</b> : depuis le menu pause ou l'écran de fin, écris directement à l'équipe.</li>
-        <li><b>Statistiques anonymes</b> de fin de partie, pour équilibrer le jeu (désactivables dans Options).</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.10</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li><b>Version anglaise</b> : tout le jeu est traduit. La langue se choisit dans Options ; par défaut, le français si Windows est en français, l'anglais sinon.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.9</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li><b>Gains visibles</b> : chaque paiement s'élève au-dessus du quai, en or pour les grosses sommes.</li>
-        <li><b>Courbe de fin de partie</b> : la caisse cycle par cycle, avec les échéances payées et manquées.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.8</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li><b>9 nouvelles licences</b> (19 en tout) : fonds de roulement, bureau de recrutement, avocat, négociateur, carnet d'adresses, urbaniste, vétérans, équipe élargie, sursis.</li>
-        <li><b>4 défis</b> à choisir avant la partie : Énergie verte, Équipe réduite, Loup solitaire, Caisse vide. Plus de score, et 3 licences à la première réussite.</li>
-        <li>La liste des licences de la préparation défile et explique chaque licence.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.7</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li><b>Grands projets</b> (touche O) : balise, aile résidentielle, bouclier, chantier naval, siège de la guilde. De gros chantiers à effet permanent, qui rapportent du score.</li>
-        <li><b>Menaces de fin de partie</b> : blocus, grand raid, tempête majeure et offre de rachat de la Compagnie.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.6</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li><b>Stations de départ</b> : le Relais, l'Épave (usée mais riche) et l'Avant-poste (militaire), à débloquer avec des licences.</li>
-        <li><b>Conditions de la concession</b> : un atout et un handicap tirés à chaque partie, à retirer une fois.</li>
-        <li>Préparation en trois étapes : secteur, station, équipe.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.5</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li><b>Voisinage</b> : la place des modules compte. Atelier collé au quai, marché à côté de l'entrepôt, cantine, infirmerie ou recycleur près des quartiers, sécurité près d'un quai : chaque paire donne un bonus. Le réacteur, lui, chauffe ses voisins.</li>
-        <li>Pastilles vertes et rouges sur les murs, effets dans la fiche des modules, et aperçu des bonus avant de construire.</li>
-        <li>Stats des employés renommées Travail, Forme et Moral, en carrés réguliers.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.4</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li><b>Classement mondial</b> : la partie la plus longue gagne. Choisis un pseudo dans le jeu, tes parties terminées sont envoyées toutes seules, et le classement se consulte au menu ou sur ce site.</li>
-        <li><b>Mise à jour automatique</b> : quand une nouvelle version sort, un bouton « Mettre à jour » apparaît au menu. Un clic, et le jeu se télécharge, se vérifie, se remplace et redémarre tout seul. Sauvegarde et licences sont gardées.</li>
-        <li>Hors ligne, rien ne change : une partie non envoyée part au lancement suivant.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.3</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li><b>Le but, c'est le score.</b> Il s'affiche en direct en haut de l'écran, et l'écran de fin annonce les nouveaux records.</li>
-        <li><b>Mode propriétaire.</b> Après le rachat de la station, la partie continue : une taxe de secteur remplace les échéances, les licences s'achètent avec tes crédits, et tu pars à la retraite quand tu veux.</li>
-        <li>Nouvelle touche <kbd>L</kbd> pour la boutique de licences.</li>
-        <li><b>Stats des employés</b> : efficacité, endurance et sang-froid, de 1 à 5. La rareté découle de leur total, au lieu d'être tirée au hasard.</li>
-        <li><b>Équipe de départ</b> : toujours un mécanicien, un technicien et un commercial parmi les candidats, et l'équipe choisie doit compter un mécanicien et un technicien.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.2</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li><b>Le rachat.</b> Paie la sixième échéance et la station est à toi : score bonus, fanfare.</li>
-        <li><b>Menace 1 à 5.</b> Chaque victoire débloque un niveau de difficulté de plus : échéances plus lourdes, crises plus fréquentes, départ plus pauvre, Vasko plus rancunier, puis une seule échéance manquée et tout est perdu.</li>
-        <li><b>Succès</b>, consultables depuis le menu principal.</li>
-        <li><b>Aide-mémoire</b> en jeu (touche H) et <b>touches modifiables</b> dans les options.</li>
-        <li><b>Missions</b> proposées par les personnages, rangées dans un volet qui sort du bord gauche (touche M).</li>
-        <li><b>Améliorations de modules</b> jusqu'au niveau 3.</li>
-        <li><b>Crises vivantes</b> : l'incendie se propage tant que l'équipe n'est pas envoyée, les pirates montent à bord et se battent.</li>
-        <li><b>Personnel</b> : raretés (commun à légendaire), employés extraterrestres, envoi au repos, panneau plus lisible.</li>
-        <li><b>Préparation</b> en deux étapes : le secteur, puis l'équipe parmi six candidats (trois nouveaux tirages possibles).</li>
-        <li>Bonus au choix après chaque échéance payée, prix réglables au crédit près, station plus grande, interventions des personnages à la radio.</li>
-      </ul>
-    </div>
-    <div class="version">
-      <div><p class="num">0.1</p><p class="date">Novembre 2026</p></div>
-      <ul>
-        <li>Premier prototype jouable : station en coupe, vaisseaux, tarifs, personnel, énergie et oxygène.</li>
-        <li>Échéances de la Compagnie, objectifs de période, événements à choix.</li>
-        <li>Licences gagnées en fin de partie : réacteur, cantine, nouveaux traits, secteurs du Nox et de Pell.</li>
-        <li>Sauvegarde automatique, tutoriel, musique et bruitages.</li>
-      </ul>
-    </div>
-  </div>
+  <div class="journal" id="journal"></div>
+  <div class="filtres" style="margin-top: 20px" id="filtres" role="group" aria-label="Filtrer les versions"></div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>Dockfall • prototype 0.22 • fait avec Godot 4 • <a href="#presse">Kit presse</a> • <a href="#partager">Partager</a></span>
+    <span>Dockfall • prototype 0.32 • fait avec Godot 4 • <a href="#presse">Kit presse</a> • <a href="#partager">Partager</a></span>
     <span>Police du site : VT323 et IBM Plex (licence OFL)</span>
   </div>
 </footer>
@@ -586,17 +518,33 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     ['Quai S', '4fd1c5', 600, '-1', 10, 'Petit quai : mineurs et contrebandiers seulement. Toujours au bout d’un étage.'],
     ['Quai M', '35a89d', 1100, '-1', 15, 'Grand quai : tous les vaisseaux. Poste : commerce, le plein va deux fois plus vite.'],
     ['Atelier', 'd9822b', 1200, '-3', 15, '2 postes de mécanicien : répare les vaisseaux à quai et les modules en panne.'],
-    ['Quartiers', '7a5c9e', 700, '-1', 5, '3 lits. Il faut un lit par personne pour embaucher et pour dormir.'],
+    ['Dortoir', '7a5c9e', 700, '-1', 5, '3 lits. Il faut un lit par personne pour embaucher et pour dormir.'],
     ['Infirmerie', 'dfe7f2', 800, '-2', 10, 'Un poste de médecin : blessés et malades guérissent 4 fois plus vite.'],
     ['Entrepôt', '8a7b62', 500, '0', 5, '40 pièces détachées de stock en plus.'],
     ['Marché', '8fd16a', 1000, '-2', 10, 'Les vaisseaux y vendent leur cargaison, tu touches une commission. Poste : commerce.'],
     ['Poste de sécurité', 'c0392b', 700, '-1', 10, '2 agents : chacun compte double contre les pirates et décourage les inspecteurs.'],
     ['Réacteur', 'e5484d', 1800, '+14', 25, 'Licence. Gros producteur d’énergie ; sans technicien au poste, gare aux incidents.'],
     ['Cantine', 'd9a441', 900, '-2', 10, 'Licence. Les équipages à quai y mangent : 30 ¢ par personne et par cycle.'],
+    ['Roue d’exercice', 'c9a227', 700, '+8', 4, 'Quelqu’un court dans une roue géante : jusqu’à +8 d’énergie tant qu’il court. Il se fatigue vite.'],
+    ['Générateur au carburant', 'b0563a', 1100, '+10', 8, '+10 d’énergie sans personne, mais brûle 20 u de carburant par cycle.'],
+    ['Enseigne holographique', 'e05fd0', 1300, '-2', 10, '20 % de vaisseaux en plus. Se pose dans la station ou dehors, sur le toit.'],
+  ];
+  const VARIANTES = [
+    ['Dortoir', 'Chambre (1 lit, 300 ¢)', 'Quartier d’équipage (6 lits, 1 500 ¢)'],
+    ['Atelier', 'Établi (1 poste, 650 ¢)', 'Grand atelier (3 postes, 2 000 ¢) • Baie à drones (sans personne, 2 400 ¢)'],
+    ['Poste de sécurité', 'Guérite (1 agent, 400 ¢)', 'Caserne (4 agents, 1 500 ¢)'],
+    ['Recycleur', 'Petit recycleur (4 places, 500 ¢)', 'Grand recycleur (16 places, 1 700 ¢) • Serre hydroponique (6 places et moral, 1 200 ¢)'],
+    ['Réservoir', 'Citerne (150 u, 300 ¢)', 'Grand réservoir (600 u, 1 000 ¢)'],
+    ['Entrepôt', 'Casier (20 pièces, 300 ¢)', 'Grand entrepôt (80 pièces, 900 ¢)'],
+    ['Infirmerie', 'Poste de soins (soins ×2, 450 ¢)', 'Clinique (2 médecins, 2 000 ¢) • Caisson cryogénique (sans médecin, 1 600 ¢)'],
+    ['Réacteur', '-', 'Réacteur à fusion (+24 d’énergie, 3 200 ¢)'],
+    ['Quai S', 'Quai express (plein ×2, 1 000 ¢)', '-'],
+    ['Quai M', '-', 'Quai tandem (2 vaisseaux, 2 200 ¢) • Quai de prestige (réputation, 2 400 ¢)'],
+    ['Cantine', '-', 'Casino (gains ×2,5, mais la Compagnie surveille, 2 400 ¢)'],
   ];
   const AMELIORATIONS = [
     ['Atelier', '+1 poste de mécanicien, travail +25 %'], ['Quai S et M', 'plein 30 % plus rapide, travail +25 %'],
-    ['Recycleur', '+4 places d’oxygène, travail +25 %'], ['Réservoir', '+150 u de carburant'], ['Quartiers', '+2 lits'],
+    ['Recycleur', '+4 places d’oxygène, travail +25 %'], ['Réservoir', '+150 u de carburant'], ['Dortoir', '+2 lits'],
     ['Infirmerie', 'soins 25 % plus rapides'], ['Entrepôt', '+40 pièces'], ['Marché', 'commerce 25 % plus rapide'],
     ['Poste de sécurité', '+1 poste d’agent, défense +25 %'], ['Réacteur', '+6 d’énergie'], ['Cantine', 'repas 25 % plus rentables'],
   ];
@@ -622,14 +570,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     ['Forme', 'Sa fatigue (moins, c\u2019est mieux)', '115 %', '100 %', '90 %', '80 %', '65 %'],
     ['Moral', 'Le plancher de son moral', '0', '0', '10', '25', '40'],
   ];
-  const SUCCES = [
-    ['Propriétaire', 'Racheter la station une première fois.'], ['Ponctuel', 'Racheter la station sans manquer une échéance.'],
-    ['Personne ne reste derrière', 'Racheter la station sans perdre personne.'], ['Grand voyageur', 'Racheter la station dans les trois secteurs.'],
-    ['Contre vents et Compagnie', 'Racheter la station en Menace 5.'], ['Plaque tournante', 'Servir 100 vaisseaux en une partie.'],
-    ['Coffre plein', 'Avoir 10 000 ¢ en caisse.'], ['Pas sur mon quai', 'Repousser un abordage.'], ['Soldats du feu', 'Éteindre un incendie.'],
-    ['Perle rare', 'Avoir un employé légendaire dans l’équipe.'], ['Haut de gamme', 'Amener un module au niveau 3.'],
-    ['Toujours partant', 'Réussir 5 missions en une partie.'], ['Ça passe ou ça casse', 'Racheter la station avec un défi.'],
-  ];
   const tableau = (entetes, lignes) => '<div class="tableau"><table><thead><tr>' + entetes.map(e => '<th>' + e + '</th>').join('') +
     '</tr></thead><tbody>' + lignes.map(l => '<tr>' + l.map(c => '<td' + (typeof c === 'number' || /^[+\-]?\d/.test(String(c)) ? ' class="n"' : '') + '>' + c + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
   const prix = n => n.toLocaleString('fr-FR').replace(/ /g, ' ') + ' ¢';
@@ -644,11 +584,11 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li>Laisse les premiers vaisseaux s'amarrer. L'accueil est automatique ; tu peux passer en mode radar pour accepter ou refuser chaque demande.</li>
         <li>Ouvre <b>Tarifs</b> (T) : règle tes prix et achète du carburant au tanker et des pièces au fournisseur avant d'en manquer.</li>
         <li>Ouvre <b>Personnel</b> (P) : vérifie que chacun est à un poste qui correspond à son métier.</li>
-        <li>Construis (C) des quartiers avant d'embaucher : il faut un lit par personne.</li>
+        <li>Construis (C) un dortoir avant d'embaucher : il faut un lit par personne.</li>
         <li>Surveille la case <b>ÉCHÉANCE</b> en haut à droite : le montant et les cycles restants avant le prélèvement.</li>
       </ul>
-      <div class="encart">Un cycle dure 2 minutes à vitesse normale. Espace met en pause ; 1, 2 et 3 changent la vitesse. La touche H ouvre l'aide-mémoire à tout moment.</div>
-      <figure><img class="capture" src="images/preparation.png" alt="L'écran de préparation : choix du secteur, des licences et du niveau de Menace." loading="lazy"><figcaption>Préparation, étape 1 : le secteur, les licences à dépenser et le niveau de Menace.</figcaption></figure>` },
+      <div class="encart">Un cycle dure 2 minutes à vitesse normale. Les menus ne mettent pas le jeu en pause : Espace (ou le bouton ⏸ en haut) le fait. 1, 2 et 3 changent la vitesse, la touche H ouvre l'aide-mémoire et le bouton MENU, en haut à droite, ouvre le menu pause.</div>
+      <figure><img class="capture" src="images/preparation.png" alt="L'écran de préparation : choix du secteur, des licences et du niveau de Menace." loading="lazy"><figcaption>Préparation : le secteur, la station de départ et le niveau de Menace.</figcaption></figure>` },
     { id: 'echeances', titre: 'Score et rachat', corps: `
       <p>Le but de Dockfall, c'est le <b>plus gros score</b>. Il s'affiche en jaune en haut de l'écran, en direct : c'est ce que tu gardes si la partie s'arrête maintenant. En fin de partie, il se convertit en licences (une pour 60 points) et le menu garde ton record.</p>
       ${tableau(['Ce qui compte', 'Points'], [['Chaque cycle tenu', 10], ['Chaque tranche de 100 ¢ versée à la Compagnie', 1], ['Ta meilleure réputation', '1 par point'], ['Chaque survivant en fin de partie', 25], ['Le rachat de la station', 500], ['Chaque grand projet terminé', '200 à 700'], ['Chaque niveau de Menace', '+20 % sur le total']])}
@@ -685,14 +625,23 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </ul>
       <div class="encart compagnie">Vega change de cible de temps en temps : Ines Calder casse ses prix sur le carburant ou sur la réparation. Garde un œil sur la radio.</div>` },
     { id: 'stocks', titre: 'Carburant et pièces', corps: `
-      <p>Le <b>carburant</b> s'achète par lots au tanker, dont le prix change à chaque cycle. Le <b>réservoir</b> augmente ta capacité. Sans carburant, les vaisseaux venus faire le plein repartent mécontents.</p>
-      <p>Les <b>pièces détachées</b> s'achètent au fournisseur. L'atelier en consomme pour réparer les vaisseaux, et les mécaniciens libres s'en servent pour entretenir les modules usés. L'<b>entrepôt</b> augmente ton stock.</p>
-      <p>Chaque achat fait venir un vaisseau de livraison qui accoste quelques secondes à ton quai.</p>` },
+      <p>Le <b>carburant</b> s'achète au tanker et les <b>pièces détachées</b> au fournisseur, dans le panneau <b>Tarifs</b> (T). Choisis la quantité (ou clique sur <b>Max</b> pour remplir ce que la caisse et les stocks permettent) : le panneau affiche le prix à l'unité, le total et la remise.</p>
+      <h3>Des cours qui bougent</h3>
+      <p>Les deux prix changent à <b>chaque cycle</b> : le carburant entre 6 et 9 ¢ l'unité, les pièces entre 11 et 20 ¢. Une indication te dit si c'est un bon prix, un prix moyen ou si c'est cher. Le Négociateur (licence) fait baisser les deux de 10 %.</p>
+      <h3>Acheter en gros</h3>
+      ${tableau(['Remise', 'Carburant', 'Pièces'], [['-5 %', 'dès 50 u', 'dès 10 pièces'], ['-10 %', 'dès 100 u', 'dès 20 pièces'], ['-20 %', 'dès 200 u', 'dès 40 pièces']])}
+      <p>Le <b>réservoir</b> augmente ta capacité de carburant, l'<b>entrepôt</b> ton stock de pièces : plus de place, c'est aussi de plus grosses remises. Sans carburant, les vaisseaux venus faire le plein repartent mécontents. L'atelier consomme les pièces pour réparer les vaisseaux, et les mécaniciens libres s'en servent pour entretenir les modules usés.</p>
+      <p>Chaque achat fait venir un vaisseau de livraison qui accoste quelques secondes à ton quai.</p>
+      <figure><img class="capture" src="images/tarifs.png" alt="Le panneau Tarifs : prix des services et achats en gros." loading="lazy"><figcaption>Le panneau Tarifs : les prix des services, puis le carburant et les pièces, avec la quantité, la remise et le total.</figcaption></figure>` },
     { id: 'modules', titre: 'Modules', corps: `
-      <p>Ouvre <b>Construire</b> (C), choisis un module puis un emplacement en pointillés. La station peut monter de 3 étages et descendre de 4 ; les quais se posent toujours au bout d'un étage, côté espace.</p>
+      <p>Ouvre <b>Construire</b> (C) : les modules sont rangés en neuf onglets (amarrage, mécanique, énergie, oxygène, soins, stockage, commerce, équipage, sécurité). Choisis un module puis un emplacement en pointillés. La station peut monter de 3 étages et descendre de 4 ; les quais se posent au bout de n'importe quel étage, côté espace. Les panneaux solaires et l'<b>enseigne holographique</b> se posent aussi sur le toit.</p>
       ${tableau(['Module', 'Prix', 'Énergie', 'Entretien', 'Rôle'], MODULES.map(m => ['<span class="pastille" style="background:#' + m[1] + '"></span>' + m[0], prix(m[2]), m[3], prix(m[4]), m[5]]))}
+      <h3>Petit, moyen ou grand</h3>
+      <p>La plupart des modules existent en plusieurs tailles et versions. Une variante fait le même travail que son module de base, en plus petit et moins cher, ou en plus grand et plus efficace.</p>
+      ${tableau(['Module de base', 'En petit', 'En grand ou en spécial'], VARIANTES)}
       <h3>Améliorations</h3>
-      <p>Clique sur un module pour ouvrir sa fiche, puis sur <b>Améliorer</b>. Le niveau 2 coûte 60 % du prix du module, le niveau 3 en coûte 120 %. Un module amélioré consomme un peu plus d'énergie et d'entretien.</p>
+      <p>Clique sur un module pour ouvrir sa fiche, puis sur <b>Améliorer</b>. Le niveau 2 coûte 60 % du prix du module, le niveau 3 en coûte 120 %. Un module amélioré consomme un peu plus d'énergie et d'entretien, et <b>ça se voit</b> : un liseré à sa couleur au niveau 2, des cornières dorées et de l'équipement en plus au niveau 3 (ventilateurs, lampes, caméras, pont roulant…).</p>
+      <figure><img class="capture" src="images/ameliorations.png" alt="Des modules aux niveaux 1, 2 et 3." loading="lazy"><figcaption>Un même module aux niveaux 1, 2 et 3 : l'équipement s'étoffe à chaque amélioration.</figcaption></figure>
       ${tableau(['Module', 'Chaque niveau en plus'], AMELIORATIONS)}
       <h3>Usure et pannes</h3>
       <p>Un module qui travaille s'use. Sous 35 % d'intégrité, il risque la panne à chaque fin de cycle. Les mécaniciens sans travail l'entretiennent, une pièce pour 10 points d'intégrité.</p>` },
@@ -714,9 +663,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li>En mode construction, l'emplacement survolé annonce à l'avance les effets qu'il apportera.</li>
       </ul>
       <div class="encart">Le réacteur est puissant mais chaud : isole-le au bout d'un étage, ou à côté d'un module dont l'usure compte peu, comme un entrepôt.</div>
-      <figure><img class="capture" src="images/voisinage.png" alt="Mode construction : l'emplacement survolé annonce un bonus de voisinage." loading="lazy"><figcaption>En construisant une infirmerie sous les quartiers : la pastille verte et l'effet s'affichent avant même de poser.</figcaption></figure>` },
+      <figure><img class="capture" src="images/voisinage.png" alt="Mode construction : l'emplacement survolé annonce un bonus de voisinage." loading="lazy"><figcaption>En construisant une infirmerie au-dessus d'un dortoir : l'effet s'affiche avant même de poser.</figcaption></figure>` },
     { id: 'energie', titre: 'Énergie et oxygène', corps: `
-      <p>Les panneaux solaires (+6) et le réacteur (+14) produisent l'énergie ; presque tous les autres modules en consomment. Le solde s'affiche en haut de l'écran.</p>
+      <p>Les panneaux solaires (+6), la roue d'exercice (jusqu'à +8), le générateur au carburant (+10) et le réacteur (+14, ou +24 pour le réacteur à fusion) produisent l'énergie ; presque tous les autres modules en consomment. Le solde s'affiche en haut de l'écran.</p>
       <p>En <b>déficit</b>, la station coupe des modules dans cet ordre : cantine, marché, atelier, quais, sécurité, quartiers, infirmerie, réservoir, et le recycleur en dernier. Tu peux changer l'ordre en réglant la <b>priorité</b> d'un module sur sa fiche (basse, normale, haute).</p>
       <p>L'<b>oxygène</b> baisse quand il y a plus de personnes à bord que de places dans les recycleurs, équipages de passage compris. À 0 %, un membre de l'équipe meurt toutes les 60 secondes.</p>` },
     { id: 'projets', titre: 'Grands projets', corps: `
@@ -807,7 +756,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     { id: 'secteurs', titre: 'Secteurs', corps: `
       ${tableau(['Secteur', 'Clientèle', 'Prix', 'Pirates', 'Débloqué par'], [['Ceinture de Tarn', 'Mineurs et cargos, quelques paquebots.', '×1', 'rares', 'Dès le départ'], ['Marges du Nox', 'Contrebande et pirates.', '×1,15', 'fréquents', '5 licences'], ['Anneau de Pell', 'Paquebots de luxe et cargos riches. Vega y est féroce et l’oxygène part vite.', '×1,25', 'peu', '6 licences']])}` },
     { id: 'licences', titre: 'Licences', corps: `
-      <p>À la fin de chaque partie, ton score se convertit en <b>licences</b> (une pour 60 points). Tu les dépenses à l'écran de préparation, et elles restent acquises pour toutes les parties suivantes. Une fois la station rachetée, tu peux aussi les acheter en jeu avec tes crédits : 1 500 ¢ par licence de coût (un réacteur, à 4 licences, coûte 6 000 ¢).</p>
+      <p>À la fin de chaque partie, ton score se convertit en <b>licences</b> (une pour 60 points). Tu les dépenses à la <b>Boutique</b> du menu principal, et elles restent acquises pour toutes les parties suivantes. Une fois la station rachetée, tu peux aussi les acheter en jeu avec tes crédits : 1 500 ¢ par licence de coût (un réacteur, à 4 licences, coûte 6 000 ¢).</p>
       ${tableau(['Licence', 'Coût', 'Effet'], [['Module : réacteur', 4, '+14 d’énergie, mais des incidents sans technicien.'], ['Module : cantine', 3, 'Fait payer les repas aux équipages de passage.'], ['Trait : infatigable', 2, 'Des candidats qui se fatiguent moins.'], ['Trait : loyal', 2, 'Des candidats que Vega ne peut pas débaucher.'], ['Trait : ancien pirate', 3, 'Des candidats redoutables contre les pirates.'], ['Trait : insomniaque', 2, 'Des candidats qui dorment peu, au prix de leur moral.'], ['Secteur : Marges du Nox', 5, 'Contrebande, pirates et clients plus riches.'], ['Secteur : Anneau de Pell', 6, 'Paquebots de luxe, clients généreux, Vega féroce.'], ['Station : l\u2019Épave', 3, 'Démarrer sur une épave usée, mais avec plus de crédits.'], ['Station : l\u2019Avant-poste', 4, 'Démarrer sur une ancienne base militaire, avec un poste de sécurité.'], ['Fonds de roulement', 2, '+500 ¢ en caisse au départ de chaque partie.'], ['Bureau de recrutement', 2, '2 tirages de candidats en plus à la préparation.'], ['Avocat d’affaires', 2, 'Les conditions peuvent être retirées 2 fois au lieu d’une.'], ['Négociateur', 3, 'Tanker et fournisseur 10 % moins chers.'], ['Carnet d’adresses', 3, 'Les missions rapportent 30 % de plus.'], ['Urbaniste', 3, 'Les grands projets s’ouvrent une échéance plus tôt.'], ['Vétérans', 4, 'Chaque candidat a +1 dans sa plus faible stat.'], ['Équipe élargie', 5, '4 personnes au départ au lieu de 3.'], ['Sursis', 6, 'La première échéance manquée de chaque partie est pardonnée.']])}
       <h3>Défis</h3>
       <p>À l'étape « station » de la préparation, tu peux choisir un défi : une contrainte pour toute la partie, contre plus de score. Racheter la station avec un défi le réussit ; la première fois, il rapporte <b>3 licences</b>, et le succès « Ça passe ou ça casse ».</p>
@@ -816,8 +765,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p>Racheter la station débloque le niveau de <b>Menace</b> suivant, jusqu'à 5. Tu le choisis sous les secteurs, à l'écran de préparation. Chaque niveau garde les effets des précédents et multiplie le score (+20 % par niveau).</p>
       ${tableau(['Niveau', 'Ce qui change'], [[0, 'Les conditions habituelles de la Compagnie.'], [1, 'Échéances 15 % plus lourdes.'], [2, 'Crises 25 % plus fréquentes.'], [3, 'Départ avec 2 200 ¢ au lieu de 3 000 ¢.'], [4, 'Vasko plus rancunier, tanker 20 % plus cher.'], [5, 'Une seule échéance manquée et la station est saisie.']])}` },
     { id: 'succes', titre: 'Succès', corps: `
-      <p>Treize succès, à consulter depuis le menu principal. Ils sont gardés d'une partie à l'autre.</p>
-      ${tableau(['Succès', 'Condition'], SUCCES)}` },
+      <p><b>28 succès</b>, à consulter depuis le menu principal (Progression › Succès). Ils sont gardés d'une partie à l'autre et présentés en grille d'icônes.</p>
+      <p>Ceux que tu n'as pas encore obtenus restent des <b>points d'interrogation</b> : à toi de les découvrir. Certains se gagnent en rachetant la station dans des conditions difficiles, d'autres en tenant bon face aux crises, d'autres encore en construisant une station hors du commun.</p>
+      <figure><img class="capture" src="images/succes.png" alt="La grille des succès, une partie encore cachée." loading="lazy"><figcaption>La moitié des succès obtenus : les autres restent à découvrir.</figcaption></figure>` },
     { groupe: 'Multijoueur' },
     { id: 'duel', titre: 'Multijoueur', corps: `
       <p>Jusqu'à <b>4 amis</b>, chacun sur son ordinateur et sans serveur : chacun gère sa propre station, en même temps et avec le même départ. Trois durées au choix, toujours à une <b>vitesse fixe, la même pour tous et sans pause</b> : <b>rapide</b> (12 minutes, le meilleur score à la 3e échéance gagne), <b>longue</b> (24 minutes, 6 échéances) ou <b>sans fin</b> (le dernier debout gagne, ou le meilleur score quand l’hôte arrête la partie).</p>
@@ -837,7 +787,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li><b>Contrats du secteur</b> : toutes les 3 cycles, un contrat pour tout le monde (servir des vaisseaux, encaisser, vendre du carburant, facturer des réparations). Le premier qui le remplit gagne <b>+600 ¢ et +120 au score</b>.</li>
         <li><b>Coups bas</b> (touche D) : à acheter contre l'adversaire de ton choix. <b>Bouclier</b> (500 ¢) : arrête le prochain coup bas reçu dans les 2 cycles.</li>
         <li><b>Soutien de la guilde</b> : à chaque échéance, le dernier du classement reçoit 800 ¢ pour remonter.</li>
-        <li><b>Ruée finale</b> : les 2 derniers cycles, coups bas à moitié prix et primes de contrat doublées.</li>
+        <li><b>Ruée finale</b> (parties rapide et longue) : les 2 derniers cycles, coups bas à moitié prix et primes de contrat doublées.</li>
+        <li><b>Sans fin</b> : pas de ruée ; la partie continue tant qu'il reste au moins deux stations debout, et seul l'hôte peut l'arrêter (bouton « Arrêter la partie » dans le menu pause).</li>
         <li><b>En équipe</b> : envoyer 500 ¢ à un coéquipier, une fois par cycle.</li>
         <li>Une station saisie est éliminée ; si plus aucun adversaire n'est debout, la partie s'arrête. Quitter la partie, c'est déclarer forfait.</li>
       </ul>
@@ -847,11 +798,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         ['Rumeur', prix(400), '2 cycles', 'Réputation -10'],
         ['Voler la clientèle', prix(600), '2,5 cycles', '-35 % de vaisseaux chez elle, +35 % chez toi, pendant 1 cycle'],
         ['Dénonciation', prix(800), '4 cycles', 'Un inspecteur de la Compagnie débarque'],
-      ])}` },
+      ])}
+      <figure><img class="capture" src="images/multijoueur.png" alt="Le salon multijoueur." loading="lazy"><figcaption>Le salon : l'hôte choisit le mode, le secteur, la menace et la durée.</figcaption></figure>` },
     { groupe: 'Pratique' },
     { id: 'touches', titre: 'Touches', corps: `
       <p>Les raccourcis se changent dans <b>Options › Touches du clavier</b>, au menu principal. Voici les touches par défaut.</p>
-      ${tableau(['Touche', 'Action'], [['<kbd>C</kbd>', 'Construire'], ['<kbd>P</kbd>', 'Personnel'], ['<kbd>T</kbd>', 'Tarifs, tanker et fournisseur'], ['<kbd>S</kbd>', 'Secteur : Vega, capitaines, inspection'], ['<kbd>M</kbd>', 'Volet des missions'], ['<kbd>O</kbd>', 'Grands projets (après la 2e échéance)'], ['<kbd>L</kbd>', 'Licences (une fois propriétaire)'], ['<kbd>A</kbd>', 'Alerte générale'], ['<kbd>Espace</kbd>', 'Pause'], ['<kbd>H</kbd>', 'Aide-mémoire'], ['<kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd>', 'Vitesse normale, ×2, ×3 (fixes)'], ['<kbd>Échap</kbd>', 'Fermer un panneau, menu pause (fixe)'], ['Molette', 'Zoom'], ['Flèches, clic molette', 'Déplacer la vue'], ['<kbd>F11</kbd>', 'Plein écran (fixe)']])}` },
+      ${tableau(['Touche', 'Action'], [['<kbd>C</kbd>', 'Construire'], ['<kbd>P</kbd>', 'Personnel'], ['<kbd>T</kbd>', 'Tarifs, tanker et fournisseur'], ['<kbd>S</kbd>', 'Secteur : Vega, capitaines, inspection'], ['<kbd>M</kbd>', 'Volet des missions'], ['<kbd>O</kbd>', 'Grands projets (après la 2e échéance)'], ['<kbd>L</kbd>', 'Licences (une fois propriétaire)'], ['<kbd>A</kbd>', 'Alerte générale'], ['<kbd>D</kbd>', 'Coups bas (multijoueur)'], ['<kbd>Espace</kbd>', 'Pause'], ['<kbd>H</kbd>', 'Aide-mémoire'], ['<kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd>', 'Vitesse normale, ×2, ×3 (fixes)'], ['<kbd>Échap</kbd> ou bouton MENU', 'Fermer un panneau, menu pause (fixe)'], ['Molette', 'Zoom'], ['Flèches, clic molette', 'Déplacer la vue'], ['<kbd>F11</kbd>', 'Plein écran (fixe)']])}` },
   ];
   const PAGES = ARTICLES.filter(a => a.id);
 
@@ -870,13 +822,20 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
   // ---------------------------------------------------------------- captures
   const CAPTURES = [
-    ['station.png', 'Cycle 9 : deux paquebots à quai, la deuxième échéance approche.'],
-    ['incendie.png', 'Incendie dans l’atelier : l’équipe court l’éteindre.'],
-    ['abordage.png', 'Abordage : trois pirates à bord, 126 ¢ déjà volés.'],
+    ['station.png', 'Une station bien rodée : cinq étages, un cargo à quai et l’enseigne holographique sur le toit.'],
+    ['incendie.png', 'Incendie dans l’atelier : l’équipe court l’éteindre, la fiche du module suit le combat.'],
+    ['abordage.png', 'Abordage : un pirate encore à bord, l’équipage se bat dans les couloirs.'],
+    ['tarifs.png', 'Tarifs : le prix de chaque service, et l’achat de carburant et de pièces en gros.'],
+    ['construire.png', 'Construire : 38 modules en neuf catégories, avec la fiche de chacun.'],
+    ['ameliorations.png', 'Des modules améliorés : liseré au niveau 2, cornières dorées et équipement au niveau 3.'],
+    ['personnel.png', 'Le panneau Personnel : chaque poste, son métier idéal, et l’équipe.'],
     ['missions.png', 'Le volet des missions, avec une mission en cours.'],
-    ['personnel.png', 'Le panneau Personnel et la fiche d’un employé.'],
-    ['construire.png', 'Construire : la station a grandi, Mara signale une panne à la radio.'],
-    ['preparation.png', 'Préparation : secteur, licences et niveau de Menace.'],
+    ['voisinage.png', 'Voisinage : l’emplacement survolé annonce son bonus avant même de construire.'],
+    ['multijoueur.png', 'Le salon multijoueur : jusqu’à 4 joueurs, en partie rapide, longue ou sans fin.'],
+    ['preparation.png', 'Préparation : secteur, station de départ et niveau de Menace.'],
+    ['equipe.png', 'Préparation : choisir son équipe parmi six candidats.'],
+    ['succes.png', '28 succès, dont beaucoup restent secrets jusqu’à leur obtention.'],
+    ['boutique.png', 'La Boutique : les licences gagnées se dépensent entre deux parties.'],
     ['victoire.png', 'La station est rachetée : continuer en propriétaire ou prendre sa retraite.'],
     ['menu.png', 'Le menu principal.'],
   ];
@@ -914,6 +873,126 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     remplir('/api/scores', 'classement-etat', 'classement-tableau', 'classement-lignes');
     remplir('/api/scores?jour=' + jour, 'jour-etat', 'jour-tableau', 'jour-lignes');
   }
+
+  const TXT = { derniere: 'Dernière version', toutVoir: 'Voir les %d versions précédentes', moinsVoir: 'Masquer les anciennes versions', toutJournal: 'Tout le journal des versions' };
+  // ---------------------------------------------------------------- journal des versions (la première est la version en ligne)
+  const JOURNAL = [
+    ['0.32', '6 décembre 2026', 'Multijoueur sans fin', [
+      '<b>Trois durées en multijoueur</b> : partie rapide (12 minutes, 3 échéances), longue (24 minutes, 6 échéances) ou <b>sans fin</b>, où le dernier debout gagne, ou le meilleur score quand l’hôte arrête la partie.',
+      'En mode sans fin, pas de ruée finale et le soutien de la guilde continue à chaque échéance.',
+      '<b>Enseigne sur le toit</b> : l’enseigne holographique peut se poser dehors, au-dessus de la station, sur un mât.']],
+    ['0.31', '6 décembre 2026', 'Achats en gros et améliorations visibles', [
+      '<b>Achats en gros</b> : choisis combien de carburant et de pièces acheter, avec le prix à l’unité et le total. Plus tu achètes, moins c’est cher : jusqu’à -20 %.',
+      '<b>Le prix des pièces varie</b> à chaque cycle, entre 11 et 20 ¢ : le panneau indique si c’est le bon moment pour acheter.',
+      '<b>Améliorations visibles</b> : un module amélioré change d’allure (ventilateurs, lampes, caméras, pont roulant, scialytique…), avec un liseré au niveau 2 et des cornières dorées au niveau 3.',
+      '<b>Bouton MENU</b> en haut à droite : tout ce que fait la touche Échap, à la souris.']],
+    ['0.30', '6 décembre 2026', 'Menus sans pause', [
+      'Ouvrir Tarifs, Personnel, Secteur, Grands projets ou Licences ne met plus la partie en pause : la station continue de tourner pendant que tu règles tes affaires.']],
+    ['0.29', '6 décembre 2026', 'Vaisseaux patients', [
+      'Un vaisseau attend que ses passagers partis visiter la station soient remontés à bord avant de repartir.']],
+    ['0.28', '6 décembre 2026', 'Corrections', [
+      'La touche Échap ferme bien tous les menus et la pause reste en pause.',
+      'Les vaisseaux ne couvrent plus l’étage du dessus.',
+      'Les textes s’accordent au féminin (« Mara est blessée », « la Frégate »).']],
+    ['0.27', '6 décembre 2026', 'Succès et Boutique en icônes', [
+      '<b>13 nouveaux succès</b> (28 au total), présentés en grille d’icônes. Ceux qu’on n’a pas encore obtenus restent des points d’interrogation, à découvrir.',
+      'La Boutique et les Licences passent aussi en grille, avec le prix sur chaque case.']],
+    ['0.26', '6 décembre 2026', 'Une station plus vivante', [
+      '<b>Les grands projets se voient</b> sur la station : parabole, aile résidentielle, bouclier, chantier naval, blason de la guilde. La caisse douteuse de Vasko aussi.',
+      'Les quais se posent au bout de n’importe quel étage.',
+      'Plus de bandes noires sur les écrans larges, et la barre du haut montre tout en permanence.',
+      'Menu principal plus court.']],
+    ['0.25', '6 décembre 2026', 'La Boutique', [
+      '<b>Boutique</b> au menu principal : les licences s’y dépensent entre deux parties (secteurs, stations, modules, caractères, avantages).',
+      'Le panneau Personnel devient une bande à gauche de l’écran, et la fiche de construction ne garde que l’essentiel.',
+      'Les messages d’accueil ne chargent plus l’écran.']],
+    ['0.24', '6 décembre 2026', '12 modules inédits', [
+      '<b>Nouveaux modules</b> : quai express, quai tandem (deux vaisseaux à la fois), quai de prestige, baie à drones, roue d’exercice (un membre d’équipage court pour produire de l’énergie), générateur au carburant, serre hydroponique, poste de soins, clinique, caisson cryogénique, casino et enseigne holographique.',
+      'Panneaux Personnel et Tarifs allégés : l’essentiel en une ligne, le détail au survol.',
+      'La molette ne zoome plus la station quand la souris est sur un menu.']],
+    ['0.23', '5 décembre 2026', 'Modules en trois tailles', [
+      '<b>Chaque salle en petit, moyen ou grand</b> : chambre (1 lit), dortoir (3) ou quartier d’équipage (6) ; établi, atelier ou grand atelier ; guérite, poste de sécurité ou caserne ; petit et grand recycleur, citerne et grand réservoir, casier et grand entrepôt, réacteur à fusion.',
+      '<b>Nouveau menu de construction</b> en neuf catégories, avec l’aperçu de chaque module et une fiche détaillée au survol.',
+      'Menus rangés : un seul panneau ouvert à la fois, chacun à sa place, et la station reste visible.']],
+    ['0.22', '5 décembre 2026', 'Écran de jeu allégé', [
+      'La barre du haut ne garde que crédits, carburant, score et échéance (le reste apparaît quand il compte).',
+      'Une seule alerte à la fois, et un tutoriel plus court : une chose à faire par étape.']],
+    ['0.21', '5 décembre 2026', 'Prise en main simplifiée', [
+      'Menu principal resserré : classement, succès, archives et crédits rangés dans « Progression ».',
+      'La première partie se lance directement avec le tutoriel, et un bouton « Partie rapide » saute la préparation.',
+      'En jeu, les boutons apparaissent quand ils deviennent utiles.']],
+    ['0.20', '5 décembre 2026', 'Écran multijoueur épuré', [
+      'Les événements deviennent une petite carte à droite (choix automatique au bout de 20 s) qui ne cache plus la station.',
+      'Moins d’événements et de messages, accueil des vaisseaux automatique.']],
+    ['0.19', '5 décembre 2026', 'Multijoueur plus clair', [
+      '<b>Briefing</b> avant chaque partie : le temps démarre quand tout le monde est prêt.',
+      'Écran allégé, et des menus qui ne clignotent plus ni ne remontent en haut.']],
+    ['0.18', '3 décembre 2026', 'Multijoueur jusqu’à 4', [
+      '<b>Trois modes</b> : duel, chacun pour soi ou 2 contre 2, à vitesse fixe.',
+      'Contrats du secteur à remporter, bouclier, ruée finale, soutien de la guilde et entraide en équipe. <a href="#wiki-duel">Tout savoir</a>.']],
+    ['0.17', '3 décembre 2026', 'Duel entre amis', [
+      '<b>Un contre un</b>, chacun sa station, même départ, sans serveur : l’un héberge, l’autre rejoint avec un code.',
+      'Le meilleur score gagne, et cinq coups bas sont permis : pirates, sabotage, rumeur, vol de clientèle, dénonciation.']],
+    ['0.16', '18 novembre 2026', 'Téléchargement plus rapide', [
+      'Le jeu se télécharge plus vite, et la citation du menu principal ne recouvre plus les boutons.']],
+    ['0.15', '18 novembre 2026', 'Partager', [
+      'Un bouton en fin de partie copie ton score et le lien du jeu.',
+      'Kit presse et boutons de partage sur le site.']],
+    ['0.14', '18 novembre 2026', 'Résumés de parties', [
+      'Avec les statistiques anonymes, un court résumé de chaque partie (même abandonnée) pour repérer ce qui bloque et ce qui manque au jeu.']],
+    ['0.13', '18 novembre 2026', 'Le mystère du Relais', [
+      '<b>Huit fragments du journal d’Elias Varn</b>, l’ancien gérant, à découvrir en jouant et à relire dans le menu Archives.',
+      '<b>Réactions de l’équipage</b> : petites icônes au-dessus des têtes (alerte, surnom, amitié, deuil).']],
+    ['0.12', '18 novembre 2026', 'Concession du jour', [
+      '<b>Concession du jour</b> : même départ pour tout le monde, avec son propre classement.',
+      '<b>Histoires d’équipage</b> : surnoms gagnés par les exploits, amitiés, mémorial, et un journal de bord de chaque partie.']],
+    ['0.11', '18 novembre 2026', 'Donner son avis', [
+      '<b>Donner mon avis</b> : depuis le menu pause ou l’écran de fin, écris directement à l’équipe.',
+      '<b>Statistiques anonymes</b> de fin de partie, pour équilibrer le jeu (désactivables dans Options).']],
+    ['0.10', 'Novembre 2026', 'Version anglaise', [
+      'Tout le jeu est traduit. La langue se choisit dans Options ; par défaut, le français si Windows est en français, l’anglais sinon.']],
+    ['0.9', 'Novembre 2026', 'Gains visibles', [
+      'Chaque paiement s’élève au-dessus du quai, en or pour les grosses sommes.',
+      '<b>Courbe de fin de partie</b> : la caisse cycle par cycle, avec les échéances payées et manquées.']],
+    ['0.8', 'Novembre 2026', 'Licences et défis', [
+      '<b>9 nouvelles licences</b> (19 en tout) : fonds de roulement, bureau de recrutement, avocat, négociateur, carnet d’adresses, urbaniste, vétérans, équipe élargie, sursis.',
+      '<b>4 défis</b> à choisir avant la partie : Énergie verte, Équipe réduite, Loup solitaire, Caisse vide. Plus de score, et 3 licences à la première réussite.']],
+    ['0.7', 'Novembre 2026', 'Grands projets', [
+      '<b>Grands projets</b> (touche O) : balise, aile résidentielle, bouclier, chantier naval, siège de la guilde. De gros chantiers à effet permanent, qui rapportent du score.',
+      '<b>Menaces de fin de partie</b> : blocus, grand raid, tempête majeure et offre de rachat de la Compagnie.']],
+    ['0.6', 'Novembre 2026', 'Stations de départ', [
+      '<b>Trois stations</b> : le Relais, l’Épave (usée mais riche) et l’Avant-poste (militaire).',
+      '<b>Conditions de la concession</b> : un atout et un handicap tirés à chaque partie, à retirer une fois.',
+      'Préparation en trois étapes : secteur, station, équipe.']],
+    ['0.5', 'Novembre 2026', 'Voisinage', [
+      '<b>La place des modules compte</b> : atelier collé au quai, marché à côté de l’entrepôt, cantine, infirmerie ou recycleur près des quartiers, sécurité près d’un quai. Le réacteur, lui, chauffe ses voisins.',
+      'Pastilles vertes et rouges sur les murs, et aperçu des bonus avant de construire.']],
+    ['0.4', 'Novembre 2026', 'Classement mondial', [
+      '<b>Classement mondial</b> : la partie la plus longue gagne. Choisis un pseudo dans le jeu, tes parties terminées sont envoyées toutes seules.',
+      '<b>Mise à jour automatique</b> : un clic au menu, et le jeu se télécharge, se vérifie, se remplace et redémarre. Sauvegarde et licences sont gardées.']],
+    ['0.3', 'Novembre 2026', 'Le score avant tout', [
+      'Le score s’affiche en direct, et l’écran de fin annonce les nouveaux records.',
+      '<b>Mode propriétaire</b> : après le rachat, la partie continue avec une taxe de secteur, et tu pars à la retraite quand tu veux.',
+      'Stats des employés de 1 à 5, et une équipe de départ toujours jouable.']],
+    ['0.2', 'Novembre 2026', 'Le rachat', [
+      'Paie la sixième échéance et la station est à toi. Chaque victoire débloque un niveau de <b>Menace</b> de plus (jusqu’à 5).',
+      'Succès, missions, améliorations de modules, crises vivantes (incendies, abordages), raretés du personnel, aide-mémoire et touches modifiables.']],
+    ['0.1', 'Novembre 2026', 'Premier prototype', [
+      'Station en coupe, vaisseaux, tarifs, personnel, énergie et oxygène, échéances de la Compagnie, événements à choix, licences, sauvegarde automatique, tutoriel, musique et bruitages.']],
+  ];
+  const RECENTES = 12;
+  const carteVersion = (v, i) => '<article class="version' + (i === 0 ? ' recente' : '') + '" id="v' + v[0].replace('.', '-') + '"' + (i >= RECENTES ? ' data-ancienne hidden' : '') + '><div><p class="num">' + v[0] + '</p><p class="date">' + v[1] + '</p>' + (i === 0 ? '<span class="etiquette">' + TXT.derniere + '</span>' : '') + '</div><div><h3>' + v[2] + '</h3><ul>' + v[3].map(l => '<li>' + l + '</li>').join('') + '</ul></div></article>';
+  document.getElementById('journal').innerHTML = JOURNAL.map(carteVersion).join('');
+  const filtres = document.getElementById('filtres');
+  filtres.innerHTML = '<button type="button" aria-pressed="false" id="tout-voir">' + TXT.toutVoir.replace('%d', JOURNAL.length - RECENTES) + '</button>';
+  document.getElementById('tout-voir').addEventListener('click', e => {
+    const ouvert = e.currentTarget.getAttribute('aria-pressed') !== 'true';
+    e.currentTarget.setAttribute('aria-pressed', ouvert);
+    e.currentTarget.textContent = ouvert ? TXT.moinsVoir : TXT.toutVoir.replace('%d', JOURNAL.length - RECENTES);
+    document.querySelectorAll('[data-ancienne]').forEach(a => { a.hidden = !ouvert; });
+  });
+  const d = JOURNAL[0];
+  document.getElementById('derniere').innerHTML = '<p class="num">' + d[0] + '</p><div><h3>' + d[2] + '</h3><p class="date calme">' + d[1] + '</p><ul>' + d[3].map(l => '<li>' + l + '</li>').join('') + '</ul><a class="bouton" href="#nouveautes">' + TXT.toutJournal + '</a></div>';
 
   // ---------------------------------------------------------------- navigation par onglets (#accueil, #wiki-modules…)
   const VUES = ['accueil', 'telecharger', 'wiki', 'classement', 'captures', 'nouveautes'];
