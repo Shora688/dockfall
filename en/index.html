@@ -31,11 +31,12 @@
 <meta name="twitter:title" content="Dockfall • Free roguelite space station management game (Windows)">
 <meta name="twitter:description" content="Dockfall is a free pixel-art roguelite management game for Windows: run a refueling space station deep in debt, refuel and repair ships, hire your crew, fight off pirates and buy the station. World leaderboard, wiki, in English and French.">
 <meta name="twitter:image" content="https://dockfall.pages.dev/images/en/station.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/en/","description":"Dockfall is a free pixel-art roguelite management game for Windows: run a refueling space station deep in debt, refuel and repair ships, hire your crew, fight off pirates and buy the station. World leaderboard, wiki, in English and French.","image":"https://dockfall.pages.dev/images/en/station.png","screenshot":["https://dockfall.pages.dev/images/en/station.png","https://dockfall.pages.dev/images/en/incendie.png","https://dockfall.pages.dev/images/en/abordage.png","https://dockfall.pages.dev/images/en/construire.png","https://dockfall.pages.dev/images/en/ameliorations.png","https://dockfall.pages.dev/images/en/multijoueur.png"],"genre":["Management","Simulation","Roguelite","Strategy"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":4},"inLanguage":["fr","en"],"softwareVersion":"0.41","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/en/#telecharger"},"publisher":{"@type":"Organization","name":"Dockfall","url":"https://dockfall.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/en/","description":"Dockfall is a free pixel-art roguelite management game for Windows: run a refueling space station deep in debt, refuel and repair ships, hire your crew, fight off pirates and buy the station. World leaderboard, wiki, in English and French.","image":"https://dockfall.pages.dev/images/en/station.png","screenshot":["https://dockfall.pages.dev/images/en/station.png","https://dockfall.pages.dev/images/en/incendie.png","https://dockfall.pages.dev/images/en/abordage.png","https://dockfall.pages.dev/images/en/construire.png","https://dockfall.pages.dev/images/en/ameliorations.png","https://dockfall.pages.dev/images/en/multijoueur.png"],"genre":["Management","Simulation","Roguelite","Strategy"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":4},"inLanguage":["fr","en"],"softwareVersion":"0.42","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/en/#telecharger"},"publisher":{"@type":"Organization","name":"Dockfall","url":"https://dockfall.pages.dev/"}}</script>
 <link rel="icon" href="../images/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
+@font-face { font-family: 'Better VCR'; src: url('/fonts/better-vcr.ttf') format('truetype'); font-display: swap; }
 /* Mise en page : un terminal de station. Barre d'onglets collante comme la barre du jeu, contenu en colonne,
    le wiki en deux colonnes (sommaire + article). Thème unique sombre : c'est l'espace, comme dans le jeu. */
 :root {
@@ -43,7 +44,7 @@
   --ink: #e8e3d5; --text: #cfd4de; --quiet: #98a1b3; --dim: #6b7487;
   --cyan: #4fd1c5; --cyan-deep: #123a37; --amber: #f5a524; --red: #e5484d; --red-ink: #ffd0d0;
   --gold: #f5c542; --green: #8fd16a; --company: #9fb4d0; --vega: #c78bff;
-  --f-pixel: 'VT323', 'Courier New', monospace;
+  --f-pixel: 'Better VCR', 'Courier New', monospace;
   --f-body: 'IBM Plex Sans', system-ui, sans-serif;
   --f-mono: 'IBM Plex Mono', ui-monospace, monospace;
   color-scheme: dark;
@@ -67,10 +68,10 @@ img.pixel { image-rendering: pixelated; }
 /* --- barre d'onglets ------------------------------------------------------------- */
 header.barre { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--panel) 94%, transparent); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
 header.barre .wrap { display: flex; align-items: center; gap: 20px; min-height: 56px; flex-wrap: wrap; }
-.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font: 30px/1 var(--f-pixel); letter-spacing: 0.04em; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font: 20px/1.1 var(--f-pixel); letter-spacing: 0.04em; }
 .logo img { width: 28px; height: 28px; }
 nav.onglets { display: flex; gap: 2px; flex-wrap: wrap; margin-left: auto; }
-nav.onglets a { font: 22px/1 var(--f-pixel); color: var(--quiet); text-decoration: none; padding: 8px 12px; border: 1px solid transparent; }
+nav.onglets a { font: 14px/1.1 var(--f-pixel); color: var(--quiet); text-decoration: none; padding: 8px 12px; border: 1px solid transparent; }
 nav.onglets a:hover { color: var(--ink); border-color: var(--line-2); }
 nav.onglets a[aria-current="page"] { color: var(--cyan); border-color: var(--cyan); background: var(--cyan-deep); }
 nav.onglets a.langue { margin-left: 8px; border-color: var(--line-2); color: var(--ink); }
@@ -79,15 +80,15 @@ nav.onglets a.langue { margin-left: 8px; border-color: var(--line-2); color: var
 .vue[hidden] { display: none !important; }
 .vue { padding-block: 40px 72px; }
 h1, h2, h3 { font-family: var(--f-pixel); font-weight: 400; color: var(--ink); text-wrap: balance; margin: 0; letter-spacing: 0.02em; }
-h1 { font-size: clamp(44px, 7vw, 76px); line-height: 0.95; }
-h2 { font-size: 40px; line-height: 1; }
-h3 { font-size: 28px; line-height: 1.05; }
+h1 { font-size: clamp(26px, 3.2vw, 36px); line-height: 1.2; }
+h2 { font-size: 28px; line-height: 1.15; }
+h3 { font-size: 18px; line-height: 1.25; }
 p { margin: 0; }
 .surtitre { font: 500 12px/1.2 var(--f-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); }
 .calme { color: var(--quiet); }
 .lecture { max-width: 66ch; }
 .pile { display: flex; flex-direction: column; gap: 14px; }
-.bouton { display: inline-flex; align-items: center; gap: 10px; font: 24px/1 var(--f-pixel); padding: 12px 18px; text-decoration: none; border: 1px solid var(--line-2); color: var(--ink); background: var(--panel-2); cursor: pointer; }
+.bouton { display: inline-flex; align-items: center; gap: 10px; font: 16px/1.1 var(--f-pixel); padding: 12px 18px; text-decoration: none; border: 1px solid var(--line-2); color: var(--ink); background: var(--panel-2); cursor: pointer; }
 .bouton:hover { border-color: var(--cyan); color: var(--ink); }
 .bouton.principal { background: var(--cyan-deep); border-color: var(--cyan); color: var(--ink); }
 .bouton.principal:hover { background: #1a4d49; }
@@ -103,7 +104,7 @@ figcaption { font: 13px/1.4 var(--f-mono); color: var(--quiet); margin-top: 8px;
 .une { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 40px; align-items: center; padding-top: 16px; }
 .une .pile { gap: 20px; }
 .une .accroche { font-size: 19px; color: var(--text); max-width: 46ch; }
-.echeance { display: inline-flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; padding: 6px 12px; background: #1a0f12; border: 1px solid #5a2a2e; font: 22px/1 var(--f-pixel); width: fit-content; }
+.echeance { display: inline-flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; padding: 6px 12px; background: #1a0f12; border: 1px solid #5a2a2e; font: 14px/1.1 var(--f-pixel); width: fit-content; }
 .echeance b { color: var(--red); font-weight: 400; }
 .echeance span { color: var(--red-ink); font-variant-numeric: tabular-nums; }
 .station { position: relative; }
@@ -112,12 +113,12 @@ figcaption { font: 13px/1.4 var(--f-mono); color: var(--quiet); margin-top: 8px;
 @keyframes balise { 50% { opacity: 0; } }
 .trois { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 28px; }
 .atout { display: flex; flex-direction: column; gap: 10px; }
-.atout h3 { font-size: 30px; }
+.atout h3 { font-size: 20px; }
 .bande { margin-top: 64px; display: flex; flex-direction: column; gap: 28px; }
-.visages { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
+.visages { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
 .visage { display: flex; gap: 12px; align-items: center; padding: 10px; background: var(--panel); border: 1px solid var(--line); }
 .visage img { width: 48px; height: 48px; flex: none; background: var(--panel-2); }
-.visage b { display: block; font: 22px/1 var(--f-pixel); color: var(--ink); font-weight: 400; }
+.visage b { display: block; font: 14px/1.1 var(--f-pixel); color: var(--ink); font-weight: 400; }
 .visage small { display: block; font-size: 12.5px; line-height: 1.3; color: var(--quiet); margin-top: 3px; }
 
 /* --- téléchargement ------------------------------------------------------------- */
@@ -138,12 +139,12 @@ kbd { word-break: normal; }
 .sommaire { position: sticky; top: calc(76px + env(safe-area-inset-top, 0px)); display: flex; flex-direction: column; gap: 2px; max-height: calc(100vh - 100px); overflow-y: auto; }
 .sommaire .groupe { font: 500 11px/1 var(--f-mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim); margin: 14px 0 6px; }
 .sommaire .groupe:first-child { margin-top: 0; }
-.sommaire a { font: 21px/1.15 var(--f-pixel); color: var(--quiet); text-decoration: none; padding: 4px 10px; border-left: 2px solid transparent; }
+.sommaire a { font: 14px/1.15 var(--f-pixel); color: var(--quiet); text-decoration: none; padding: 4px 10px; border-left: 2px solid transparent; }
 .sommaire a:hover { color: var(--ink); }
 .sommaire a[aria-current="true"] { color: var(--cyan); border-left-color: var(--cyan); background: var(--panel); }
 article.page { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
 article.page h2 { margin-bottom: 2px; }
-article.page h3 { margin-top: 14px; font-size: 26px; color: var(--cyan); }
+article.page h3 { margin-top: 14px; font-size: 18px; color: var(--cyan); }
 article.page p, article.page li { max-width: 70ch; }
 article.page ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
 .tableau { overflow-x: auto; border: 1px solid var(--line); }
@@ -153,14 +154,14 @@ th { font: 500 11.5px/1.3 var(--f-mono); letter-spacing: 0.1em; text-transform: 
 td.n { font-family: var(--f-mono); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink); }
 tr:last-child td { border-bottom: 0; }
 .pastille { display: inline-block; width: 10px; height: 10px; margin-right: 8px; vertical-align: 1px; }
-.rar { font: 20px/1 var(--f-pixel); }
+.rar { font: 14px/1.1 var(--f-pixel); }
 .encart { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--cyan); padding: 14px 16px; font-size: 15px; max-width: 70ch; }
 .encart.compagnie { border-left-color: var(--company); }
 .suite { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 10px; }
-.suite a { font: 22px/1 var(--f-pixel); text-decoration: none; }
+.suite a { font: 14px/1.1 var(--f-pixel); text-decoration: none; }
 .perso { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; align-items: start; padding: 14px; background: var(--panel); border: 1px solid var(--line); }
 .perso img { width: 64px; height: 64px; background: var(--panel-2); }
-.perso b { font: 26px/1 var(--f-pixel); color: var(--ink); font-weight: 400; }
+.perso b { font: 16px/1.1 var(--f-pixel); color: var(--ink); font-weight: 400; }
 .perso .role { font: 12px/1.3 var(--f-mono); color: var(--quiet); text-transform: uppercase; letter-spacing: 0.1em; margin: 4px 0 8px; }
 .grille-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 
@@ -180,37 +181,37 @@ dialog p { font: 14px/1.4 var(--f-mono); color: var(--quiet); }
 .une2 .accroche { font-size: 19px; color: var(--text); max-width: 46ch; }
 .ecran { position: relative; border: 1px solid var(--line-2); background: #000; box-shadow: 0 0 0 6px var(--panel), 0 24px 60px rgba(0,0,0,.6); }
 .ecran img { display: block; width: 100%; height: auto; }
-.badge { display: inline-flex; align-items: center; gap: 10px; width: fit-content; padding: 6px 12px; border: 1px solid var(--cyan); background: var(--cyan-deep); color: var(--ink); text-decoration: none; font: 20px/1 var(--f-pixel); }
+.badge { display: inline-flex; align-items: center; gap: 10px; width: fit-content; padding: 6px 12px; border: 1px solid var(--cyan); background: var(--cyan-deep); color: var(--ink); text-decoration: none; font: 14px/1.1 var(--f-pixel); }
 .badge b { font-weight: 400; color: var(--cyan); }
 .badge:hover { background: #1a4d49; color: var(--ink); }
 .chiffres { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 56px; }
 .chiffres div { background: var(--panel); padding: 16px 14px; text-align: center; }
-.chiffres b { display: block; font: 44px/1 var(--f-pixel); color: var(--gold); font-weight: 400; }
+.chiffres b { display: block; font: 28px/1.1 var(--f-pixel); color: var(--gold); font-weight: 400; }
 .chiffres span { display: block; font: 12.5px/1.3 var(--f-mono); color: var(--quiet); margin-top: 6px; text-transform: uppercase; letter-spacing: 0.08em; }
 .atouts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .atout2 { background: var(--panel); border: 1px solid var(--line); display: flex; flex-direction: column; }
 .atout2 img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: 1px solid var(--line); }
 .atout2 div { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 8px; }
-.atout2 h3 { font-size: 30px; }
+.atout2 h3 { font-size: 20px; }
 .atout2 p { font-size: 15px; }
 .derniere { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 28px; align-items: start; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--gold); padding: 22px 24px; }
-.derniere .num { font: 52px/0.9 var(--f-pixel); color: var(--gold); }
-.derniere h3 { font-size: 30px; }
+.derniere .num { font: 36px/1.1 var(--f-pixel); color: var(--gold); }
+.derniere h3 { font-size: 20px; }
 .derniere ul { margin: 8px 0 12px; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
 
 /* --- journal des versions ------------------------------------------------------------- */
 .journal { display: flex; flex-direction: column; gap: 16px; max-width: 860px; }
 .version { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 24px; background: var(--panel); border: 1px solid var(--line); padding: 20px 22px; }
 .version.recente { border-color: var(--gold); }
-.version .num { font: 40px/1 var(--f-pixel); color: var(--ink); white-space: nowrap; }
+.version .num { font: 28px/1.1 var(--f-pixel); color: var(--ink); white-space: nowrap; }
 .version.recente .num { color: var(--gold); }
 .version .date { font: 12.5px/1.4 var(--f-mono); color: var(--quiet); margin-top: 6px; }
 .version .etiquette { display: inline-block; margin-top: 8px; font: 500 11px/1 var(--f-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--bg); background: var(--gold); padding: 4px 6px; }
-.version h3 { font-size: 28px; margin-bottom: 10px; }
+.version h3 { font-size: 20px; margin-bottom: 10px; }
 .version ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 8px; }
 .version li b { color: var(--ink); font-weight: 600; }
 .filtres { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
-.filtres button { font: 20px/1 var(--f-pixel); padding: 6px 12px; background: var(--panel); color: var(--quiet); border: 1px solid var(--line-2); cursor: pointer; }
+.filtres button { font: 14px/1.1 var(--f-pixel); padding: 6px 12px; background: var(--panel); color: var(--quiet); border: 1px solid var(--line-2); cursor: pointer; }
 .filtres button[aria-pressed="true"] { color: var(--cyan); border-color: var(--cyan); background: var(--cyan-deep); }
 @media (max-width: 860px) {
   .une2, .derniere { grid-template-columns: minmax(0, 1fr); }
@@ -220,6 +221,54 @@ dialog p { font: 14px/1.4 var(--f-mono); color: var(--quiet); }
   .version { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 }
 @media (min-width: 861px) and (max-width: 1060px) { .atouts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+
+/* --- refonte 0.42 : écran à balayage, coins coupés, bandes de signalisation, flotte, équipage --- */
+:root { --coin: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); }
+header.barre { border-bottom: 0; }
+header.barre::after { content: ""; display: block; height: 4px; background: repeating-linear-gradient(-45deg, var(--amber) 0 8px, #1a1408 8px 16px); opacity: .85; }
+h2 { display: flex; align-items: center; gap: 12px; }
+h2::before { content: ""; width: 10px; height: 10px; flex: none; background: var(--amber); box-shadow: 14px 0 0 var(--line-2); margin-right: 14px; }
+.une2 h1 { color: var(--ink); text-shadow: 0 0 18px rgba(79, 209, 197, .25); }
+.ecran { box-shadow: 0 0 0 6px var(--panel), 0 0 0 7px var(--line-2), 0 30px 80px rgba(0,0,0,.7), 0 0 120px rgba(79, 209, 197, .08); }
+.ecran::after { content: ""; position: absolute; inset: 22px 0 0; pointer-events: none;
+  background: repeating-linear-gradient(to bottom, rgba(0,0,0,.16) 0 1px, transparent 1px 3px), radial-gradient(ellipse at center, transparent 60%, rgba(0,0,0,.45)); }
+.ecran { padding-top: 22px; background: var(--panel); }
+.ecran::before { content: "● REC  RELAIS-7  CAM 01"; position: absolute; z-index: 1; left: 10px; top: 5px; font: 12px/1 var(--f-pixel); color: var(--red-ink); letter-spacing: .06em; text-shadow: 0 0 6px rgba(229,72,77,.8); animation: balise 1.4s steps(1) infinite; }
+html[lang="en"] .ecran::before { content: "● REC  RELAY-7  CAM 01"; }
+.atout2, .derniere, .version, .carte, .visage, .chiffres { clip-path: var(--coin); }
+.atout2 { transition: transform .15s steps(3), border-color .15s; }
+.atout2:hover { transform: translateY(-3px); border-color: var(--cyan); }
+.bouton.principal { clip-path: var(--coin); box-shadow: inset 0 -3px 0 rgba(0,0,0,.35); }
+.chiffres b { text-shadow: 0 0 14px rgba(245, 197, 66, .35); }
+
+img[src*="zoom/"] { image-rendering: pixelated; }
+.flotte { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 1060px) { .flotte { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .flotte { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.vaisseau { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 10px; min-height: 170px; padding: 18px 12px 14px; background: radial-gradient(ellipse at 50% 45%, #121a2a, var(--panel) 70%); border: 1px solid var(--line); clip-path: var(--coin); overflow: hidden; }
+.vaisseau img { image-rendering: pixelated; max-width: 100%; height: auto; animation: flotte 3.2s ease-in-out infinite; filter: drop-shadow(0 6px 10px rgba(0,0,0,.6)); }
+.vaisseau:nth-child(2n) img { animation-delay: -1.1s; }
+.vaisseau:nth-child(3n) img { animation-delay: -2.2s; }
+.vaisseau b { font: 14px/1 var(--f-pixel); color: var(--ink); font-weight: 400; }
+.vaisseau small { font: 12px/1.35 var(--f-mono); color: var(--quiet); text-align: center; }
+.vaisseau.hostile { border-color: #5a2a2e; background: radial-gradient(ellipse at 50% 45%, #22121a, var(--panel) 70%); }
+.vaisseau.hostile b { color: var(--red); }
+@keyframes flotte { 50% { transform: translateY(-5px); } }
+
+.pont { position: relative; height: 132px; overflow: hidden; border: 1px solid var(--line); clip-path: var(--coin);
+  background: linear-gradient(to bottom, #0b0f17 0 70%, #1b2230 70% 72%, #2b3140 72% 74%, #10141d 74%),
+    repeating-linear-gradient(to right, transparent 0 118px, #161c28 118px 122px); }
+.pont::after { content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 3px; background: #f2c46b; opacity: .5; box-shadow: 0 0 24px 6px rgba(242,196,107,.15); }
+.marcheur { position: absolute; bottom: 30%; left: 0; width: 48px; height: 96px; background-size: 384px 96px; background-repeat: no-repeat; image-rendering: pixelated;
+  animation: pas .6s steps(4) infinite, traverse var(--d, 18s) linear infinite; animation-delay: 0s, var(--r, 0s); }
+@keyframes pas { from { background-position: -96px 0; } to { background-position: -288px 0; } }
+@keyframes traverse { from { transform: translateX(-60px); } to { transform: translateX(calc(1120px + 60px)); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .vaisseau img, .marcheur, .ecran::before { animation: none; }
+  .marcheur { background-position: -96px 0; }
+}
 
 footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font: 13px/1.6 var(--f-mono); color: var(--dim); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
@@ -259,7 +308,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <section class="vue wrap" id="vue-accueil" data-vue="accueil">
   <div class="une2">
     <div class="pile">
-      <a class="badge" href="#nouveautes"><b>Version 0.41</b> • see what's new ›</a>
+      <a class="badge" href="#nouveautes"><b>Version 0.42</b> • see what's new ›</a>
       <h1>A station.<br>A debt.<br>A record to beat.</h1>
       <p class="accroche">You take over the Relay, a refueling station lost in the belt, and the debt that comes with it. Refuel ships, repair their hulls, keep your crew alive and pay the Company. Buy the station after six deadlines, then carry on as owner: the goal is the highest score. Alone, or against your friends.</p>
       <p class="echeance" aria-label="Example deadline"><b>DEADLINE</b> <span>1/6 • 2,000 ¢ • <span id="compte">7.0</span> cycles</span></p>
@@ -290,22 +339,22 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="bande">
     <h2>What you do at the Relay</h2>
     <div class="atouts">
-      <article class="atout2"><img src="../images/en/tarifs.png" alt="The Prices panel: price of each service, fuel and parts purchases." loading="lazy" width="1440" height="810"><div>
+      <article class="atout2"><img src="../images/en/zoom/tarifs.png" alt="The Prices panel: price of each service, fuel and parts purchases." loading="lazy"><div>
         <h3>Sell at the right price</h3>
         <p>Docking, fuel, repairs, trade, care: you set every price down to the credit. Too expensive and the captain heads to Vega, the counter across the way. Buy fuel and parts in bulk to pay less, at the right time: prices change every cycle.</p></div></article>
-      <article class="atout2"><img src="../images/en/construire.png" alt="The build menu by category, with a module's sheet." loading="lazy" width="1440" height="810"><div>
+      <article class="atout2"><img src="../images/en/zoom/construire.png" alt="The build menu by category, with a module's sheet." loading="lazy"><div>
         <h3>Build the station</h3>
         <p>42 modules in nine categories, from the tiny locker to the fusion reactor, by way of the casino and the hydroponic greenhouse. Put docks at the ends of the floors, the sign on the roof, and pick good neighbors: a workshop next to a dock repairs faster.</p></div></article>
-      <article class="atout2"><img src="../images/en/ameliorations.png" alt="Modules upgraded to levels 2 and 3: trims, golden corners, equipment." loading="lazy" width="1440" height="810"><div>
+      <article class="atout2"><img src="../images/en/zoom/ameliorations.png" alt="Modules upgraded to levels 2 and 3: trims, golden corners, equipment." loading="lazy"><div>
         <h3>Upgrade, and see it</h3>
         <p>Every module goes up to level 3, and it shows: fans, lamps, cameras, gantry crane, golden corners. Major projects show up on the station too: dish, shield, shipyard.</p></div></article>
-      <article class="atout2"><img src="../images/en/personnel.png" alt="The Staff panel: posts, the crew and an employee's sheet." loading="lazy" width="1440" height="810"><div>
+      <article class="atout2"><img src="../images/en/zoom/personnel.png" alt="The Staff panel: posts, the crew and an employee's sheet." loading="lazy"><div>
         <h3>Run a crew</h3>
         <p>Humans, Velkans, Ossarites, Thuuls: each has a job, a personality and a rarity, from common to legendary. They get tired, make friends, earn nicknames and sometimes get poached by Vega.</p></div></article>
-      <article class="atout2"><img src="../images/en/abordage.png" alt="Pirates on board: the crew fights in the corridors." loading="lazy" width="1440" height="810"><div>
+      <article class="atout2"><img src="../images/en/zoom/abordage.png" alt="Pirates on board: the crew fights in the corridors." loading="lazy"><div>
         <h3>Take the hits</h3>
         <p>A fire spreads through the workshop, pirates come aboard, an inspector searches your holds. You send the crew, sound the alert, negotiate. And between two crises, Vasko Hale drops by to ask how your till is doing.</p></div></article>
-      <article class="atout2"><img src="../images/en/multijoueur.png" alt="The multiplayer lobby: mode, sector, threat and game length." loading="lazy" width="1440" height="810"><div>
+      <article class="atout2"><img src="../images/en/zoom/multijoueur.png" alt="The multiplayer lobby: mode, sector, threat and game length." loading="lazy"><div>
         <h3>Play with friends</h3>
         <p>Up to 4 players with no server, each with their own station: duel, free-for-all or 2 vs 2. Quick 12-minute game, long 24-minute game, or endless. Contracts to win and dirty tricks allowed: pirates, sabotage, rumours…</p></div></article>
     </div>
@@ -322,6 +371,29 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="atout"><h3>Progress that sticks</h3><p>Your score turns into licences, spent in the Shop between runs: new sectors, stations, modules, personalities and perks. Five Threat levels, challenges, and 28 achievements, many of them secret.</p></div>
       <div class="atout"><h3>The world leaderboard</h3><p>Pick a nickname and your runs are sent automatically. Every day, the daily concession gives everyone the same start, with its own leaderboard.</p></div>
       <div class="atout"><h3>The mystery of the Relay</h3><p>Eight fragments of Elias Varn's journal, the former manager, are hidden across your runs. What happened to the station before you?</p></div>
+    </div>
+  </div>
+
+  <div class="bande">
+    <h2>Who docks at the Relay</h2>
+    <p class="lecture calme">Six kinds of ships, each with its own silhouette, its own needs and its own patience.</p>
+    <div class="flotte">
+      <div class="vaisseau"><img src="../images/flotte/mineur.png" alt="" loading="lazy"><b>Miner</b><small>Work tug: fuel and repairs.</small></div>
+      <div class="vaisseau"><img src="../images/flotte/cargo.png" alt="" loading="lazy"><b>Freighter</b><small>Containers, tanks, tarps: never the same load twice.</small></div>
+      <div class="vaisseau"><img src="../images/flotte/passagers.png" alt="" loading="lazy"><b>Liner</b><small>Demanding travellers who pay well.</small></div>
+      <div class="vaisseau"><img src="../images/flotte/contrebandier.png" alt="" loading="lazy"><b>Smuggler</b><small>Small, fast, and a hold nobody searches.</small></div>
+      <div class="vaisseau"><img src="../images/flotte/militaire.png" alt="" loading="lazy"><b>Military</b><small>Strict orders, short patience.</small></div>
+      <div class="vaisseau hostile"><img src="../images/flotte/pirate.png" alt="" loading="lazy"><b>Pirate</b><small>He is not here to refuel.</small></div>
+    </div>
+    <div class="pont" aria-hidden="true">
+      <span class="marcheur" style="background-image: url(../images/equipage/mara_ilves.png); --d: 19s; --r: 0s"></span>
+      <span class="marcheur" style="background-image: url(../images/equipage/personnel_03.png); --d: 24s; --r: -6s"></span>
+      <span class="marcheur" style="background-image: url(../images/equipage/alien_02.png); --d: 21s; --r: -13s"></span>
+      <span class="marcheur" style="background-image: url(../images/equipage/personnel_11.png); --d: 26s; --r: -3s"></span>
+      <span class="marcheur" style="background-image: url(../images/equipage/oskar_brenn.png); --d: 23s; --r: -17s"></span>
+      <span class="marcheur" style="background-image: url(../images/equipage/alien_05.png); --d: 20s; --r: -9s"></span>
+      <span class="marcheur" style="background-image: url(../images/equipage/personnel_17.png); --d: 25s; --r: -20s"></span>
+      <span class="marcheur" style="background-image: url(../images/equipage/lyra_vance.png); --d: 22s; --r: -15s"></span>
     </div>
   </div>
 
@@ -362,7 +434,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <dt>Players</dt><dd>Single player, multiplayer for 2 to 4 (LAN or Internet)</dd>
         <dt>Languages</dt><dd>English, French</dd>
         <dt>Engine</dt><dd>Godot 4</dd>
-        <dt>Version</dt><dd>Prototype 0.41</dd>
+        <dt>Version</dt><dd>Prototype 0.42</dd>
         <dt>Website</dt><dd><a href="https://dockfall.pages.dev/en/">dockfall.pages.dev</a></dd>
       </dl>
       <p class="lecture">Dockfall is a pixel-art roguelite management game: you take over a refueling space station deep in debt and must pay the Company, deadline after deadline.</p>
@@ -383,7 +455,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="dl">
     <div class="carte cyan">
       <dl class="fiche">
-        <dt>Version</dt><dd>Prototype 0.41</dd>
+        <dt>Version</dt><dd>Prototype 0.42</dd>
         <dt>System</dt><dd>Windows 10 or 11, 64-bit</dd>
         <dt>File</dt><dd><span id="dl-nom">Dockfall-windows.zip</span> • <span id="dl-taille">about 50 MB</span></dd>
         <dt>Languages</dt><dd>English, French</dd>
@@ -486,7 +558,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <footer>
   <div class="wrap">
-    <span>Dockfall • prototype 0.41 • made with Godot 4 • <a href="#presse">Press kit</a> • <a href="#partager">Share</a></span>
+    <span>Dockfall • prototype 0.42 • made with Godot 4 • <a href="#presse">Press kit</a> • <a href="#partager">Share</a></span>
     <span>Site fonts: VT323 and IBM Plex (OFL license)</span>
   </div>
 </footer>
@@ -633,7 +705,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       ${tableau(['Discount', 'Fuel', 'Parts'], [['-5 %', 'from 50 u', 'from 10 parts'], ['-10 %', 'from 100 u', 'from 20 parts'], ['-20 %', 'from 200 u', 'from 40 parts']])}
       <p>The <b>tank</b> raises your fuel capacity, the <b>warehouse</b> your parts storage: more room also means bigger discounts. Without fuel, ships that came to refuel leave unhappy. The workshop uses parts to repair ships, and idle mechanics use them to maintain worn modules.</p>
       <p>Each purchase brings a delivery ship that docks at your station for a few seconds.</p>
-      <figure><img class="capture" src="../images/en/tarifs.png" alt="The Prices panel: service prices and bulk buying." loading="lazy"><figcaption>The Prices panel: service prices, then fuel and parts, with quantity, discount and total.</figcaption></figure>` },
+      <figure><img class="capture" src="../images/en/zoom/tarifs.png" alt="The Prices panel: service prices and bulk buying." loading="lazy"><figcaption>The Prices panel: service prices, then fuel and parts, with quantity, discount and total.</figcaption></figure>` },
     { id: 'modules', titre: 'Modules', corps: `
       <p>Open <b>Build</b> (C): modules are sorted into nine tabs (docking, mechanics, energy, oxygen, care, storage, trade, crew, security). Pick a module then a dotted slot. The station can grow 7 floors up and 8 floors down; docks go at the end of any floor, facing space. Solar panels and the <b>holographic sign</b> also go on the roof.</p>
       ${tableau(['Module', 'Price', 'Energy', 'Upkeep', 'Role'], MODULES.map(m => ['<span class="pastille" style="background:#' + m[1] + '"></span>' + m[0], prix(m[2]), m[3], prix(m[4]), m[5]]))}
@@ -642,7 +714,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       ${tableau(['Base module', 'Small', 'Large or special'], VARIANTES)}
       <h3>Upgrades</h3>
       <p>Click a module to open its sheet, then <b>Upgrade</b>. Level 2 costs 60 % of the module's price, level 3 costs 120 %. An upgraded module uses a bit more energy and upkeep, and <b>it shows</b>: a trim in its color at level 2, golden corners and extra equipment at level 3 (fans, lamps, cameras, gantry crane…).</p>
-      <figure><img class="capture" src="../images/en/ameliorations.png" alt="Modules at levels 1, 2 and 3." loading="lazy"><figcaption>The same module at levels 1, 2 and 3: the equipment grows with each upgrade.</figcaption></figure>
+      <figure><img class="capture" src="../images/en/zoom/ameliorations.png" alt="Modules at levels 1, 2 and 3." loading="lazy"><figcaption>The same module at levels 1, 2 and 3: the equipment grows with each upgrade.</figcaption></figure>
       ${tableau(['Module', 'Each extra level'], AMELIORATIONS)}
       <h3>Wear and breakdowns</h3>
       <p>A working module wears out. Below 35 % integrity, it may break down at the end of each cycle. Idle mechanics maintain it, one part per 10 integrity points.</p>` },
@@ -664,7 +736,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li>In build mode, the hovered slot tells you in advance what effects it will bring.</li>
       </ul>
       <div class="encart">The reactor is powerful but hot: isolate it at the end of a floor, or next to a module whose wear matters little, like a warehouse.</div>
-      <figure><img class="capture" src="../images/en/voisinage.png" alt="Build mode: the hovered slot announces an adjacency bonus." loading="lazy"><figcaption>Building an infirmary above a dormitory: the effect shows before you even place it.</figcaption></figure>` },
+      <figure><img class="capture" src="../images/en/zoom/voisinage.png" alt="Build mode: the hovered slot announces an adjacency bonus." loading="lazy"><figcaption>Building an infirmary above a dormitory: the effect shows before you even place it.</figcaption></figure>` },
     { id: 'energie', titre: 'Energy and oxygen', corps: `
       <p>Solar panels (+6), the exercise wheel (up to +8), the fuel generator (+10) and the reactor (+14, or +24 for the fusion reactor) produce energy; almost every other module consumes it. The balance is shown at the top of the screen.</p>
       <p>During a <b>shortage</b>, the station shuts modules down in this order: canteen, market, workshop, docks, security, quarters, infirmary, tank, and the recycler last. You can change the order by setting a module's <b>priority</b> on its sheet (low, normal, high).</p>
@@ -694,7 +766,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p>Work is tiring: an exhausted employee goes to sleep in the quarters if a bed is free. You can also <b>send them to rest</b> from their sheet. Low morale slows them down, and a demoralized employee may quit or accept Vega's offer.</p>
       <h3>Hiring</h3>
       <p>A shuttle brings new candidates every cycle (Hire tab). Hiring costs a bonus of two cycles of salary, and a free bed is needed.</p>
-      <figure><img class="capture" src="../images/en/personnel.png" alt="The Staff panel: posts, employees and an employee's sheet." loading="lazy"><figcaption>The Staff panel: each post, its ideal job, and an employee's detailed sheet.</figcaption></figure>` },
+      <figure><img class="capture" src="../images/en/zoom/personnel.png" alt="The Staff panel: posts, employees and an employee's sheet." loading="lazy"><figcaption>The Staff panel: each post, its ideal job, and an employee's detailed sheet.</figcaption></figure>` },
     { id: 'traits', titre: 'Personalities and rarity', corps: `
       <h3>Personalities</h3>
       ${tableau(['Personality', 'Effect', 'Salary', 'Unlocked by'], TRAITS.map(t => [t[0], t[1], t[2] || '-', t[3] || 'From the start']))}
@@ -724,7 +796,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li><b>Epidemic</b>: a sick crew at the dock can infect yours.</li>
         <li><b>Poaching</b>: Ines Calder tries to hire one of your employees.</li>
       </ul>
-      <figure><img class="capture" src="../images/en/incendie.png" alt="A fire in the workshop, the module sheet open." loading="lazy"><figcaption>The workshop is burning: the crew is on its way, the module sheet follows the fight.</figcaption></figure>` },
+      <figure><img class="capture" src="../images/en/zoom/incendie.png" alt="A fire in the workshop, the module sheet open." loading="lazy"><figcaption>The workshop is burning: the crew is on its way, the module sheet follows the fight.</figcaption></figure>` },
     { id: 'missions', titre: 'Missions', corps: `
       <p>From time to time, a character offers you a small mission. The <b>MISSIONS</b> tab, on the left edge of the screen, blinks when an offer arrives. Click it or press M to open the panel.</p>
       ${tableau(['Who', 'Mission'], [['Vasko Hale', 'Serve 3 ships by the end of the cycle, or take in 600 ¢ in services.'], ['Oskar Brenn', 'Sell 120 u of fuel within the cycle.'], ['Lyra Vance', 'No unhappy customer during the cycle.'], ['Cdr Ayo Korr', 'Deliver 10 spare parts right away.'], ['A docked captain', 'Repair their ship in under 40 seconds.']])}
@@ -769,7 +841,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     { id: 'succes', titre: 'Achievements', corps: `
       <p><b>28 achievements</b>, viewable from the main menu (Progress › Achievements). They're kept from one run to the next and shown as a grid of icons.</p>
       <p>The ones you haven't earned yet stay <b>question marks</b>: it's up to you to discover them. Some come from buying the station under tough conditions, others from holding firm through crises, others still from building an extraordinary station.</p>
-      <figure><img class="capture" src="../images/en/succes.png" alt="The achievements grid, some still hidden." loading="lazy"><figcaption>Half of the achievements earned: the rest are waiting to be discovered.</figcaption></figure>` },
+      <figure><img class="capture" src="../images/en/zoom/succes.png" alt="The achievements grid, some still hidden." loading="lazy"><figcaption>Half of the achievements earned: the rest are waiting to be discovered.</figcaption></figure>` },
     { groupe: 'Multiplayer' },
     { id: 'duel', titre: 'Multiplayer', corps: `
       <p>Up to <b>4 friends</b>, each on their own computer and with no server: each runs their own station, at the same time and from the same start. Three lengths to choose from, always at a <b>fixed speed, the same for everyone, with no pause</b>: <b>quick</b> (12 minutes, the highest score at the 3rd deadline wins), <b>long</b> (24 minutes, 6 deadlines) or <b>endless</b> (the last one standing wins, or the highest score when the host stops the game).</p>
@@ -801,7 +873,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         ['Steal customers', prix(600), '2.5 cycles', '-35% ships for them, +35% for you, for 1 cycle'],
         ['Tip-off', prix(800), '4 cycles', 'A Company inspector shows up'],
       ])}
-      <figure><img class="capture" src="../images/en/multijoueur.png" alt="The multiplayer lobby." loading="lazy"><figcaption>The lobby: the host picks the mode, sector, threat and game length.</figcaption></figure>` },
+      <figure><img class="capture" src="../images/en/zoom/multijoueur.png" alt="The multiplayer lobby." loading="lazy"><figcaption>The lobby: the host picks the mode, sector, threat and game length.</figcaption></figure>` },
     { groupe: 'Practical' },
     { id: 'touches', titre: 'Keys', corps: `
       <p>Shortcuts can be changed in <b>Options › Keyboard keys</b>, in the main menu. Here are the default keys.</p>
@@ -879,6 +951,14 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   const TXT = { derniere: 'Latest version', toutVoir: 'Show the %d earlier versions', moinsVoir: 'Hide earlier versions', toutJournal: 'Full version history' };
   // ---------------------------------------------------------------- version history (the first one is the live version)
   const JOURNAL = [
+    ['0.42', 'December 8, 2026', 'Bigger station, new effects and a new font', [
+      '<b>Modules</b> are bigger and easier to read: the station breathes and the scenery no longer crowds the screen.',
+      'All six <b>ships</b> have their own silhouette: the miner’s yellow drum tug, the smuggler’s delta, the frigate’s tower… The <b>freighter</b> arrives with different loads: containers, tanks, tarps.',
+      'The <b>fuel hose</b> only comes out when the ship docks, and the fuel flows inside it.',
+      'New <b>effects</b>: tongues of flame, embers and smoke under the ceiling, explosion fireballs, steam when water hits fire, short circuits on breakdowns, pirate shots.',
+      'The <b>dubious crate</b> and the <b>wreck</b> are redrawn, and boarding pirates wear their outfits.',
+      'The <b>main menu</b> shows a living station, and the whole game switches to the <b>Better VCR</b> pixel font.',
+      'The <b>website</b> gets a makeover.']],
     ['0.41', 'December 8, 2026', 'Art overhaul: modules, crew and ships', [
       'Every <b>module</b> and variant is redrawn: more detail, equipment standing on the floor, moving machines (heart monitor, casino roulette and slot machines, frost on the cryo pods, greenhouse lamps, express dock conveyor…).',
       'Ceiling <b>sprinklers</b> now look the same in every module as in the Sprinklers module.',
