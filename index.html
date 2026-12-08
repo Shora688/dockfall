@@ -115,7 +115,7 @@ figcaption { font: 13px/1.4 var(--f-mono); color: var(--quiet); margin-top: 8px;
 .atout { display: flex; flex-direction: column; gap: 10px; }
 .atout h3 { font-size: 20px; }
 .bande { margin-top: 64px; display: flex; flex-direction: column; gap: 28px; }
-.visages { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+.visages { display: grid; grid-template-columns: repeat(auto-fill, minmax(max(200px, calc((100% - 28px) / 3)), 1fr)); gap: 14px; }
 .visage { display: flex; gap: 12px; align-items: center; padding: 10px; background: var(--panel); border: 1px solid var(--line); }
 .visage img { width: 48px; height: 48px; flex: none; background: var(--panel-2); }
 .visage b { display: block; font: 14px/1.1 var(--f-pixel); color: var(--ink); font-weight: 400; }
@@ -243,6 +243,7 @@ html[lang="en"] .ecran::before { content: "● REC  RELAY-7  CAM 01"; }
 .chiffres b { text-shadow: 0 0 14px rgba(245, 197, 66, .35); }
 
 img[src*="zoom/"] { image-rendering: pixelated; }
+.atout2 img[src*="zoom/"] { object-fit: contain; background: #0b0e14; }
 .flotte { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
 @media (max-width: 1060px) { .flotte { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .flotte { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -259,7 +260,6 @@ img[src*="zoom/"] { image-rendering: pixelated; }
 .pont { position: relative; height: 132px; overflow: hidden; border: 1px solid var(--line); clip-path: var(--coin);
   background: linear-gradient(to bottom, #0b0f17 0 70%, #1b2230 70% 72%, #2b3140 72% 74%, #10141d 74%),
     repeating-linear-gradient(to right, transparent 0 118px, #161c28 118px 122px); }
-.pont::after { content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 3px; background: #f2c46b; opacity: .5; box-shadow: 0 0 24px 6px rgba(242,196,107,.15); }
 .marcheur { position: absolute; bottom: 30%; left: 0; width: 48px; height: 96px; background-size: 384px 96px; background-repeat: no-repeat; image-rendering: pixelated;
   animation: pas .6s steps(4) infinite, traverse var(--d, 18s) linear infinite; animation-delay: 0s, var(--r, 0s); }
 @keyframes pas { from { background-position: -96px 0; } to { background-position: -288px 0; } }
