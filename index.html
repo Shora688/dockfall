@@ -32,7 +32,7 @@
 <meta name="twitter:title" content="Dockfall • Jeu gratuit de gestion de station spatiale roguelite (Windows)">
 <meta name="twitter:description" content="Dockfall est un jeu de gestion roguelite gratuit en pixel art pour Windows : dirige une station spatiale de ravitaillement endettée, ravitaille et répare les vaisseaux, recrute ton équipage, repousse les pirates et rachète la station. Classement mondial, wiki, en français et en anglais.">
 <meta name="twitter:image" content="https://dockfall.pages.dev/images/station.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/","description":"Dockfall est un jeu de gestion roguelite gratuit en pixel art pour Windows : dirige une station spatiale de ravitaillement endettée, ravitaille et répare les vaisseaux, recrute ton équipage, repousse les pirates et rachète la station. Classement mondial, wiki, en français et en anglais.","image":"https://dockfall.pages.dev/images/station.png","screenshot":["https://dockfall.pages.dev/images/station.png","https://dockfall.pages.dev/images/incendie.png","https://dockfall.pages.dev/images/abordage.png","https://dockfall.pages.dev/images/construire.png","https://dockfall.pages.dev/images/ameliorations.png","https://dockfall.pages.dev/images/multijoueur.png"],"genre":["Gestion","Simulation","Roguelite","Stratégie"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":4},"inLanguage":["fr","en"],"softwareVersion":"0.43","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/#telecharger"},"author":{"@type":"Person","name":"Gosti"},"creator":{"@type":"Person","name":"Gosti"},"publisher":{"@type":"Person","name":"Gosti","url":"https://dockfall.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/","description":"Dockfall est un jeu de gestion roguelite gratuit en pixel art pour Windows : dirige une station spatiale de ravitaillement endettée, ravitaille et répare les vaisseaux, recrute ton équipage, repousse les pirates et rachète la station. Classement mondial, wiki, en français et en anglais.","image":"https://dockfall.pages.dev/images/station.png","screenshot":["https://dockfall.pages.dev/images/station.png","https://dockfall.pages.dev/images/incendie.png","https://dockfall.pages.dev/images/abordage.png","https://dockfall.pages.dev/images/construire.png","https://dockfall.pages.dev/images/ameliorations.png","https://dockfall.pages.dev/images/multijoueur.png"],"genre":["Gestion","Simulation","Roguelite","Stratégie"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":4},"inLanguage":["fr","en"],"softwareVersion":"0.44","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/#telecharger"},"author":{"@type":"Person","name":"Gosti"},"creator":{"@type":"Person","name":"Gosti"},"publisher":{"@type":"Person","name":"Gosti","url":"https://dockfall.pages.dev/"}}</script>
 <link rel="icon" href="images/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -261,7 +261,7 @@ img[src*="zoom/"] { image-rendering: pixelated; }
 .pont { position: relative; height: 132px; overflow: hidden; border: 1px solid var(--line); clip-path: var(--coin);
   background: linear-gradient(to bottom, #0b0f17 0 70%, #1b2230 70% 72%, #2b3140 72% 74%, #10141d 74%),
     repeating-linear-gradient(to right, transparent 0 118px, #161c28 118px 122px); }
-.marcheur { position: absolute; bottom: 30%; left: 0; width: 48px; height: 96px; background-size: 384px 96px; background-repeat: no-repeat; image-rendering: pixelated;
+.marcheur { position: absolute; bottom: 30%; left: 0; width: 48px; height: 96px; background-size: 768px 96px; background-repeat: no-repeat; image-rendering: pixelated;
   animation: pas .6s steps(4) infinite, traverse var(--d, 18s) linear infinite; animation-delay: 0s, var(--r, 0s); }
 @keyframes pas { from { background-position: -96px 0; } to { background-position: -288px 0; } }
 @keyframes traverse { from { transform: translateX(-60px); } to { transform: translateX(calc(1120px + 60px)); } }
@@ -309,7 +309,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <section class="vue wrap" id="vue-accueil" data-vue="accueil">
   <div class="une2">
     <div class="pile">
-      <a class="badge" href="#nouveautes"><b>Version 0.43</b> • voir les nouveautés ›</a>
+      <a class="badge" href="#nouveautes"><b>Version 0.44</b> • voir les nouveautés ›</a>
       <h1>Une station.<br>Une dette.<br>Un record à battre.</h1>
       <p class="accroche">Tu reprends le Relais, une station de ravitaillement perdue dans la ceinture, et la dette qui va avec. Fais le plein des vaisseaux, répare leurs coques, garde ton équipage en vie et paie la Compagnie. Rachète la station au bout de six échéances, puis continue en propriétaire : le but, c'est le plus gros score. Seul, ou contre tes amis.</p>
       <p class="echeance" aria-label="Exemple d'échéance"><b>ÉCHÉANCE</b> <span>1/6 • 2 000 ¢ • <span id="compte">7,0</span> cycles</span></p>
@@ -345,7 +345,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <p>Amarrage, carburant, réparations, commerce, soins : tu fixes chaque prix au crédit près. Trop cher, le capitaine file chez Vega, le comptoir d'en face. Achète carburant et pièces en gros pour payer moins cher, au bon moment : les cours changent à chaque cycle.</p></div></article>
       <article class="atout2"><img src="images/zoom/construire.png" alt="Le menu de construction par catégories, avec la fiche d'un module." loading="lazy"><div>
         <h3>Construire la station</h3>
-        <p>42 modules en neuf catégories, du petit casier au réacteur à fusion, en passant par le casino et la serre hydroponique. Pose les quais au bout des étages, l'enseigne sur le toit, et place bien les voisins : un atelier collé au quai répare plus vite.</p></div></article>
+        <p>42 modules en neuf catégories, du petit casier au réacteur à fusion, en passant par le casino et la serre hydroponique. Pose les quais au bout des étages, l'enseigne sur le toit, accroche une cale de réparation derrière un quai pour y réparer les vaisseaux, et place bien les voisins.</p></div></article>
       <article class="atout2"><img src="images/zoom/ameliorations.png" alt="Des modules améliorés au niveau 2 et 3 : liserés, cornières dorées, équipement." loading="lazy"><div>
         <h3>Améliorer, et le voir</h3>
         <p>Chaque module monte jusqu'au niveau 3, et ça se voit : ventilateurs, lampes, caméras, pont roulant, cornières dorées. Les grands projets aussi apparaissent sur la station : parabole, bouclier, chantier naval.</p></div></article>
@@ -354,7 +354,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <p>Humains, Velkans, Ossarites, Thuuls : chacun a un métier, un caractère et une rareté, du commun au légendaire. Ils se fatiguent, se lient d'amitié, gagnent des surnoms et se laissent parfois débaucher par Vega.</p></div></article>
       <article class="atout2"><img src="images/zoom/abordage.png" alt="Des pirates à bord : l'équipage se bat dans les couloirs." loading="lazy"><div>
         <h3>Encaisser les coups</h3>
-        <p>Un incendie gagne l'atelier, des pirates montent à bord, un inspecteur fouille tes cales. Tu envoies l'équipe, tu sonnes l'alerte, tu négocies. Et entre deux crises, Vasko Hale vient prendre des nouvelles de ta caisse.</p></div></article>
+        <p>Un incendie gagne le dortoir, des pirates montent à bord, un inspecteur fouille tes cales. Tu envoies l'équipe, tu sonnes l'alerte, tu négocies. Et entre deux crises, Vasko Hale vient prendre des nouvelles de ta caisse.</p></div></article>
       <article class="atout2"><img src="images/zoom/multijoueur.png" alt="Le salon multijoueur : mode, secteur, menace et durée de la partie." loading="lazy"><div>
         <h3>Jouer entre amis</h3>
         <p>Jusqu'à 4 joueurs sans serveur, chacun sa station : duel, chacun pour soi ou 2 contre 2. Partie rapide de 12 minutes, longue de 24, ou sans fin. Contrats à remporter et coups bas permis : pirates, sabotage, rumeurs…</p></div></article>
@@ -436,7 +436,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <dt>Joueurs</dt><dd>Solo, multijoueur de 2 à 4 (réseau local ou Internet)</dd>
         <dt>Langues</dt><dd>Français, anglais</dd>
         <dt>Moteur</dt><dd>Godot 4</dd>
-        <dt>Version</dt><dd>Prototype 0.43</dd>
+        <dt>Version</dt><dd>Prototype 0.44</dd>
         <dt>Site</dt><dd><a href="https://dockfall.pages.dev/">dockfall.pages.dev</a></dd>
       </dl>
       <p class="lecture">Dockfall est un jeu de gestion roguelite en pixel art : tu reprends une station de ravitaillement spatiale endettée et tu dois payer la Compagnie, échéance après échéance.</p>
@@ -457,7 +457,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="dl">
     <div class="carte cyan">
       <dl class="fiche">
-        <dt>Version</dt><dd>Prototype 0.43</dd>
+        <dt>Version</dt><dd>Prototype 0.44</dd>
         <dt>Système</dt><dd>Windows 10 ou 11, 64 bits</dd>
         <dt>Fichier</dt><dd><span id="dl-nom">Dockfall-windows.zip</span> • <span id="dl-taille">environ 50 Mo</span></dd>
         <dt>Langue</dt><dd>Français, anglais</dd>
@@ -560,7 +560,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <footer>
   <div class="wrap">
-    <span>Dockfall • un jeu de Gosti • prototype 0.43 • fait avec Godot 4 • <a href="#presse">Kit presse</a> • <a href="#partager">Partager</a></span>
+    <span>Dockfall • un jeu de Gosti • prototype 0.44 • fait avec Godot 4 • <a href="#presse">Kit presse</a> • <a href="#partager">Partager</a></span>
     <span>Police du site : VT323 et IBM Plex (licence OFL)</span>
   </div>
 </footer>
@@ -591,7 +591,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     ['Réservoir', 'f5a524', 500, '0', 5, '300 u de carburant de stock en plus.'],
     ['Quai S', '4fd1c5', 600, '-1', 10, 'Petit quai : mineurs et contrebandiers seulement. Toujours au bout d’un étage.'],
     ['Quai M', '35a89d', 1100, '-1', 15, 'Grand quai : tous les vaisseaux. Poste : commerce, le plein va deux fois plus vite.'],
-    ['Atelier', 'd9822b', 1200, '-3', 15, '2 postes de mécanicien : répare les vaisseaux à quai et les modules en panne.'],
+    ['Cale de réparation', 'd9822b', 1200, '-3', 15, '2 postes de mécanicien : se pose derrière un quai, côté espace, et répare les vaisseaux amarrés à ce quai.'],
     ['Dortoir', '7a5c9e', 700, '-1', 5, '3 lits. Il faut un lit par personne pour embaucher et pour dormir.'],
     ['Infirmerie', 'dfe7f2', 800, '-2', 10, 'Un poste de médecin : blessés et malades guérissent 4 fois plus vite.'],
     ['Entrepôt', '8a7b62', 500, '0', 5, '40 pièces détachées de stock en plus.'],
@@ -610,7 +610,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   ];
   const VARIANTES = [
     ['Dortoir', 'Chambre (1 lit, 300 ¢)', 'Quartier d’équipage (6 lits, 1 500 ¢)'],
-    ['Atelier', 'Établi (1 poste, 650 ¢)', 'Grand atelier (3 postes, 2 000 ¢) • Baie à drones (sans personne, 2 400 ¢)'],
+    ['Cale de réparation', 'Petite cale (1 poste, 650 ¢)', 'Grande cale (3 postes, 2 000 ¢) • Cale à drones (sans personne, 2 400 ¢)'],
     ['Poste de sécurité', 'Guérite (1 agent, 400 ¢)', 'Caserne (4 agents, 1 500 ¢)'],
     ['Recycleur', 'Petit recycleur (4 places, 500 ¢)', 'Grand recycleur (16 places, 1 700 ¢) • Serre hydroponique (6 places et moral, 1 200 ¢)'],
     ['Réservoir', 'Citerne (150 u, 300 ¢)', 'Grand réservoir (600 u, 1 000 ¢)'],
@@ -622,7 +622,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     ['Cantine', '-', 'Casino (gains ×2,5, mais la Compagnie surveille, 2 400 ¢)'],
   ];
   const AMELIORATIONS = [
-    ['Atelier', '+1 poste de mécanicien, travail +25 %'], ['Quai S et M', 'plein 30 % plus rapide, travail +25 %'],
+    ['Cale de réparation', '+1 poste de mécanicien, travail +25 %'], ['Quai S et M', 'plein 30 % plus rapide, travail +25 %'],
     ['Recycleur', '+4 places d’oxygène, travail +25 %'], ['Réservoir', '+150 u de carburant'], ['Dortoir', '+2 lits'],
     ['Infirmerie', 'soins 25 % plus rapides'], ['Entrepôt', '+40 pièces'], ['Marché', 'commerce 25 % plus rapide'],
     ['Poste de sécurité', '+1 poste d’agent, défense +25 %'], ['Réacteur', '+6 d’énergie'], ['Cantine', 'repas 25 % plus rentables'],
@@ -710,7 +710,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p>Les deux prix changent à <b>chaque cycle</b> : le carburant entre 6 et 9 ¢ l'unité, les pièces entre 11 et 20 ¢. Une indication te dit si c'est un bon prix, un prix moyen ou si c'est cher. Le Négociateur (licence) fait baisser les deux de 10 %.</p>
       <h3>Acheter en gros</h3>
       ${tableau(['Remise', 'Carburant', 'Pièces'], [['-5 %', 'dès 50 u', 'dès 10 pièces'], ['-10 %', 'dès 100 u', 'dès 20 pièces'], ['-20 %', 'dès 200 u', 'dès 40 pièces']])}
-      <p>Le <b>réservoir</b> augmente ta capacité de carburant, l'<b>entrepôt</b> ton stock de pièces : plus de place, c'est aussi de plus grosses remises. Sans carburant, les vaisseaux venus faire le plein repartent mécontents. L'atelier consomme les pièces pour réparer les vaisseaux, et les mécaniciens libres s'en servent pour entretenir les modules usés.</p>
+      <p>Le <b>réservoir</b> augmente ta capacité de carburant, l'<b>entrepôt</b> ton stock de pièces : plus de place, c'est aussi de plus grosses remises. Sans carburant, les vaisseaux venus faire le plein repartent mécontents. La cale de réparation consomme les pièces pour réparer les vaisseaux de son quai, et les mécaniciens libres s'en servent pour entretenir les modules usés.</p>
       <p>Chaque achat fait venir un vaisseau de livraison qui accoste quelques secondes à ton quai.</p>
       <figure><img class="capture" src="images/zoom/tarifs.png" alt="Le panneau Tarifs : prix des services et achats en gros." loading="lazy"><figcaption>Le panneau Tarifs : les prix des services, puis le carburant et les pièces, avec la quantité, la remise et le total.</figcaption></figure>` },
     { id: 'modules', titre: 'Modules', corps: `
@@ -724,11 +724,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <figure><img class="capture" src="images/zoom/ameliorations.png" alt="Des modules aux niveaux 1, 2 et 3." loading="lazy"><figcaption>Un même module aux niveaux 1, 2 et 3 : l'équipement s'étoffe à chaque amélioration.</figcaption></figure>
       ${tableau(['Module', 'Chaque niveau en plus'], AMELIORATIONS)}
       <h3>Usure et pannes</h3>
-      <p>Un module qui travaille s'use. Sous 35 % d'intégrité, il risque la panne à chaque fin de cycle. Les mécaniciens sans travail l'entretiennent, une pièce pour 10 points d'intégrité.</p>` },
+      <p>Un module qui travaille s'use. Sous 35 % d'intégrité, il risque la panne à chaque fin de cycle. Les mécaniciens sans travail l'entretiennent, une pièce pour 10 points d'intégrité. Une panne est réparée sur place par les deux membres d'équipage disponibles les plus proches.</p>` },
     { id: 'voisinage', titre: 'Voisinage', corps: `
       <p>Deux modules qui se <b>touchent</b>, côte à côte sur le même étage ou l'un au-dessus de l'autre, peuvent se rendre service. L'ascenseur sépare la gauche et la droite de la station : on ne se touche pas à travers lui.</p>
       ${tableau(['Modules', 'Effet'], [
-        ['Atelier + quai', 'Réparations +30 % pour les vaisseaux amarrés à ce quai'],
         ['Marché + entrepôt', 'Commerce +25 %'],
         ['Cantine + quartiers', 'Sommeil 30 % plus réparateur'],
         ['Infirmerie + quartiers', 'Blessés soignés 30 % plus vite'],
@@ -746,7 +745,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <figure><img class="capture" src="images/zoom/voisinage.png" alt="Mode construction : l'emplacement survolé annonce un bonus de voisinage." loading="lazy"><figcaption>En construisant une infirmerie au-dessus d'un dortoir : l'effet s'affiche avant même de poser.</figcaption></figure>` },
     { id: 'energie', titre: 'Énergie et oxygène', corps: `
       <p>Les panneaux solaires (+6), la roue d'exercice (jusqu'à +8), le générateur au carburant (+10) et le réacteur (+14, ou +24 pour le réacteur à fusion) produisent l'énergie ; presque tous les autres modules en consomment. Le solde s'affiche en haut de l'écran.</p>
-      <p>En <b>déficit</b>, la station coupe des modules dans cet ordre : cantine, marché, atelier, quais, sécurité, quartiers, infirmerie, réservoir, et le recycleur en dernier. Tu peux changer l'ordre en réglant la <b>priorité</b> d'un module sur sa fiche (basse, normale, haute).</p>
+      <p>En <b>déficit</b>, la station coupe des modules dans cet ordre : cantine, marché, cale de réparation, quais, sécurité, quartiers, infirmerie, réservoir, et le recycleur en dernier. Tu peux changer l'ordre en réglant la <b>priorité</b> d'un module sur sa fiche (basse, normale, haute).</p>
       <p>L'<b>oxygène</b> baisse quand il y a plus de personnes à bord que de places dans les recycleurs, équipages de passage compris. À 0 %, un membre de l'équipe meurt toutes les 60 secondes.</p>` },
     { id: 'projets', titre: 'Grands projets', corps: `
       <p>Après la 2e échéance, un bouton <b>Projets</b> (touche O) apparaît. Il propose cinq gros chantiers : un seul à la fois, payé au lancement, terminé après quelques cycles. L'effet dure toute la partie, et chaque projet rapporte du score.</p>
@@ -768,7 +767,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     { groupe: 'L’équipage' },
     { id: 'personnel', titre: 'Personnel', corps: `
       <p>Chaque employé a un <b>métier</b> (mécanique, technique, commerce, médecine ou sécurité), un <b>caractère</b> et trois <b>stats</b> qui donnent sa rareté. Il travaille à 100 % à un poste de son métier, à 50 % ailleurs.</p>
-      ${tableau(['Poste', 'Métier idéal'], [['Atelier', 'Mécanique'], ['Recycleur, réacteur', 'Technique'], ['Quais, marché, cantine', 'Commerce'], ['Infirmerie', 'Médecine'], ['Poste de sécurité', 'Sécurité']])}
+      ${tableau(['Poste', 'Métier idéal'], [['Cale de réparation', 'Mécanique'], ['Recycleur, réacteur', 'Technique'], ['Quais, marché, cantine', 'Commerce'], ['Infirmerie', 'Médecine'], ['Poste de sécurité', 'Sécurité']])}
       <h3>Fatigue et moral</h3>
       <p>Le travail fatigue : un employé épuisé part dormir aux quartiers s'il trouve un lit. Tu peux aussi l'<b>envoyer se reposer</b> depuis sa fiche. Un moral bas le ralentit, et un employé démoralisé peut démissionner ou accepter l'offre de Vega.</p>
       <h3>Embaucher</h3>
@@ -802,7 +801,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li><b>Épidémie</b> : un équipage malade à quai peut contaminer le tien.</li>
         <li><b>Débauchage</b> : Ines Calder essaie de recruter un de tes employés.</li>
       </ul>
-      <figure><img class="capture" src="images/zoom/incendie.png" alt="Un incendie dans l'atelier, la fiche du module ouverte." loading="lazy"><figcaption>L'atelier brûle : l'équipe est en route, la fiche du module montre le compte à rebours.</figcaption></figure>` },
+      <figure><img class="capture" src="images/zoom/incendie.png" alt="Un incendie dans un module, la fiche du module ouverte." loading="lazy"><figcaption>Un module brûle : l'équipe est en route, la fiche du module montre le compte à rebours.</figcaption></figure>` },
     { id: 'missions', titre: 'Missions', corps: `
       <p>De temps en temps, un personnage te propose une petite mission. L'onglet <b>MISSIONS</b>, collé au bord gauche de l'écran, clignote quand une offre arrive. Clique dessus ou appuie sur M pour ouvrir le volet.</p>
       ${tableau(['Qui', 'Mission'], [['Vasko Hale', 'Servir 3 vaisseaux d’ici la fin du cycle, ou encaisser 600 ¢ de services.'], ['Oskar Brenn', 'Vendre 120 u de carburant dans le cycle.'], ['Lyra Vance', 'Aucun client mécontent pendant le cycle.'], ['Cdte Ayo Korr', 'Livrer 10 pièces détachées tout de suite.'], ['Un capitaine à quai', 'Réparer son vaisseau en moins de 40 secondes.']])}
@@ -904,7 +903,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   // ---------------------------------------------------------------- captures
   const CAPTURES = [
     ['station.png', 'Une station bien rodée : cinq étages, un cargo à quai et l’enseigne holographique sur le toit.'],
-    ['incendie.png', 'Incendie dans l’atelier : l’équipe court l’éteindre, la fiche du module suit le combat.'],
+    ['incendie.png', 'Incendie dans un module : l’équipe court l’éteindre, la fiche du module suit le combat.'],
     ['abordage.png', 'Abordage : un pirate encore à bord, l’équipage se bat dans les couloirs.'],
     ['tarifs.png', 'Tarifs : le prix de chaque service, et l’achat de carburant et de pièces en gros.'],
     ['construire.png', 'Construire : 42 modules en neuf catégories, avec la fiche de chacun.'],
@@ -958,6 +957,13 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   const TXT = { derniere: 'Dernière version', toutVoir: 'Voir les %d versions précédentes', moinsVoir: 'Masquer les anciennes versions', toutJournal: 'Tout le journal des versions' };
   // ---------------------------------------------------------------- journal des versions (la première est la version en ligne)
   const JOURNAL = [
+    ['0.44', '8 décembre 2026', 'Cale de réparation, nouvelle musique et équipage au travail', [
+      'L’atelier devient la <b>cale de réparation</b> : elle s’accroche derrière un quai, côté espace, et on voit les mécaniciens réparer la coque du vaisseau amarré, clé à la main et étincelles comprises. Les anciennes parties rangent leur atelier toutes seules.',
+      'Une <b>panne</b> est réparée sur place par les deux membres d’équipage disponibles les plus proches.',
+      'Chaque métier a son <b>geste</b> : le technicien pianote au pupitre, le commerçant tient sa tablette, l’infirmier soigne, le garde reste en faction. Et l’équipage dort enfin dans les <b>lits</b>.',
+      'Nouvelle <b>musique</b>, plus lente et plus planante : nappes larges, cloches douces et grande réverbération, avec toujours des couches qui s’ajoutent selon l’activité, l’échéance et les crises.',
+      'La <b>jauge</b> des réservoirs suit le carburant de la station, et leur logo porte une goutte. Animations et décors des modules agrandis sont réalignés.',
+      'Le fil de messages en bas à droite disparaît, et les <b>crédits</b> nomment l’équipe : Gosti et Tresingo.']],
     ['0.43', '8 décembre 2026', 'Prises de carburant, équipage animé et nouvelle épave', [
       'Chaque <b>vaisseau</b> a sa <b>prise de carburant</b>, placée à un endroit différent selon le modèle : la pompe vient s’y brancher au lieu de remplir un conteneur.',
       'L’<b>équipage</b> bouge vraiment : les bras se balancent en marchant, les genoux se lèvent, les yeux clignent au repos, et au travail on lève la clé avant de frapper, étincelle à l’appui.',

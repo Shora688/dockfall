@@ -32,7 +32,7 @@
 <meta name="twitter:title" content="Dockfall • Free roguelite space station management game (Windows)">
 <meta name="twitter:description" content="Dockfall is a free pixel-art roguelite management game for Windows: run a refueling space station deep in debt, refuel and repair ships, hire your crew, fight off pirates and buy the station. World leaderboard, wiki, in English and French.">
 <meta name="twitter:image" content="https://dockfall.pages.dev/images/en/station.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/en/","description":"Dockfall is a free pixel-art roguelite management game for Windows: run a refueling space station deep in debt, refuel and repair ships, hire your crew, fight off pirates and buy the station. World leaderboard, wiki, in English and French.","image":"https://dockfall.pages.dev/images/en/station.png","screenshot":["https://dockfall.pages.dev/images/en/station.png","https://dockfall.pages.dev/images/en/incendie.png","https://dockfall.pages.dev/images/en/abordage.png","https://dockfall.pages.dev/images/en/construire.png","https://dockfall.pages.dev/images/en/ameliorations.png","https://dockfall.pages.dev/images/en/multijoueur.png"],"genre":["Management","Simulation","Roguelite","Strategy"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":4},"inLanguage":["fr","en"],"softwareVersion":"0.43","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/en/#telecharger"},"author":{"@type":"Person","name":"Gosti"},"creator":{"@type":"Person","name":"Gosti"},"publisher":{"@type":"Person","name":"Gosti","url":"https://dockfall.pages.dev/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dockfall","url":"https://dockfall.pages.dev/en/","description":"Dockfall is a free pixel-art roguelite management game for Windows: run a refueling space station deep in debt, refuel and repair ships, hire your crew, fight off pirates and buy the station. World leaderboard, wiki, in English and French.","image":"https://dockfall.pages.dev/images/en/station.png","screenshot":["https://dockfall.pages.dev/images/en/station.png","https://dockfall.pages.dev/images/en/incendie.png","https://dockfall.pages.dev/images/en/abordage.png","https://dockfall.pages.dev/images/en/construire.png","https://dockfall.pages.dev/images/en/ameliorations.png","https://dockfall.pages.dev/images/en/multijoueur.png"],"genre":["Management","Simulation","Roguelite","Strategy"],"gamePlatform":["PC","Windows"],"operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":4},"inLanguage":["fr","en"],"softwareVersion":"0.44","downloadUrl":"https://dockfall.pages.dev/api/telecharger","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://dockfall.pages.dev/en/#telecharger"},"author":{"@type":"Person","name":"Gosti"},"creator":{"@type":"Person","name":"Gosti"},"publisher":{"@type":"Person","name":"Gosti","url":"https://dockfall.pages.dev/"}}</script>
 <link rel="icon" href="../images/icone.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -261,7 +261,7 @@ img[src*="zoom/"] { image-rendering: pixelated; }
 .pont { position: relative; height: 132px; overflow: hidden; border: 1px solid var(--line); clip-path: var(--coin);
   background: linear-gradient(to bottom, #0b0f17 0 70%, #1b2230 70% 72%, #2b3140 72% 74%, #10141d 74%),
     repeating-linear-gradient(to right, transparent 0 118px, #161c28 118px 122px); }
-.marcheur { position: absolute; bottom: 30%; left: 0; width: 48px; height: 96px; background-size: 384px 96px; background-repeat: no-repeat; image-rendering: pixelated;
+.marcheur { position: absolute; bottom: 30%; left: 0; width: 48px; height: 96px; background-size: 768px 96px; background-repeat: no-repeat; image-rendering: pixelated;
   animation: pas .6s steps(4) infinite, traverse var(--d, 18s) linear infinite; animation-delay: 0s, var(--r, 0s); }
 @keyframes pas { from { background-position: -96px 0; } to { background-position: -288px 0; } }
 @keyframes traverse { from { transform: translateX(-60px); } to { transform: translateX(calc(1120px + 60px)); } }
@@ -309,7 +309,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 <section class="vue wrap" id="vue-accueil" data-vue="accueil">
   <div class="une2">
     <div class="pile">
-      <a class="badge" href="#nouveautes"><b>Version 0.43</b> • see what's new ›</a>
+      <a class="badge" href="#nouveautes"><b>Version 0.44</b> • see what's new ›</a>
       <h1>A station.<br>A debt.<br>A record to beat.</h1>
       <p class="accroche">You take over the Relay, a refueling station lost in the belt, and the debt that comes with it. Refuel ships, repair their hulls, keep your crew alive and pay the Company. Buy the station after six deadlines, then carry on as owner: the goal is the highest score. Alone, or against your friends.</p>
       <p class="echeance" aria-label="Example deadline"><b>DEADLINE</b> <span>1/6 • 2,000 ¢ • <span id="compte">7.0</span> cycles</span></p>
@@ -345,7 +345,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <p>Docking, fuel, repairs, trade, care: you set every price down to the credit. Too expensive and the captain heads to Vega, the counter across the way. Buy fuel and parts in bulk to pay less, at the right time: prices change every cycle.</p></div></article>
       <article class="atout2"><img src="../images/en/zoom/construire.png" alt="The build menu by category, with a module's sheet." loading="lazy"><div>
         <h3>Build the station</h3>
-        <p>42 modules in nine categories, from the tiny locker to the fusion reactor, by way of the casino and the hydroponic greenhouse. Put docks at the ends of the floors, the sign on the roof, and pick good neighbors: a workshop next to a dock repairs faster.</p></div></article>
+        <p>42 modules in nine categories, from the tiny locker to the fusion reactor, by way of the casino and the hydroponic greenhouse. Put docks at the ends of the floors, the sign on the roof, hang a repair bay behind a dock to repair ships there, and pick good neighbors.</p></div></article>
       <article class="atout2"><img src="../images/en/zoom/ameliorations.png" alt="Modules upgraded to levels 2 and 3: trims, golden corners, equipment." loading="lazy"><div>
         <h3>Upgrade, and see it</h3>
         <p>Every module goes up to level 3, and it shows: fans, lamps, cameras, gantry crane, golden corners. Major projects show up on the station too: dish, shield, shipyard.</p></div></article>
@@ -354,7 +354,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <p>Humans, Velkans, Ossarites, Thuuls: each has a job, a personality and a rarity, from common to legendary. They get tired, make friends, earn nicknames and sometimes get poached by Vega.</p></div></article>
       <article class="atout2"><img src="../images/en/zoom/abordage.png" alt="Pirates on board: the crew fights in the corridors." loading="lazy"><div>
         <h3>Take the hits</h3>
-        <p>A fire spreads through the workshop, pirates come aboard, an inspector searches your holds. You send the crew, sound the alert, negotiate. And between two crises, Vasko Hale drops by to ask how your till is doing.</p></div></article>
+        <p>A fire spreads through the quarters, pirates come aboard, an inspector searches your holds. You send the crew, sound the alert, negotiate. And between two crises, Vasko Hale drops by to ask how your till is doing.</p></div></article>
       <article class="atout2"><img src="../images/en/zoom/multijoueur.png" alt="The multiplayer lobby: mode, sector, threat and game length." loading="lazy"><div>
         <h3>Play with friends</h3>
         <p>Up to 4 players with no server, each with their own station: duel, free-for-all or 2 vs 2. Quick 12-minute game, long 24-minute game, or endless. Contracts to win and dirty tricks allowed: pirates, sabotage, rumours…</p></div></article>
@@ -436,7 +436,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <dt>Players</dt><dd>Single player, multiplayer for 2 to 4 (LAN or Internet)</dd>
         <dt>Languages</dt><dd>English, French</dd>
         <dt>Engine</dt><dd>Godot 4</dd>
-        <dt>Version</dt><dd>Prototype 0.43</dd>
+        <dt>Version</dt><dd>Prototype 0.44</dd>
         <dt>Website</dt><dd><a href="https://dockfall.pages.dev/en/">dockfall.pages.dev</a></dd>
       </dl>
       <p class="lecture">Dockfall is a pixel-art roguelite management game: you take over a refueling space station deep in debt and must pay the Company, deadline after deadline.</p>
@@ -457,7 +457,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   <div class="dl">
     <div class="carte cyan">
       <dl class="fiche">
-        <dt>Version</dt><dd>Prototype 0.43</dd>
+        <dt>Version</dt><dd>Prototype 0.44</dd>
         <dt>System</dt><dd>Windows 10 or 11, 64-bit</dd>
         <dt>File</dt><dd><span id="dl-nom">Dockfall-windows.zip</span> • <span id="dl-taille">about 50 MB</span></dd>
         <dt>Languages</dt><dd>English, French</dd>
@@ -560,7 +560,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <footer>
   <div class="wrap">
-    <span>Dockfall • a game by Gosti • prototype 0.43 • made with Godot 4 • <a href="#presse">Press kit</a> • <a href="#partager">Share</a></span>
+    <span>Dockfall • a game by Gosti • prototype 0.44 • made with Godot 4 • <a href="#presse">Press kit</a> • <a href="#partager">Share</a></span>
     <span>Site fonts: VT323 and IBM Plex (OFL license)</span>
   </div>
 </footer>
@@ -587,7 +587,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     ['Tank', 'f5a524', 500, '0', 5, '300 more u of fuel storage.'],
     ['Dock S', '4fd1c5', 600, '-1', 10, 'Small dock: miners and smugglers only. Always at the end of a floor.'],
     ['Dock M', '35a89d', 1100, '-1', 15, 'Large dock: every ship. Post: trade, refueling goes twice as fast.'],
-    ['Workshop', 'd9822b', 1200, '-3', 15, '2 mechanic posts: repairs docked ships and broken-down modules.'],
+    ['Repair bay', 'd9822b', 1200, '-3', 15, '2 mechanic posts: goes behind a dock, on the space side, and repairs the ships docked there.'],
     ['Dormitory', '7a5c9e', 700, '-1', 5, '3 beds. One bed per person is needed to hire and to sleep.'],
     ['Infirmary', 'dfe7f2', 800, '-2', 10, 'One doctor post: the injured and sick heal 4 times faster.'],
     ['Warehouse', '8a7b62', 500, '0', 5, '40 more spare parts in stock.'],
@@ -606,7 +606,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   ];
   const VARIANTES = [
     ['Dormitory', 'Cabin (1 bed, 300 ¢)', 'Crew quarters (6 beds, 1,500 ¢)'],
-    ['Workshop', 'Workbench (1 post, 650 ¢)', 'Large workshop (3 posts, 2,000 ¢) • Drone bay (no crew, 2,400 ¢)'],
+    ['Repair bay', 'Small repair bay (1 post, 650 ¢)', 'Large repair bay (3 posts, 2,000 ¢) • Drone repair bay (no crew, 2,400 ¢)'],
     ['Security post', 'Guard booth (1 officer, 400 ¢)', 'Barracks (4 officers, 1,500 ¢)'],
     ['Recycler', 'Small recycler (4 places, 500 ¢)', 'Large recycler (16 places, 1,700 ¢) • Hydroponic greenhouse (6 places and morale, 1,200 ¢)'],
     ['Tank', 'Fuel tank (150 u, 300 ¢)', 'Large reservoir (600 u, 1,000 ¢)'],
@@ -618,7 +618,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     ['Canteen', '-', 'Casino (earnings ×2.5, but the Company is watching, 2,400 ¢)'],
   ];
   const AMELIORATIONS = [
-    ['Workshop', '+1 mechanic post, work +25 %'], ['Dock S and M', 'refueling 30 % faster, work +25 %'],
+    ['Repair bay', '+1 mechanic post, work +25 %'], ['Dock S and M', 'refueling 30 % faster, work +25 %'],
     ['Recycler', '+4 oxygen places, work +25 %'], ['Tank', '+150 u of fuel'], ['Dormitory', '+2 beds'],
     ['Infirmary', 'care 25 % faster'], ['Warehouse', '+40 parts'], ['Market', 'trade 25 % faster'],
     ['Security post', '+1 officer post, defense +25 %'], ['Reactor', '+6 energy'], ['Canteen', 'meals 25 % more profitable'],
@@ -705,7 +705,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p>Both prices change <b>every cycle</b>: fuel between 6 and 9 ¢ per unit, parts between 11 and 20 ¢. A hint tells you whether it's a good price, an average price or expensive. The Negotiator licence lowers both by 10 %.</p>
       <h3>Buying in bulk</h3>
       ${tableau(['Discount', 'Fuel', 'Parts'], [['-5 %', 'from 50 u', 'from 10 parts'], ['-10 %', 'from 100 u', 'from 20 parts'], ['-20 %', 'from 200 u', 'from 40 parts']])}
-      <p>The <b>tank</b> raises your fuel capacity, the <b>warehouse</b> your parts storage: more room also means bigger discounts. Without fuel, ships that came to refuel leave unhappy. The workshop uses parts to repair ships, and idle mechanics use them to maintain worn modules.</p>
+      <p>The <b>tank</b> raises your fuel capacity, the <b>warehouse</b> your parts storage: more room also means bigger discounts. Without fuel, ships that came to refuel leave unhappy. The repair bay uses parts to repair the ships at its dock, and idle mechanics use them to maintain worn modules.</p>
       <p>Each purchase brings a delivery ship that docks at your station for a few seconds.</p>
       <figure><img class="capture" src="../images/en/zoom/tarifs.png" alt="The Prices panel: service prices and bulk buying." loading="lazy"><figcaption>The Prices panel: service prices, then fuel and parts, with quantity, discount and total.</figcaption></figure>` },
     { id: 'modules', titre: 'Modules', corps: `
@@ -719,11 +719,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <figure><img class="capture" src="../images/en/zoom/ameliorations.png" alt="Modules at levels 1, 2 and 3." loading="lazy"><figcaption>The same module at levels 1, 2 and 3: the equipment grows with each upgrade.</figcaption></figure>
       ${tableau(['Module', 'Each extra level'], AMELIORATIONS)}
       <h3>Wear and breakdowns</h3>
-      <p>A working module wears out. Below 35 % integrity, it may break down at the end of each cycle. Idle mechanics maintain it, one part per 10 integrity points.</p>` },
+      <p>A working module wears out. Below 35 % integrity, it may break down at the end of each cycle. Idle mechanics maintain it, one part per 10 integrity points. A breakdown is fixed on the spot by the two nearest available crew members.</p>` },
     { id: 'voisinage', titre: 'Adjacency', corps: `
       <p>Two modules that <b>touch</b>, side by side on the same floor or one above the other, can help each other. The elevator splits the station into left and right: modules don't touch through it.</p>
       ${tableau(['Modules', 'Effect'], [
-        ['Workshop + dock', 'Repairs +30 % for ships docked at that dock'],
         ['Market + warehouse', 'Trade +25 %'],
         ['Canteen + quarters', 'Sleep 30 % more restful'],
         ['Infirmary + quarters', 'Injured healed 30 % faster'],
@@ -741,7 +740,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <figure><img class="capture" src="../images/en/zoom/voisinage.png" alt="Build mode: the hovered slot announces an adjacency bonus." loading="lazy"><figcaption>Building an infirmary above a dormitory: the effect shows before you even place it.</figcaption></figure>` },
     { id: 'energie', titre: 'Energy and oxygen', corps: `
       <p>Solar panels (+6), the exercise wheel (up to +8), the fuel generator (+10) and the reactor (+14, or +24 for the fusion reactor) produce energy; almost every other module consumes it. The balance is shown at the top of the screen.</p>
-      <p>During a <b>shortage</b>, the station shuts modules down in this order: canteen, market, workshop, docks, security, quarters, infirmary, tank, and the recycler last. You can change the order by setting a module's <b>priority</b> on its sheet (low, normal, high).</p>
+      <p>During a <b>shortage</b>, the station shuts modules down in this order: canteen, market, repair bay, docks, security, quarters, infirmary, tank, and the recycler last. You can change the order by setting a module's <b>priority</b> on its sheet (low, normal, high).</p>
       <p><b>Oxygen</b> drops when there are more people on board than places in the recyclers, visiting crews included. At 0 %, a crew member dies every 60 seconds.</p>` },
     { id: 'projets', titre: 'Major projects', corps: `
       <p>After the 2nd deadline, a <b>Projects</b> button (O key) appears. It offers five big works: one at a time, paid at launch, finished after a few cycles. The effect lasts the whole run, and each project is worth score.</p>
@@ -763,7 +762,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
     { groupe: 'The crew' },
     { id: 'personnel', titre: 'Staff', corps: `
       <p>Each employee has a <b>job</b> (mechanics, engineering, trade, medicine or security), a <b>personality</b> and three <b>stats</b> that give their rarity. They work at 100 % at a post of their job, at 50 % elsewhere.</p>
-      ${tableau(['Post', 'Ideal job'], [['Workshop', 'Mechanics'], ['Recycler, reactor', 'Engineering'], ['Docks, market, canteen', 'Trade'], ['Infirmary', 'Medicine'], ['Security post', 'Security']])}
+      ${tableau(['Post', 'Ideal job'], [['Repair bay', 'Mechanics'], ['Recycler, reactor', 'Engineering'], ['Docks, market, canteen', 'Trade'], ['Infirmary', 'Medicine'], ['Security post', 'Security']])}
       <h3>Fatigue and morale</h3>
       <p>Work is tiring: an exhausted employee goes to sleep in the quarters if a bed is free. You can also <b>send them to rest</b> from their sheet. Low morale slows them down, and a demoralized employee may quit or accept Vega's offer.</p>
       <h3>Hiring</h3>
@@ -798,7 +797,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li><b>Epidemic</b>: a sick crew at the dock can infect yours.</li>
         <li><b>Poaching</b>: Ines Calder tries to hire one of your employees.</li>
       </ul>
-      <figure><img class="capture" src="../images/en/zoom/incendie.png" alt="A fire in the workshop, the module sheet open." loading="lazy"><figcaption>The workshop is burning: the crew is on its way, the module sheet follows the fight.</figcaption></figure>` },
+      <figure><img class="capture" src="../images/en/zoom/incendie.png" alt="A fire in a module, the module sheet open." loading="lazy"><figcaption>A module is burning: the crew is on its way, the module sheet follows the fight.</figcaption></figure>` },
     { id: 'missions', titre: 'Missions', corps: `
       <p>From time to time, a character offers you a small mission. The <b>MISSIONS</b> tab, on the left edge of the screen, blinks when an offer arrives. Click it or press M to open the panel.</p>
       ${tableau(['Who', 'Mission'], [['Vasko Hale', 'Serve 3 ships by the end of the cycle, or take in 600 ¢ in services.'], ['Oskar Brenn', 'Sell 120 u of fuel within the cycle.'], ['Lyra Vance', 'No unhappy customer during the cycle.'], ['Cdr Ayo Korr', 'Deliver 10 spare parts right away.'], ['A docked captain', 'Repair their ship in under 40 seconds.']])}
@@ -899,7 +898,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   // ---------------------------------------------------------------- screenshots
   const CAPTURES = [
     ['en/station.png', 'A well-oiled station: five floors, a freighter docked and the holographic sign on the roof.'],
-    ['en/incendie.png', 'Fire in the workshop: the crew runs to put it out, the module sheet follows the fight.'],
+    ['en/incendie.png', 'Fire in a module: the crew runs to put it out, the module sheet follows the fight.'],
     ['en/abordage.png', 'Boarding: one pirate still aboard, the crew fights in the corridors.'],
     ['en/tarifs.png', 'Prices: the price of each service, and bulk buying of fuel and parts.'],
     ['en/construire.png', 'Build: 42 modules in nine categories, each with its sheet.'],
@@ -953,6 +952,13 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   const TXT = { derniere: 'Latest version', toutVoir: 'Show the %d earlier versions', moinsVoir: 'Hide earlier versions', toutJournal: 'Full version history' };
   // ---------------------------------------------------------------- version history (the first one is the live version)
   const JOURNAL = [
+    ['0.44', 'December 8, 2026', 'Repair bay, new music and a crew at work', [
+      'The workshop becomes the <b>repair bay</b>: it hangs behind a dock, on the space side, and you can watch the mechanics repair the hull of the docked ship, wrenches and sparks included. Old saves tidy up their workshop on their own.',
+      'A <b>breakdown</b> is fixed on the spot by the two nearest available crew members.',
+      'Every job has its own <b>gesture</b>: the technician types at the console, the trader holds a tablet, the nurse treats patients, the guard stands watch. And the crew finally sleeps in the <b>beds</b>.',
+      'New <b>music</b>, slower and more atmospheric: wide pads, soft bells and a big reverb, still with layers that come in with activity, deadlines and crises.',
+      'The tanks’ <b>gauge</b> now follows the station’s fuel, and their logo shows a drop. Animations and decor of the enlarged modules are realigned.',
+      'The message feed at the bottom right is gone, and the <b>credits</b> name the team: Gosti and Tresingo.']],
     ['0.43', 'December 8, 2026', 'Fuel inlets, animated crew and a new wreck', [
       'Every <b>ship</b> has its own <b>fuel inlet</b>, in a different spot depending on the model: the pump plugs into it instead of filling a container.',
       'The <b>crew</b> really moves now: arms swing while walking, knees lift, eyes blink when idle, and at work they raise the wrench before striking, with a spark on impact.',
