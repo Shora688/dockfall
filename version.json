@@ -1,7 +1,7 @@
 {
-  "version": "0.60",
+  "version": "0.61",
   "date": "2026-12-11",
   "url": "https://dockfall.pages.dev/#telecharger",
   "zip": "https://dockfall.pages.dev/api/telecharger?source=maj",
-  "sha256": "5946fc6205143e7f575668cdb7c6161044468dbe213a2038cf19001ef46cec5e"
+  "sha256": "4bb05cb66d4dc1d27e8b927da14fa6a08c32494d87272a13706899a2796931d0"
 }
