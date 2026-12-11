@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dockfall • modération du classement</title>
+<style>
+  body { background: #070910; color: #d8dde8; font: 15px/1.4 system-ui, sans-serif; margin: 2rem auto; max-width: 980px; padding: 0 1rem; }
+  input, button { font: inherit; padding: .35rem .6rem; background: #141a26; color: #d8dde8; border: 1px solid #39445a; }
+  button { cursor: pointer; }
+  button.danger { border-color: #a33; color: #f88; }
+  table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+  td, th { border-bottom: 1px solid #222a38; padding: .3rem .4rem; text-align: left; }
+  td.n { text-align: right; }
+  #etat { margin-top: .8rem; color: #e8b84a; }
+</style>
+</head>
+<body>
+<h1>Modération du classement</h1>
+<p>Supprimer retire la partie (le joueur peut revenir). Bannir refuse aussi ses prochaines parties et celles de sa connexion.</p>
+<form id="connexion"><input type="password" id="mdp" placeholder="Mot de passe" autocomplete="current-password" required> <button>Afficher</button></form>
+<p id="etat"></p>
+<table hidden id="tableau"><thead><tr><th>#</th><th>Pseudo</th><th>Cycles</th><th>Score</th><th>Menace</th><th>Version</th><th>Date</th><th></th></tr></thead><tbody id="lignes"></tbody></table>
+<script>
+  const echapper = (t) => String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const etat = document.getElementById("etat");
+  async function envoyer(corps) {
+    etat.textContent = "…";
+    const r = await fetch("/api/scores", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ admin: document.getElementById("mdp").value, ...corps }) });
+    const d = await r.json();
+    if (!r.ok) { etat.textContent = d.erreur || "Erreur " + r.status; return; }
+    etat.textContent = d.total + " joueurs au classement • " + d.bannis + " bannis";
+    document.getElementById("tableau").hidden = false;
+    document.getElementById("lignes").innerHTML = d.top.map((p) => "<tr><td class=n>" + p.rang + "</td><td>" + echapper(p.pseudo) + "</td><td class=n>" + p.cycles + "</td><td class=n>" + p.score + "</td><td class=n>" + (p.menace || 0) + "</td><td>" + echapper(p.version || "") + "</td><td>" + new Date(p.date).toLocaleString("fr-FR") + "</td><td><button data-id='" + echapper(p.id) + "' data-pseudo='" + echapper(p.pseudo) + "'>Supprimer</button> <button class=danger data-bannir=1 data-id='" + echapper(p.id) + "' data-pseudo='" + echapper(p.pseudo) + "'>Bannir</button></td></tr>").join("");
+  }
+  document.getElementById("connexion").addEventListener("submit", (e) => { e.preventDefault(); envoyer({ action: "liste" }); });
+  document.getElementById("lignes").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    const bannir = Boolean(b.dataset.bannir);
+    if (confirm((bannir ? "Supprimer et bannir " : "Supprimer ") + b.dataset.pseudo + " ?")) envoyer({ action: "supprimer", id: b.dataset.id, bannir });
+  });
+</script>
+</body>
+</html>
